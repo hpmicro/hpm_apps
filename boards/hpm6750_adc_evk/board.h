@@ -179,11 +179,17 @@ void board_init_usb_pins(void);
 
 void board_usb_vbus_ctrl(uint8_t usb_index, uint8_t level);
 
+void board_init_led_pins(void);
+
 /*
  * @brief Initialize PMP and PMA for but not limited to the following purposes:
  *      -- non-cacheable memory initialization
  */
 void board_init_pmp(void);
+
+void board_timer_create(uint32_t ms, board_timer_cb cb);
+
+void board_led_write(uint8_t state);
 
 #if defined(__cplusplus)
 }

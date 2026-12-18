@@ -1,0 +1,16 @@
+excluded_targets:
+  - flash_sdram_uf2
+  - flash_sdram_uf2_release
+  - flash_uf2
+  - flash_uf2_release
+  - flash_dfu
+  - flash_dfu_release
+  - flash_sdram_dfu
+  - flash_sdram_dfu_release
+
+debug:
+  ses:
+    auto_start_gdb_server: true
+    gdb_server_port: 3333
+
+

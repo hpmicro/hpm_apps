@@ -1,6 +1,10 @@
 #include "monitor_kconfig.h"
 #include "monitor_log.h"
+#ifdef HPMSOC_HAS_HPMSDK_GPTMRV2
+#include "hpm_gptmrv2_drv.h"
+#else
 #include "hpm_gptmr_drv.h"
+#endif
 #ifdef HPMSOC_HAS_HPMSDK_DMAV2
 #include "hpm_dmav2_drv.h"
 #else
@@ -83,6 +87,22 @@ static void monitor_isr_dma(DMA_Type *dma_base)
     }
 }
 
+#ifdef HPM_HDMA0
+#if defined(MONITOR_SAMPLE_DMA_1_BASE)
+static void monitor_isr_dma1(void)
+{
+    monitor_isr_dma(MONITOR_SAMPLE_DMA_1);
+}
+SDK_DECLARE_EXT_ISR_M(MONITOR_SAMPLE_DMA_1_IRQ, monitor_isr_dma1)
+#endif
+#if defined(MONITOR_SAMPLE_DMA_2_BASE)
+static void monitor_isr_dma2(void)
+{
+    monitor_isr_dma(MONITOR_SAMPLE_DMA_2);
+}
+SDK_DECLARE_EXT_ISR_M(MONITOR_SAMPLE_DMA_2_IRQ, monitor_isr_dma2)
+#endif
+#else
 #if (defined(MONITOR_SAMPLE_DMA_1_BASE) && (MONITOR_SAMPLE_DMA_1_BASE == HPM_XDMA_BASE)) || defined(MONITOR_SAMPLE_DMA_2_BASE) && (MONITOR_SAMPLE_DMA_2_BASE == HPM_XDMA_BASE)
 static void monitor_isr_xdma(void)
 {
@@ -107,14 +127,25 @@ SDK_DECLARE_EXT_ISR_M(IRQn_XDMA, monitor_isr_xdma)
 #elif defined(MONITOR_SAMPLE_DMA_2_BASE) && (MONITOR_SAMPLE_DMA_2_BASE == HPM_HDMA_BASE)
 SDK_DECLARE_EXT_ISR_M(IRQn_HDMA, monitor_isr_hdma)
 #endif
+#endif
 
+#ifdef HPM_HDMA0
+#define MONITOR_GET_GPTMR_SRC(base, i) \
+    ((base) == HPM_GPTMR0 ? (HPM_DMA_SRC_GPTMR0_0 + (i)) : ((base) == HPM_GPTMR1 ? (HPM_DMA_SRC_GPTMR1_0 + (i)) : 0))
+#else
 #define MONITOR_GET_GPTMR_SRC(base, i) \
     ((base) == HPM_GPTMR0 ? (HPM_DMA_SRC_GPTMR0_0 + (i)) : ((base) == HPM_GPTMR1 ? (HPM_DMA_SRC_GPTMR1_0 + (i)) : ((base) == HPM_GPTMR2 ? (HPM_DMA_SRC_GPTMR2_0 + (i)) : ((base) == HPM_GPTMR3 ? (HPM_DMA_SRC_GPTMR3_0 + (i)) : 0))))
+#endif
 
 static uint32_t monitor_get_dmamux_trgm_src(uint8_t ch)
 {
     if (ch >= MONITOR_STREAM_BUFFER_MAXCOUNT)
     {
+        /* Unreachable from the report layer (it rejects such configs), kept as a
+         * safety net: returning 0 would wire the DMA channel to an unrelated
+         * DMAMUX request and the channel would silently never be triggered. */
+        MONITOR_LOG_ERR("BAD, sample channel %d exceeds platform limit (%d)!\r\n",
+                        ch, MONITOR_STREAM_BUFFER_MAXCOUNT);
         return 0;
     }
 #ifdef MONITOR_SAMPLE_GPTMR_1_BASE
@@ -143,14 +174,20 @@ static uint32_t monitor_get_dmamux_trgm_src(uint8_t ch)
 #endif
     return 0;
 }
+static uint32_t s_monitor_sample_channel_count = 0;
 
 void monitor_timer_config(uint32_t freq_hz, uint32_t count)
 {
     gptmr_channel_config_t config;
     uint32_t gptmr_freq, i;
     uint32_t cur_count = 0;
+
+    s_monitor_sample_channel_count = count;
 #ifdef MONITOR_SAMPLE_GPTMR_1_BASE
     gptmr_channel_get_default_config(MONITOR_SAMPLE_GPTMR_1_BASE, &config);
+#ifdef HPMSOC_HAS_HPMSDK_GPTMRV2
+    config.enable_software_sync = true;
+#endif
     gptmr_freq = clock_get_frequency(MONITOR_SAMPLE_GPTMR_1_CLOCK);
     config.reload = gptmr_freq / freq_hz;
     config.cmp_initial_polarity_high = false;
@@ -172,6 +209,9 @@ void monitor_timer_config(uint32_t freq_hz, uint32_t count)
 
 #ifdef MONITOR_SAMPLE_GPTMR_2_BASE
     gptmr_channel_get_default_config(MONITOR_SAMPLE_GPTMR_2_BASE, &config);
+#ifdef HPMSOC_HAS_HPMSDK_GPTMRV2
+    config.enable_software_sync = true;
+#endif
     gptmr_freq = clock_get_frequency(MONITOR_SAMPLE_GPTMR_2_CLOCK);
     config.reload = gptmr_freq / freq_hz;
     config.cmp_initial_polarity_high = false;
@@ -193,6 +233,9 @@ void monitor_timer_config(uint32_t freq_hz, uint32_t count)
 
 #ifdef MONITOR_SAMPLE_GPTMR_3_BASE
     gptmr_channel_get_default_config(MONITOR_SAMPLE_GPTMR_3_BASE, &config);
+#ifdef HPMSOC_HAS_HPMSDK_GPTMRV2
+    config.enable_software_sync = true;
+#endif
     gptmr_freq = clock_get_frequency(MONITOR_SAMPLE_GPTMR_3_CLOCK);
     config.reload = gptmr_freq / freq_hz;
     config.cmp_initial_polarity_high = false;
@@ -214,6 +257,9 @@ void monitor_timer_config(uint32_t freq_hz, uint32_t count)
 
 #ifdef MONITOR_SAMPLE_GPTMR_4_BASE
     gptmr_channel_get_default_config(MONITOR_SAMPLE_GPTMR_4_BASE, &config);
+#ifdef HPMSOC_HAS_HPMSDK_GPTMRV2
+    config.enable_software_sync = true;
+#endif
     gptmr_freq = clock_get_frequency(MONITOR_SAMPLE_GPTMR_4_CLOCK);
     config.reload = gptmr_freq / freq_hz;
     config.cmp_initial_polarity_high = false;
@@ -240,31 +286,57 @@ void monitor_timer_config(uint32_t freq_hz, uint32_t count)
 
 void monitor_timer_stop(void)
 {
-    int i;
-#ifdef MONITOR_SAMPLE_GPTMR_1_BASE
-    for (i = 0; i < 4; i++)
+    /* 只停本模块在 monitor_timer_config() 里配置过的那几个通道（按同一映射从 0 递增）。
+     * 旧实现把 GPTMR0~3 的全部 4x4 个通道都 stop，会连带停掉应用自己的 GPTMR 定时器
+     * （例如 board_timer_create() 使用的 BOARD_CALLBACK_TIMER：5E00 是 GPTMR3、
+     * 5100/6P00 是 GPTMR0），表现为：跑过一次 STREAM/BUFFER 之后，应用侧的通道推送
+     * (monitor_channel_add_data) 永远不再被调用，NOTIFY 的通道变量再也出不了波形，
+     * 必须复位芯片（重新 board_timer_create）才能恢复。
+     *
+     * 通道数用 s_monitor_sample_channel_count 记录的真实配置值，不能只读
+     * ctx->monitor_data->sample.pkt_count：monitor_report_clear() 会 memset monitor_data，
+     * 之后 pkt_count=0 就一个通道都不停，DMA 会继续往已释放的内存采样，设备直接卡死。 */
+    monitor_timer_t *ctx = MONITOR_TIMER_CTX;
+    uint32_t left, i;
+
+    left = s_monitor_sample_channel_count;
+    if (left == 0 && ctx->monitor_data != NULL)
     {
+        left = ctx->monitor_data->sample.pkt_count;
+    }
+#ifdef MONITOR_SAMPLE_GPTMR_1_BASE
+    for (i = 0; i < 4 && left > 0; i++, left--)
+    {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_1_BASE, i, false);
+        gptmr_disable_irq(MONITOR_SAMPLE_GPTMR_1_BASE, GPTMR_CH_RLD_IRQ_MASK(i));
         gptmr_stop_counter(MONITOR_SAMPLE_GPTMR_1_BASE, i);
     }
 #endif
 #ifdef MONITOR_SAMPLE_GPTMR_2_BASE
-    for (i = 0; i < 4; i++)
+    for (i = 0; i < 4 && left > 0; i++, left--)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_2_BASE, i, false);
+        gptmr_disable_irq(MONITOR_SAMPLE_GPTMR_2_BASE, GPTMR_CH_RLD_IRQ_MASK(i));
         gptmr_stop_counter(MONITOR_SAMPLE_GPTMR_2_BASE, i);
     }
 #endif
 #ifdef MONITOR_SAMPLE_GPTMR_3_BASE
-    for (i = 0; i < 4; i++)
+    for (i = 0; i < 4 && left > 0; i++, left--)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_3_BASE, i, false);
+        gptmr_disable_irq(MONITOR_SAMPLE_GPTMR_3_BASE, GPTMR_CH_RLD_IRQ_MASK(i));
         gptmr_stop_counter(MONITOR_SAMPLE_GPTMR_3_BASE, i);
     }
 #endif
 #ifdef MONITOR_SAMPLE_GPTMR_4_BASE
-    for (i = 0; i < 4; i++)
+    for (i = 0; i < 4 && left > 0; i++, left--)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_4_BASE, i, false);
+        gptmr_disable_irq(MONITOR_SAMPLE_GPTMR_4_BASE, GPTMR_CH_RLD_IRQ_MASK(i));
         gptmr_stop_counter(MONITOR_SAMPLE_GPTMR_4_BASE, i);
     }
 #endif
+    s_monitor_sample_channel_count = 0;
 }
 
 void monitor_timer_start(void)
@@ -275,9 +347,16 @@ void monitor_timer_start(void)
     if(ctx->monitor_data == NULL)
         return;
     count = ctx->monitor_data->sample.pkt_count;
+    /* restart 路径（monitor_timer_sample_restart）不会重新调用 monitor_timer_config()，
+     * 这里补记通道数，保证后续 monitor_timer_stop() 仍能停干净。 */
+    if (s_monitor_sample_channel_count == 0)
+    {
+        s_monitor_sample_channel_count = count;
+    }
 #ifdef MONITOR_SAMPLE_GPTMR_1_BASE
     for (i = 0; i < 4; i++)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_1_BASE, i, true);
         gptmr_channel_reset_count(MONITOR_SAMPLE_GPTMR_1_BASE, i);
         gptmr_start_counter(MONITOR_SAMPLE_GPTMR_1_BASE, i);
         cur_count++;
@@ -290,6 +369,7 @@ void monitor_timer_start(void)
 #ifdef MONITOR_SAMPLE_GPTMR_2_BASE
     for (i = 0; i < 4; i++)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_2_BASE, i, true);
         gptmr_channel_reset_count(MONITOR_SAMPLE_GPTMR_2_BASE, i);
         gptmr_start_counter(MONITOR_SAMPLE_GPTMR_2_BASE, i);
         cur_count++;
@@ -302,6 +382,7 @@ void monitor_timer_start(void)
 #ifdef MONITOR_SAMPLE_GPTMR_3_BASE
     for (i = 0; i < 4; i++)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_3_BASE, i, true);
         gptmr_channel_reset_count(MONITOR_SAMPLE_GPTMR_3_BASE, i);
         gptmr_start_counter(MONITOR_SAMPLE_GPTMR_3_BASE, i);
         cur_count++;
@@ -314,6 +395,7 @@ void monitor_timer_start(void)
 #ifdef MONITOR_SAMPLE_GPTMR_4_BASE
     for (i = 0; i < 4; i++)
     {
+        gptmr_channel_enable_dma_request(MONITOR_SAMPLE_GPTMR_4_BASE, i, true);
         gptmr_channel_reset_count(MONITOR_SAMPLE_GPTMR_4_BASE, i);
         gptmr_start_counter(MONITOR_SAMPLE_GPTMR_4_BASE, i);
         cur_count++;
@@ -414,10 +496,14 @@ int monitor_sample_dma_config(void)
             if (dma_ch_config.interrupt_mask != DMA_INTERRUPT_MASK_ALL)
             {
                 ctx->dma_ch = i;
+#ifdef HPM_HDMA0
+                intc_m_enable_irq_with_priority(MONITOR_SAMPLE_DMA_1_IRQ, 1);
+#else
 #if defined(MONITOR_SAMPLE_DMA_1_BASE) && (MONITOR_SAMPLE_DMA_1_BASE == HPM_XDMA_BASE)
                 intc_m_enable_irq_with_priority(IRQn_XDMA, 1);
 #elif defined(MONITOR_SAMPLE_DMA_1_BASE) && (MONITOR_SAMPLE_DMA_1_BASE == HPM_HDMA_BASE)
                 intc_m_enable_irq_with_priority(IRQn_HDMA, 1);
+#endif
 #endif
             }
             if (status_success != dma_setup_channel(MONITOR_SAMPLE_DMA_1, i, &dma_ch_config, true))
@@ -435,10 +521,14 @@ int monitor_sample_dma_config(void)
             if (dma_ch_config.interrupt_mask != DMA_INTERRUPT_MASK_ALL)
             {
                 ctx->dma_ch = i - DMA_SOC_CHANNEL_NUM;
+#ifdef HPM_HDMA0
+                intc_m_enable_irq_with_priority(MONITOR_SAMPLE_DMA_2_IRQ, 1);
+#else
 #if defined(MONITOR_SAMPLE_DMA_2_BASE) && (MONITOR_SAMPLE_DMA_2_BASE == HPM_XDMA_BASE)
                 intc_m_enable_irq_with_priority(IRQn_XDMA, 1);
 #elif defined(MONITOR_SAMPLE_DMA_2_BASE) && (MONITOR_SAMPLE_DMA_2_BASE == HPM_HDMA_BASE)
                 intc_m_enable_irq_with_priority(IRQn_HDMA, 1);
+#endif
 #endif
             }
             if (status_success != dma_setup_channel(MONITOR_SAMPLE_DMA_2, i - DMA_SOC_CHANNEL_NUM, &dma_ch_config, false))

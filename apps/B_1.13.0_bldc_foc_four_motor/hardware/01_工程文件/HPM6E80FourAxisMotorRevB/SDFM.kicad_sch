@@ -1,0 +1,1194 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "9305c3f2-17f9-4a33-903f-8ca245c9a277")
+	(paper "A4")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevB")
+		(date "2026-07-24")
+		(rev "B")
+		(comment 1 "SDFM")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 116.84 74.93) (xy 128.27 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "024f48be-cbdc-45b2-b954-4be65fada6ba")
+	)
+	(wire
+		(pts
+			(xy 252.73 100.33) (xy 264.16 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2e671a-c0ef-4321-b445-d57bef7f9dc4")
+	)
+	(wire
+		(pts
+			(xy 116.84 92.71) (xy 128.27 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13d0b6e2-30ad-4d35-8d3c-286de6fe33f7")
+	)
+	(wire
+		(pts
+			(xy 184.15 83.82) (xy 195.58 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eb8ea0b-1f19-41cb-a8f8-68f66b52a24a")
+	)
+	(wire
+		(pts
+			(xy 116.84 100.33) (xy 128.27 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "279b4c21-62a6-44ea-a76c-8a266888552a")
+	)
+	(wire
+		(pts
+			(xy 252.73 83.82) (xy 264.16 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e458ceb-1c4f-42b7-9fda-ec3adee7fa89")
+	)
+	(wire
+		(pts
+			(xy 53.34 81.28) (xy 64.77 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "308dccf8-3b95-4ec2-9161-4380d5acc25a")
+	)
+	(wire
+		(pts
+			(xy 53.34 72.39) (xy 64.77 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32ccfcf4-e07a-48ca-9201-a00bdc806c3b")
+	)
+	(wire
+		(pts
+			(xy 184.15 74.93) (xy 195.58 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "442d0870-3bd9-40d2-8d91-f252d3cae29e")
+	)
+	(wire
+		(pts
+			(xy 184.15 90.17) (xy 195.58 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47f384d8-fd96-4514-8866-59a5cd91e9c3")
+	)
+	(wire
+		(pts
+			(xy 53.34 93.98) (xy 64.77 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a1286e6-cd38-4a7f-8d81-2cdafac9f8a8")
+	)
+	(wire
+		(pts
+			(xy 184.15 92.71) (xy 195.58 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54ea24d7-cb68-4306-aaeb-05eef753c600")
+	)
+	(wire
+		(pts
+			(xy 53.34 85.09) (xy 64.77 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bc78b6d-43f5-4a57-92bb-d62b83f27138")
+	)
+	(wire
+		(pts
+			(xy 53.34 104.14) (xy 64.77 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "776aa245-612d-4365-aaef-260dfa77256c")
+	)
+	(wire
+		(pts
+			(xy 252.73 102.87) (xy 264.16 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8502c132-f11b-4d96-90d4-b0ccdd4e8908")
+	)
+	(wire
+		(pts
+			(xy 116.84 83.82) (xy 128.27 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d075428-55cb-41b6-af32-2a6a0f1300c7")
+	)
+	(wire
+		(pts
+			(xy 116.84 80.01) (xy 128.27 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fa52c83-12db-4807-8bb3-7435d9cbcc55")
+	)
+	(wire
+		(pts
+			(xy 53.34 101.6) (xy 64.77 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2f5ad90-ee17-44bb-980c-afaf463eecb8")
+	)
+	(wire
+		(pts
+			(xy 184.15 71.12) (xy 195.58 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4737a3f-58cb-44ff-bb15-686e2d925dde")
+	)
+	(wire
+		(pts
+			(xy 53.34 91.44) (xy 64.77 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be860461-9c58-4619-9050-9e27bd27b5ee")
+	)
+	(wire
+		(pts
+			(xy 116.84 71.12) (xy 128.27 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc86689-925e-4597-b7a8-61eded3e4c1d")
+	)
+	(wire
+		(pts
+			(xy 53.34 76.2) (xy 64.77 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c55dad61-77b0-46ea-841d-a942601c2570")
+	)
+	(wire
+		(pts
+			(xy 252.73 90.17) (xy 264.16 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9648919-fa33-4fc8-abc3-787d55c34e6d")
+	)
+	(wire
+		(pts
+			(xy 252.73 80.01) (xy 264.16 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9698594-fe7f-48c8-8ad7-0a1683dfcaf5")
+	)
+	(wire
+		(pts
+			(xy 184.15 80.01) (xy 195.58 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e15eb4cd-c3bb-4116-bdbc-dc759fbc553d")
+	)
+	(wire
+		(pts
+			(xy 184.15 102.87) (xy 195.58 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2272958-038b-4980-aa5f-6c910b233e47")
+	)
+	(wire
+		(pts
+			(xy 116.84 90.17) (xy 128.27 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3ef10f6-0cea-4d71-89bd-76d7be2bc72b")
+	)
+	(wire
+		(pts
+			(xy 252.73 71.12) (xy 264.16 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8143b6d-ebf4-42a0-8a8d-540332d37604")
+	)
+	(wire
+		(pts
+			(xy 252.73 92.71) (xy 264.16 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8ab9fac-3ba2-4017-bf03-28e36dcbd5b9")
+	)
+	(wire
+		(pts
+			(xy 184.15 100.33) (xy 195.58 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec979e4f-f5d7-4e95-a175-c31fa49d9a50")
+	)
+	(wire
+		(pts
+			(xy 116.84 102.87) (xy 128.27 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8ade4c6-7c5a-43b8-a455-4e6e7b5e6ab0")
+	)
+	(wire
+		(pts
+			(xy 252.73 74.93) (xy 264.16 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffd07dc6-b6a7-4984-9482-6bac9d506467")
+	)
+	(hierarchical_label "V1-"
+		(shape input)
+		(at 64.77 104.14 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10df8fe8-1656-47af-afc1-aeed90e3bcc6")
+	)
+	(hierarchical_label "SDM_CLK5"
+		(shape input)
+		(at 195.58 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17a8c827-1b2e-4975-97c1-f953a01adfa1")
+	)
+	(hierarchical_label "SDM_DATA4"
+		(shape input)
+		(at 128.27 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e2b592d-027b-414c-b519-832d21a0dde2")
+	)
+	(hierarchical_label "SDM_DATA6"
+		(shape input)
+		(at 195.58 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33f67109-9fd7-458f-a680-d3c0f57d8c09")
+	)
+	(hierarchical_label "U1-"
+		(shape input)
+		(at 64.77 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "393167d9-f5c1-4f0e-84d6-472aa9a2289d")
+	)
+	(hierarchical_label "SDM_CLK2"
+		(shape input)
+		(at 64.77 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39f98d7f-5d03-476b-bb6b-27cda2d7c444")
+	)
+	(hierarchical_label "U2+"
+		(shape input)
+		(at 128.27 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ad98cdd-16d9-43e4-958a-2a236aad8641")
+	)
+	(hierarchical_label "SDM_CLK8"
+		(shape input)
+		(at 264.16 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "45150276-873d-4103-b11a-ca9dfc8ea0af")
+	)
+	(hierarchical_label "U2-"
+		(shape input)
+		(at 128.27 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "48e4db72-478d-4e43-b8f5-0a3df08bdab8")
+	)
+	(hierarchical_label "SDM_DATA8"
+		(shape input)
+		(at 264.16 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "600aaf5d-c282-44db-b207-73684b3f0c5e")
+	)
+	(hierarchical_label "V2-"
+		(shape input)
+		(at 128.27 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6069dbb1-1f89-46f4-bc49-10596ea90854")
+	)
+	(hierarchical_label "SDM_CLK1"
+		(shape input)
+		(at 64.77 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6eee92e5-e267-43a9-82d9-a51a1c63a877")
+	)
+	(hierarchical_label "V3+"
+		(shape input)
+		(at 195.58 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7541b8bc-ef4a-4d78-b56b-e2641ecce26e")
+	)
+	(hierarchical_label "U4-"
+		(shape input)
+		(at 264.16 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "7eed88f4-3720-42a8-b2ea-970ff72ce259")
+	)
+	(hierarchical_label "U3-"
+		(shape input)
+		(at 195.58 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "80e287dd-0d6e-4af7-95ca-1ff6809558ad")
+	)
+	(hierarchical_label "SDM_DATA2"
+		(shape input)
+		(at 64.77 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "81e09923-098d-4d55-ad08-59810078fff2")
+	)
+	(hierarchical_label "SDM_CLK4"
+		(shape input)
+		(at 128.27 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "947c06f3-7cae-4877-b49c-44f926fb7e5c")
+	)
+	(hierarchical_label "V1+"
+		(shape input)
+		(at 64.77 101.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2127a15-6af8-411b-b19a-9fb74a02dba5")
+	)
+	(hierarchical_label "U4+"
+		(shape input)
+		(at 264.16 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad4382f0-a5fa-4165-9541-a2eb2a9d70a8")
+	)
+	(hierarchical_label "V2+"
+		(shape input)
+		(at 128.27 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b35ab4c1-8e89-4bf0-b6e5-af889a8d5ee9")
+	)
+	(hierarchical_label "V4+"
+		(shape input)
+		(at 264.16 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b422cbb3-55ee-4076-b4fe-b4c82f4301dd")
+	)
+	(hierarchical_label "SDM_DATA5"
+		(shape input)
+		(at 195.58 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b564cf8d-f37b-46a2-8440-7c2b762e3a3a")
+	)
+	(hierarchical_label "U3+"
+		(shape input)
+		(at 195.58 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcc35543-2d11-4091-ab0c-b04bdd633916")
+	)
+	(hierarchical_label "SDM_CLK3"
+		(shape input)
+		(at 128.27 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c7febc71-a890-467e-a5e9-8e3dd81596da")
+	)
+	(hierarchical_label "SDM_CLK6"
+		(shape input)
+		(at 195.58 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3e98211-091e-4b49-b80b-1a69ffac6739")
+	)
+	(hierarchical_label "SDM_DATA1"
+		(shape input)
+		(at 64.77 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9e06283-689d-4df4-840a-efb0c87f13ae")
+	)
+	(hierarchical_label "V4-"
+		(shape input)
+		(at 264.16 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcf4c6e8-0914-466b-8e72-12c6c9a2f92a")
+	)
+	(hierarchical_label "SDM_CLK7"
+		(shape input)
+		(at 264.16 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcf8979e-6bf9-4573-9a42-bd316e5ab2f3")
+	)
+	(hierarchical_label "SDM_DATA3"
+		(shape input)
+		(at 128.27 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e051da98-5fb3-4724-8a14-9993f23feb33")
+	)
+	(hierarchical_label "SDM_DATA7"
+		(shape input)
+		(at 264.16 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ef8d2000-10e9-4880-b488-42c41282f721")
+	)
+	(hierarchical_label "U1+"
+		(shape input)
+		(at 64.77 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8b7dfd0-a30c-4fe0-9928-37ff3d015a8a")
+	)
+	(hierarchical_label "V3-"
+		(shape input)
+		(at 195.58 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd1f4baf-ac5a-4b28-a30c-68a249bc31d5")
+	)
+	(sheet
+		(at 24.13 66.04)
+		(size 29.21 46.99)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "236e1f42-6fb4-4ea5-aeaf-1057f0355410")
+		(property "Sheetname" "SDFM1"
+			(at 24.13 65.3284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SDFM1.kicad_sch"
+			(at 24.13 113.6146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDM_DATA2" input
+			(at 53.34 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "256f660b-b084-494a-a146-c1038017230c")
+		)
+		(pin "SDM_CLK2" input
+			(at 53.34 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "37056906-d02c-4722-b170-1394053e2530")
+		)
+		(pin "SDM_DATA1" input
+			(at 53.34 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "814584fb-894b-4e9a-bf08-a8d7d1f968e6")
+		)
+		(pin "SDM_CLK1" input
+			(at 53.34 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c90f1d42-18ab-484b-bf60-f30b569bccd3")
+		)
+		(pin "V1+" input
+			(at 53.34 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ab04b281-12a2-436f-94bd-01a60f1798ce")
+		)
+		(pin "U1+" input
+			(at 53.34 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2dcc15ac-5b16-4a30-926a-a9d17bbb3d9f")
+		)
+		(pin "U1-" input
+			(at 53.34 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e7b9acf8-7f23-4f93-8ef6-8b50d9f139a5")
+		)
+		(pin "V1-" input
+			(at 53.34 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b2942d1e-cbd3-4c28-b4c9-c42ac14b6d12")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/dea6ae0c-116b-4442-bcc9-9e670e72e86b"
+					(page "30")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 64.77)
+		(size 29.21 46.99)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "b72111a0-11c0-4c36-b003-e2d86a7b16a7")
+		(property "Sheetname" "SDFM3"
+			(at 154.94 64.0584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SDFM1.kicad_sch"
+			(at 154.94 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDM_DATA2" input
+			(at 184.15 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "05c7d0da-869a-42b3-963d-523a2ba1e8d6")
+		)
+		(pin "SDM_CLK2" input
+			(at 184.15 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1c6d7fbd-4068-4a47-b5ca-e833ec6e0fba")
+		)
+		(pin "SDM_DATA1" input
+			(at 184.15 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1a179a14-29fe-4876-a9c8-f35bd63f1777")
+		)
+		(pin "SDM_CLK1" input
+			(at 184.15 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0f1b7d74-6050-43b0-bbfc-08e64e67c994")
+		)
+		(pin "V1+" input
+			(at 184.15 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2acb2193-5f19-44e7-8b27-4d9c13b10804")
+		)
+		(pin "U1+" input
+			(at 184.15 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1e4d3e0a-e3ac-437f-b7ea-4a7a2ccf02a1")
+		)
+		(pin "U1-" input
+			(at 184.15 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "732afa7e-fff3-4f67-86bb-7eb21fbc3995")
+		)
+		(pin "V1-" input
+			(at 184.15 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "437fd23f-503f-4c00-b5d7-3aab146b46a1")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/dea6ae0c-116b-4442-bcc9-9e670e72e86b"
+					(page "32")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 64.77)
+		(size 29.21 46.99)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "dc3e70a9-aa41-4b7e-8dad-4c2c12d804cb")
+		(property "Sheetname" "SDFM4"
+			(at 223.52 64.0584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SDFM1.kicad_sch"
+			(at 223.52 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDM_DATA2" input
+			(at 252.73 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b3244999-5954-484c-b39d-53fa6ff0bdbe")
+		)
+		(pin "SDM_CLK2" input
+			(at 252.73 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "48d2d5fb-a36b-44fd-b59b-10caebcccb86")
+		)
+		(pin "SDM_DATA1" input
+			(at 252.73 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "54bfc90b-d3d9-421a-ab6b-5ab8e86dac13")
+		)
+		(pin "SDM_CLK1" input
+			(at 252.73 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f63743d8-d581-47c9-92f2-887e9f067f3c")
+		)
+		(pin "V1+" input
+			(at 252.73 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2a05da8a-9f6c-4253-812a-39e8d536074b")
+		)
+		(pin "U1+" input
+			(at 252.73 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "28ee44ed-9802-4f39-a64a-fd24d22b93d8")
+		)
+		(pin "U1-" input
+			(at 252.73 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "12f90e53-e4c3-4356-952a-a7dc7d8b783a")
+		)
+		(pin "V1-" input
+			(at 252.73 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c3f2ff39-9439-40a8-978b-d4bcc64ba436")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/dea6ae0c-116b-4442-bcc9-9e670e72e86b"
+					(page "33")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 64.77)
+		(size 29.21 46.99)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "ff21deb1-e919-4d29-a6c9-482c87f3c1fc")
+		(property "Sheetname" "SDFM2"
+			(at 87.63 64.0584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SDFM1.kicad_sch"
+			(at 87.63 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDM_DATA2" input
+			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0c47af12-66c1-453d-90d4-4b735b82082d")
+		)
+		(pin "SDM_CLK2" input
+			(at 116.84 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "244ddf78-36f5-49fc-8ac2-09be1ee51a49")
+		)
+		(pin "SDM_DATA1" input
+			(at 116.84 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1b67db77-6969-4f39-a9b5-bf4e75df79c4")
+		)
+		(pin "SDM_CLK1" input
+			(at 116.84 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7f8ec6cf-11b8-4d6c-8b5a-7872152d8e3d")
+		)
+		(pin "V1+" input
+			(at 116.84 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e15fabf0-a5db-45c6-a2a8-59d854cc5a3e")
+		)
+		(pin "U1+" input
+			(at 116.84 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0324cc6f-4f3d-4ded-b1f8-0724ff9c881c")
+		)
+		(pin "U1-" input
+			(at 116.84 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "962b1f4a-493e-45a7-bcc1-7459e288e49e")
+		)
+		(pin "V1-" input
+			(at 116.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bbb8e5ed-55f9-4b52-8554-0d4c967fc431")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/dea6ae0c-116b-4442-bcc9-9e670e72e86b"
+					(page "31")
+				)
+			)
+		)
+	)
+)

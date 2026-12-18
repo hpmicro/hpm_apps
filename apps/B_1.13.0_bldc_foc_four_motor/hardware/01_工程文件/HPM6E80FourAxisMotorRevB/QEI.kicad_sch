@@ -1,0 +1,474 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "b249c35c-9972-4351-b420-f8000597b08b")
+	(paper "A3")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevB")
+		(date "2026-07-24")
+		(rev "B")
+		(comment 1 "QEI")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 257.81 116.84) (xy 271.78 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00115773-8f40-42d7-814d-aa46c2484569")
+	)
+	(wire
+		(pts
+			(xy 257.81 124.46) (xy 271.78 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0abfb861-c780-43a7-95e9-7578d6bbefed")
+	)
+	(wire
+		(pts
+			(xy 175.26 127) (xy 189.23 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dc15995-605d-4bf7-85f9-93e965283071")
+	)
+	(wire
+		(pts
+			(xy 257.81 121.92) (xy 271.78 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e8be5e1-796d-4b8f-b78d-3314ab32e632")
+	)
+	(wire
+		(pts
+			(xy 175.26 116.84) (xy 189.23 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "664f6d27-7368-4da7-9082-e23867b48f76")
+	)
+	(wire
+		(pts
+			(xy 257.81 114.3) (xy 271.78 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8db08cd-0841-4efa-90c8-21791de16ceb")
+	)
+	(wire
+		(pts
+			(xy 175.26 124.46) (xy 189.23 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b83ae06e-3265-4470-a6c1-d8cadf9e05d1")
+	)
+	(wire
+		(pts
+			(xy 175.26 111.76) (xy 189.23 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c16dd1f1-dddb-459f-9841-dc482ed65339")
+	)
+	(wire
+		(pts
+			(xy 175.26 121.92) (xy 189.23 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0fa4bbd-e734-4705-8483-a43c48c8dc2f")
+	)
+	(wire
+		(pts
+			(xy 257.81 111.76) (xy 271.78 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b6f1d4-b1ad-4112-94b6-2fcae2ac3221")
+	)
+	(wire
+		(pts
+			(xy 257.81 127) (xy 271.78 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc93e3e2-174d-4f02-809f-03f09e3a2c0c")
+	)
+	(wire
+		(pts
+			(xy 175.26 114.3) (xy 189.23 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff103b8a-2cda-43e2-be0e-55c17041bde5")
+	)
+	(hierarchical_label "QEI3_B"
+		(shape input)
+		(at 271.78 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17a0187a-bcc4-406d-b29f-09542e9de5b4")
+	)
+	(hierarchical_label "QEI1_A"
+		(shape input)
+		(at 189.23 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23f949af-b4a8-43da-bf7a-4967f20ac02d")
+	)
+	(hierarchical_label "QEI4_B"
+		(shape input)
+		(at 271.78 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3a638115-6ece-407a-ba26-9e152ffa4b56")
+	)
+	(hierarchical_label "QEI2_B"
+		(shape input)
+		(at 189.23 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b1e9c35-194d-484f-88d5-6e3d72c4c036")
+	)
+	(hierarchical_label "QEI1_Z"
+		(shape input)
+		(at 189.23 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5f9960b4-c607-453a-8587-fbce811cd80b")
+	)
+	(hierarchical_label "QEI3_A"
+		(shape input)
+		(at 271.78 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6799ba85-41ab-4b18-857c-ef777098960a")
+	)
+	(hierarchical_label "QEI4_Z"
+		(shape input)
+		(at 271.78 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71d9d950-8cdc-4c3e-9732-e8930487aa9f")
+	)
+	(hierarchical_label "QEI2_Z"
+		(shape input)
+		(at 189.23 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "832d91ea-eeec-4d20-a309-797df7320585")
+	)
+	(hierarchical_label "QEI2_A"
+		(shape input)
+		(at 189.23 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9090afcd-9656-471a-be50-9180f54c06de")
+	)
+	(hierarchical_label "QEI4_A"
+		(shape input)
+		(at 271.78 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc0f925b-b23b-46b1-a2db-fa05926c1e8b")
+	)
+	(hierarchical_label "QEI1_B"
+		(shape input)
+		(at 189.23 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d288f697-0b0d-448b-a107-11bf2e5508be")
+	)
+	(hierarchical_label "QEI3_Z"
+		(shape input)
+		(at 271.78 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dac7bdc3-48ee-42ff-a5d0-0daf3a4f5e7b")
+	)
+	(sheet
+		(at 205.74 99.06)
+		(size 52.07 38.1)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "58076461-8924-450a-8ace-913767ed6688")
+		(property "Sheetname" "QEI1-2"
+			(at 205.74 98.3484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "QEI1-1.kicad_sch"
+			(at 205.74 137.7446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "QEI1_B" input
+			(at 257.81 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6f207563-9af2-4f8c-a115-7d2d351d8a31")
+		)
+		(pin "QEI1_Z" input
+			(at 257.81 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9079bb3a-348d-4218-888c-49d131a2eac6")
+		)
+		(pin "QEI1_A" input
+			(at 257.81 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6017ea40-6f19-4abc-afc5-c93bfdf3958a")
+		)
+		(pin "QEI2_A" input
+			(at 257.81 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6c6518de-e9cd-4f08-940e-7d98ef03a5c4")
+		)
+		(pin "QEI2_B" input
+			(at 257.81 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e363f30a-5ae3-4ade-8841-3ba877481e4e")
+		)
+		(pin "QEI2_Z" input
+			(at 257.81 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8512b268-3ff1-4950-9fc5-45ba0fd44aba")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/31771df4-4f7a-4a0f-8799-c6df3f02902e"
+					(page "28")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 99.06)
+		(size 52.07 38.1)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "f633ed99-bb47-46cf-bded-9e8396019293")
+		(property "Sheetname" "QEI1-1"
+			(at 123.19 98.3484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "QEI1-1.kicad_sch"
+			(at 123.19 137.7446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "QEI1_B" input
+			(at 175.26 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "058b436d-1da8-458d-b551-fd0f900fdcfc")
+		)
+		(pin "QEI1_Z" input
+			(at 175.26 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "34262ff2-a3f9-41e6-ad66-502038fac167")
+		)
+		(pin "QEI1_A" input
+			(at 175.26 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "df30ab8c-8db9-49d0-9d46-6fa50a3891e2")
+		)
+		(pin "QEI2_A" input
+			(at 175.26 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "db02d65b-86ae-4eb6-a2c8-93e04b408a7e")
+		)
+		(pin "QEI2_B" input
+			(at 175.26 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "799bfe5c-8493-4bba-929a-689fd2fc4b2a")
+		)
+		(pin "QEI2_Z" input
+			(at 175.26 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ca4ef6ee-f5e8-41fa-b4af-40bb111d4cc8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/31771df4-4f7a-4a0f-8799-c6df3f02902e"
+					(page "27")
+				)
+			)
+		)
+	)
+)

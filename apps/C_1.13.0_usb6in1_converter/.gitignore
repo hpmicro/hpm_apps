@@ -1,0 +1,20 @@
+# ---- 固件构建输出 ----
+hpm*_flash_*_debug/
+*_flash_xip_debug/
+*_flash_sdram_xip_debug/
+build/
+*.elf
+*.map
+*.obj
+
+# ---- 上位机构建 / 依赖 ----
+tool/usb6in1_host/node_modules/
+tool/usb6in1_host/dist/
+tool/usb6in1_host/src-tauri/target/
+tool/usb6in1_host/src-tauri/gen/
+tool/usb6in1_host/out/*
+!tool/usb6in1_host/out/usb6in1_host.exe
+logs/
+
+# ---- 诊断脚本产生的日志 ----
+tool/usb6in1_host/scripts/*.log

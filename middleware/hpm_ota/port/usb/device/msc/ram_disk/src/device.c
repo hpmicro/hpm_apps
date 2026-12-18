@@ -13,6 +13,7 @@
 #include "hpm_ota.h"
 #include "hpm_flash.h"
 #include "ota_port.h"
+#include "hpm_timer.h"
 
 extern void msc_ram_init(uint8_t busid, uint32_t reg_base);
 
@@ -34,6 +35,8 @@ int hpm_ota_init(void)
         {
         }
     }
+
+    hpm_timer_init();
 
     intc_set_irq_priority(CONFIG_HPM_USBD_IRQn, 2);
 

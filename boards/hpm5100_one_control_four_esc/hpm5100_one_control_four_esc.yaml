@@ -1,0 +1,16 @@
+# Copyright (c) 2026 HPMicro
+# SPDX-License-Identifier: BSD-3-Clause
+
+board:
+    soc: HPM5151            # the name of SOC used on this board
+    device: HPM5151xN8x     # device name used for jlink connection
+    openocd-soc: hpm5100    # used for openocd soc config file name: hpm5100.cfg
+    openocd-probe: cmsis_dap    # used for openocd probe config file name: ft2232.cfg
+    on-board-flash:
+      type: qspi-nor-flash
+      size: 1M             # the size of on-board flash which will be used in linker script
+    feature:
+      - board_one_control_four_esc
+    excluded_samples:
+      - samples/hello_world
+   

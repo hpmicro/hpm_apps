@@ -14,7 +14,7 @@
 
 #else
 
-#define MONITOR_PID                  (0xFFFF)
+#define MONITOR_PID                  (0x6FFF)
 #define MONITOR_VID                  (0x34B7) /* HPMicro VID */
 
 #define MONITOR_PROFILE_MAXSIZE      (4096)
@@ -118,11 +118,26 @@
 
 #endif
 
+/*==========================================================================
+ * V3: Report / Channel / List sizing
+ *
+ * MONITOR_REPORT_MAXCOUNT  = max simultaneous sampling channels (NOTIFY/STREAM/BUFFER)
+ * MONITOR_CHANNEL_MAXCOUNT = max entries in the channel registry (CMD_CHANNEL_LIST)
+ *
+ * Registry channels are discoverable by the host tool. SET/GET operations can
+ * target ANY 16-bit channel ID regardless of registry — the registry is only
+ * required for NOTIFY/STREAM/BUFFER active-reporting channels.
+ *
+ * The registry limit is independent of MONITOR_REPORT_MAXCOUNT.
+ *==========================================================================*/
 #define MONITOR_REPORT_MAXCOUNT              (16)
 #define MONITOR_STREAM_BUFFER_MAXCOUNT       MONITOR_REPORT_MAXCOUNT
-#define MONITOR_CHANNEL_MAXCOUNT             MONITOR_REPORT_MAXCOUNT
+#define MONITOR_CHANNEL_MAXCOUNT             (256)  /* V3: registry up to 256 channels */
 #define MONITOR_TRIGGER_MAXCOUNT             (16)
 #define MONITOR_DATA_LIST_MAXCOUNT           (20)
+
+/* Default report packing interval: 100ms */
+#define MONITOR_REPORT_INTERVAL_DEFAULT_US   (100000)
 
 /*--------monitor timer sample config--------*/
 #define MONITOR_SAMPLE_GPTMR_1_BASE          HPM_GPTMR0
@@ -162,17 +177,13 @@
 
 #endif
 
-#define MONITOR_VERSION       0x010000
-#define MONITOR_VERSION_STR   "v1.0.0"
+#define MONITOR_VERSION       0x030000
+#define MONITOR_VERSION_STR   "v3.0.0"
 
 #define MONITOR_RINGBUFFSER_SIZE     (MONITOR_PROFILE_MAXSIZE*2)
 
 #if (MONITOR_STREAM_BUFFER_MAXCOUNT > 16) || (MONITOR_STREAM_BUFFER_MAXCOUNT > MONITOR_REPORT_MAXCOUNT)
 #error "MONITOR_STREAM_BUFFER_MAXCOUNT max support 16"
-#endif
-
-#if MONITOR_CHANNEL_MAXCOUNT > MONITOR_REPORT_MAXCOUNT
-#error "MONITOR_CHANNEL_MAXCOUNT max support MONITOR_REPORT_MAXCOUNT"
 #endif
 
 #include <stdint.h>
@@ -183,22 +194,36 @@
 #define MONITOR_PRIVATE_VAR_NAME(name) b5e21f8a3d709c4f6a82e1b90c367d2a_##name
 #define MONITOR_SPECIAL_VAR_NAME(name) d73a1f4e8c02b59e61f807ac45d316ba_##name
 
+/*==========================================================================
+ * Channel variable info (V3)
+ *
+ * channel_t: 16-bit channel ID (0-65535). SET/GET can target any ID;
+ *            only channels used for NOTIFY/STREAM/BUFFER need registration.
+ *
+ * encoded_value layout (64-bit, for ELF tooling discovery):
+ *   0xFFFFFFCCCCBBBBAAAA
+ *   AAAA:     channel (16bit)
+ *   BBBB:     count (16bit)
+ *   CC:       type_index (8bit)
+ *   FFFFFF:   freq (24bit, max ~16.7 MHz)
+ *==========================================================================*/
 typedef struct {
     const char* name_t;
-    uint8_t channel_t;
-    uint8_t type_index_t;
-    uint16_t count_t;
-    uint32_t freq_t;
-    uint64_t encoded_value;
+    uint16_t    channel_t;       /* V3: 16-bit channel ID */
+    uint8_t     type_index_t;
+    uint16_t    count_t;
+    uint32_t    freq_t;
+    const void* addr;            /* bound variable address (auto memory access) */
+    uint64_t    encoded_value;
 } monitor_var_info_t;
 
 extern monitor_var_info_t MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_CHANNEL_MAXCOUNT];
 extern uint32_t MONITOR_PRIVATE_VAR_NAME(monitor_registry_count);
 
 const monitor_var_info_t* find_monitor_by_name(const char* name);
-const monitor_var_info_t* find_monitor_by_channel(uint8_t channel);
+const monitor_var_info_t* find_monitor_by_channel(uint16_t channel);
 
-// the DATA_TYPE enum
+/* the DATA_TYPE enum */
 #define TYPE_INDEX(type) (_Generic((type){0}, \
                         bool:        0x00, \
                         uint8_t:     0x01, \
@@ -214,27 +239,51 @@ const monitor_var_info_t* find_monitor_by_channel(uint8_t channel);
                         default:     -1 \
 ))
 
+/*==========================================================================
+ * MONITOR_DEFINE_GLOBAL_VAR — define/register a channel for discovery & access
+ *
+ * Parameters:
+ *   name      - the C variable bound to this channel (also used as display name)
+ *   channel   - channel ID (0-65535)
+ *   type      - C type of the variable (float, uint32_t, etc.)
+ *   frequency - default sampling frequency in Hz (for NOTIFY/STREAM/BUFFER)
+ *   count     - array element count (0 = single variable / auto-sized)
+ *
+ * The variable must be declared before this macro. The middleware reads/writes
+ * the variable directly for DESC_MODE_CHANNEL GET/SET (host read-write);
+ * no app callback needed. Channels that need special handling (side effects,
+ * validation) can override the default via monitor_channel_register_handler().
+ *
+ * The encoded constant uses a 64-bit packed layout:
+ *   [freq:24][count:16][type:8][channel:16]
+ *
+ * Note: SET/GET operations work on ANY channel ID even without registration.
+ * Registration is only needed for:
+ *   1. Host tool discovery (CMD_CHANNEL_LIST)
+ *   2. NOTIFY/STREAM/BUFFER active reporting (provides freq/count defaults)
+ *   3. Automatic memory access for host GET/SET
+ *==========================================================================*/
 #define MONITOR_DEFINE_GLOBAL_VAR(name, channel, type, frequency, count) \
     __attribute__((section(".rodata"), used)) \
     const uint64_t c1f8a3d2b7e1de45a8f1c4b32e3f0b7d_##name = \
-    (((uint64_t)(frequency) << 32) | \
-    ((uint64_t)(count & 0xFFFF) << 16) | \
-    ((uint64_t)TYPE_INDEX(type) & 0xFF) << 8 | \
-    ((uint64_t)(channel) & 0xFF)); \
+    (((uint64_t)((frequency) & 0xFFFFFF) << 40) | \
+     ((uint64_t)((count) & 0xFFFF) << 24) | \
+     ((uint64_t)(TYPE_INDEX(type) & 0xFF) << 16) | \
+     ((uint64_t)((channel) & 0xFFFF))); \
     \
     __attribute__((constructor, used)) \
     static void __register_monitor_##name(void) { \
         extern monitor_var_info_t MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_CHANNEL_MAXCOUNT]; \
         extern uint32_t MONITOR_PRIVATE_VAR_NAME(monitor_registry_count); \
-        /* Inform the compiler about variables c1f8a3d2b7e1de45a8f1c4b32e3f0b7d_##name is being used, and memory may change */ \
         __asm__ volatile ("" : : "r"(&c1f8a3d2b7e1de45a8f1c4b32e3f0b7d_##name) : "memory"); \
         \
         if (MONITOR_PRIVATE_VAR_NAME(monitor_registry_count) < MONITOR_CHANNEL_MAXCOUNT) { \
             MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].name_t = #name; \
-            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].channel_t = (channel); \
+            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].channel_t = (uint16_t)(channel); \
             MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].type_index_t = TYPE_INDEX(type); \
-            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].count_t = (count); \
-            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].freq_t = (frequency); \
+            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].count_t = (uint16_t)(count); \
+            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].freq_t = (uint32_t)(frequency); \
+            MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].addr = (const void *)&(name); \
             MONITOR_PRIVATE_VAR_NAME(monitor_registry)[MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)].encoded_value = c1f8a3d2b7e1de45a8f1c4b32e3f0b7d_##name; \
             MONITOR_PRIVATE_VAR_NAME(monitor_registry_count)++; \
         } else { \
@@ -246,4 +295,4 @@ const monitor_var_info_t* find_monitor_by_channel(uint8_t channel);
 
 extern bool monitor_send_is_idle(void);
 
-#endif //__MONITOR_KCONFIG_H
+#endif /* __MONITOR_KCONFIG_H */

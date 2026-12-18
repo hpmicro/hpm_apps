@@ -1,0 +1,26 @@
+excluded_targets:
+  - flash_sdram_uf2
+  - flash_sdram_uf2_release
+  - flash_uf2
+  - flash_uf2_release
+  - flash_dfu
+  - flash_dfu_release
+  - flash_sdram_dfu
+  - flash_sdram_dfu_release
+
+linked_project:
+  # Path relative to the hpm_apps root.  It used to point at
+  # customer/bldc_foc_four_motor802/core1, left over from the tree this project
+  # was derived from.
+  project_name: apps/B_1.13.0_bldc_foc_four_motor/software/core1
+  project_path: ../core1
+  build_type: sec_core_img
+
+dependency:
+  - multicore
+  - board_motor_control
+
+debug:
+    ses:
+      auto_start_gdb_server: true
+      gdb_server_port: 3333

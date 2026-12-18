@@ -1,0 +1,61 @@
+{
+  "net_id": "192.168.11.57.1.1",
+  "port": 500,
+  "ads_dll": "C:/TwinCAT/AdsApi/TcAdsDll/x64/TcAdsDll.dll",
+  "timeout_ms": 1500,
+  "poll_interval_s": 0.2,
+  "axes": [
+    {"id": 1, "name": "M0", "mode": "CSV", "cia402_mode": 9, "motor": "motor0"},
+    {"id": 2, "name": "M1", "mode": "CSV", "cia402_mode": 9, "motor": "motor1"},
+    {"id": 3, "name": "M2", "mode": "CSP", "cia402_mode": 8, "motor": "motor2"},
+    {"id": 4, "name": "M3", "mode": "CSP", "cia402_mode": 8, "motor": "motor3"}
+  ],
+  "units": {
+    "position_units_per_rev": 10000,
+    "velocity_raw_per_rps": 80,
+    "nc_mm_per_rev": 1.0,
+    "nc_scale_mm_per_count": 0.0001,
+    "nc_encoder_sub_mask": 1048575,
+    "nc_drive_type": 16,
+    "nc_encoder_type": 19,
+    "encoder_bits": 20,
+    "kv": 1.0,
+    "pos_scale": 1.0,
+    "gear_ratio": 1.0
+  },
+  "safety": {
+    "max_velocity_mm_s": 5.0,
+    "max_accel_mm_s2": 37.5,
+    "jerk_mm_s3": 56.25,
+    "stopped_velocity_tol_mm_s": 0.05,
+    "zero_velocity_mm_s": 0.5,
+    "zero_distance_mm": 1.0,
+    "wait_stopped_timeout_s": 20.0,
+    "require_explicit_arm": true,
+    "auto_shutdown_on_error": true,
+    "max_command_duration_s": 30.0
+  },
+  "motion": {
+    "nc_cycle_ms": 10.0,
+    "profile_period_ms": 1.0,
+    "profile_export_dir": "profiles"
+  },
+  "master": {
+    "serial_port": "COM3",
+    "serial_baud": 921600,
+    "udp_host": "192.168.11.20",
+    "udp_port": 8817,
+    "poll_interval_s": 0.1,
+    "timeout_s": 0.5,
+    "watchdog_ms": 500
+  },
+  "soem": {
+    "ifname": "",
+    "cycle_us": 1000,
+    "vendor_id": 4739149,
+    "product_code": 9,
+    "esi_path": "",
+    "dc_sync0_ns": 10000000
+  },
+  "log_dir": "logs"
+}

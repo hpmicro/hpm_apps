@@ -1,0 +1,901 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "beb44ed8-7622-45cf-bbfb-b2d5b9d8c208")
+	(paper "A4")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevB")
+		(date "2026-07-24")
+		(rev "B")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 76.073 139.573) (xy 91.313 139.573)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "126a80bc-df91-4ec8-b0cf-dae5d39307e8")
+	)
+	(polyline
+		(pts
+			(xy 279.4 31.75) (xy 279.4 97.79)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "1a9d5086-227a-408f-b439-f0eed3402c4f")
+	)
+	(polyline
+		(pts
+			(xy 76.073 102.743) (xy 91.313 102.743)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "2819e324-6cd3-4d09-b839-1ed405767a38")
+	)
+	(polyline
+		(pts
+			(xy 181.61 44.45) (xy 275.59 44.45)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "2c6c6ed7-b067-4bf5-8e4a-49327b3e3e98")
+	)
+	(polyline
+		(pts
+			(xy 105.283 107.95) (xy 120.65 107.95)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "3639e7eb-42a4-43b4-b291-339af81470a0")
+	)
+	(polyline
+		(pts
+			(xy 251.46 38.1) (xy 251.46 97.79)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "499af925-8715-4074-9295-43658406abe2")
+	)
+	(polyline
+		(pts
+			(xy 105.41 130.81) (xy 120.65 130.81)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "5f165a1b-ebaf-44fb-954b-3604181df33b")
+	)
+	(polyline
+		(pts
+			(xy 279.4 97.79) (xy 181.61 97.79)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "60e35fa3-94a3-4f2d-a09b-69f8ec58f572")
+	)
+	(polyline
+		(pts
+			(xy 274.32 97.79) (xy 279.4 97.79)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "666e79be-1093-4254-a000-ab61b19d6606")
+	)
+	(polyline
+		(pts
+			(xy 181.61 38.1) (xy 275.59 38.1)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "6de8f8f6-f3d9-4578-8c40-2a3ff30a2d51")
+	)
+	(polyline
+		(pts
+			(xy 105.41 87.63) (xy 120.65 87.63)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "73b2d097-7d69-4ee8-b495-21bd8864755e")
+	)
+	(polyline
+		(pts
+			(xy 76.073 120.523) (xy 91.313 120.523)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "87e691bb-61c8-4c20-a4ff-d0acaceb6917")
+	)
+	(polyline
+		(pts
+			(xy 181.61 31.75) (xy 181.61 97.79)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "944d28f3-30b1-4d4d-80a2-338cb16f6662")
+	)
+	(polyline
+		(pts
+			(xy 76.2 160.02) (xy 91.44 160.02)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "9933b131-5d14-47ca-8ef7-153125934b63")
+	)
+	(polyline
+		(pts
+			(xy 105.41 44.45) (xy 120.65 44.45)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "a5fd95d3-a136-4a01-881a-285e26a6da57")
+	)
+	(polyline
+		(pts
+			(xy 181.61 31.75) (xy 279.4 31.75)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "b2b58d6e-8d10-4f4e-915d-84700ffa57a8")
+	)
+	(polyline
+		(pts
+			(xy 275.59 38.1) (xy 279.4 38.1)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "ce7dd213-862e-440b-b82c-f4f8c6017cf7")
+	)
+	(polyline
+		(pts
+			(xy 76.073 82.423) (xy 91.313 82.423)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "d0e0cb0c-1111-43b3-ab09-91e5a85c5701")
+	)
+	(polyline
+		(pts
+			(xy 275.59 44.45) (xy 279.4 44.45)
+		)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(uuid "e0ed3192-8436-41f2-ba0e-e0df439df400")
+	)
+	(polyline
+		(pts
+			(xy 273.05 97.79) (xy 279.4 97.79)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "e762dc86-7f47-42f8-9337-5fedb80d99b3")
+	)
+	(polyline
+		(pts
+			(xy 105.283 159.893) (xy 120.523 159.893)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "ee1844de-75c6-4c86-92d1-d2416422d959")
+	)
+	(polyline
+		(pts
+			(xy 77.343 40.513) (xy 91.313 40.513)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "f2e5c89e-cdf9-4274-90cd-058c07b0a635")
+	)
+	(polyline
+		(pts
+			(xy 105.41 66.04) (xy 119.38 66.04)
+		)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(uuid "fdbf080b-8364-4064-b333-5a24cf7e1640")
+	)
+	(rectangle
+		(start 40.64 76.073)
+		(end 76.073 90.043)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 0d35a81f-6d01-492c-9a7b-b1fb35d8821b)
+	)
+	(rectangle
+		(start 33.02 16.383)
+		(end 162.433 194.183)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 338aa8f8-4d7c-4669-8913-883452d0895b)
+	)
+	(rectangle
+		(start 40.64 34.163)
+		(end 77.343 66.04)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 442223e5-b739-4d4e-b736-752a4ecfa6e0)
+	)
+	(rectangle
+		(start 120.523 146.05)
+		(end 156.21 168.91)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 6843aac8-eca3-43b9-9294-5ba8987ae751)
+	)
+	(rectangle
+		(start 40.64 114.173)
+		(end 76.073 128.143)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 7aa8edbf-86e5-4f69-b071-213e42160194)
+	)
+	(rectangle
+		(start 120.65 123.19)
+		(end 156.21 137.16)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 822989ef-10d5-43d1-b6af-70c59793bb7d)
+	)
+	(rectangle
+		(start 120.015 58.42)
+		(end 156.21 73.66)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 9eba4689-425f-4b4a-b6ab-c0c525774c68)
+	)
+	(rectangle
+		(start 40.64 95.123)
+		(end 76.073 109.093)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 9f00d3bf-385f-4e1b-a570-36363217733e)
+	)
+	(rectangle
+		(start 120.65 101.6)
+		(end 156.21 115.57)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid a0e82dd3-6a17-4489-9ddf-5301aaa9fdb9)
+	)
+	(rectangle
+		(start 40.64 133.223)
+		(end 76.073 147.193)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid c5f4800f-43ee-4fb4-a4e5-1748367b813b)
+	)
+	(rectangle
+		(start 120.65 37.465)
+		(end 154.94 52.705)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid cab9182e-d623-4777-8f2e-095f477afd4a)
+	)
+	(rectangle
+		(start 40.64 152.4)
+		(end 76.2 166.37)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid da2ae0a1-cb16-46e1-807e-24c7709470e7)
+	)
+	(rectangle
+		(start 91.313 36.83)
+		(end 105.41 185.293)
+		(stroke
+			(width 1)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f2015875-c323-482b-96de-7afbd9e918ce)
+	)
+	(rectangle
+		(start 120.65 80.01)
+		(end 156.21 99.06)
+		(stroke
+			(width 0.8)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f5f5e1f1-d8d6-46f2-984a-2b21837565b4)
+	)
+	(text "MOTOR*4\n"
+		(exclude_from_sim no)
+		(at 46.99 142.24 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "01020e45-cb45-4b10-b28d-53a519c2ce35")
+	)
+	(text "HPM6E80FourAxisMotorRevB"
+		(exclude_from_sim no)
+		(at 184.15 54.61 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "03086bd2-7804-4401-a56e-730bf06bdb2e")
+	)
+	(text "DCDC 5V"
+		(exclude_from_sim no)
+		(at 42.926 65.532 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "062b1844-7000-4557-9f3f-22dfbbdd6464")
+	)
+	(text "VANA_LDO_3V3"
+		(exclude_from_sim no)
+		(at 43.18 45.085 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b35bc9f-4116-459f-bea1-5e3637eeec85")
+	)
+	(text "HPM6E80"
+		(exclude_from_sim no)
+		(at 100.33 128.27 90)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1987abcc-8b4d-4b87-a50d-44a66bbe419d")
+	)
+	(text "时间"
+		(exclude_from_sim no)
+		(at 260.35 43.18 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "19acb71e-3406-4b9a-a040-c791d57ba2c7")
+	)
+	(text "更改单端QEI插座"
+		(exclude_from_sim no)
+		(at 182.88 86.36 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d6bc82d-c2b6-46f0-ac29-ef15f9ef9d95")
+	)
+	(text "PWM_WH4和PWM_WL4交换"
+		(exclude_from_sim no)
+		(at 183.388 66.548 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "209e7f15-58c6-4895-bbd0-642588a51465")
+	)
+	(text "VBUS_DET更改layout"
+		(exclude_from_sim no)
+		(at 182.88 91.44 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "27be47c1-a573-4efa-ae16-46b20a261a45")
+	)
+	(text "DCDC 3V3"
+		(exclude_from_sim no)
+		(at 42.926 55.88 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "31308750-7a07-4a49-9cba-0a691661553f")
+	)
+	(text "增加2个GND测试针"
+		(exclude_from_sim no)
+		(at 184.404 60.96 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "425c23c3-fc58-41b3-b583-5d6eddee1653")
+	)
+	(text "ECAT A&B \n"
+		(exclude_from_sim no)
+		(at 46.99 104.14 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "461d516c-75cf-4e40-b71f-4ea7cdfde000")
+	)
+	(text "USB OTG\n"
+		(exclude_from_sim no)
+		(at 45.72 86.36 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5146e3d6-dc6d-433d-9ca5-c31592f63abb")
+	)
+	(text "内容"
+		(exclude_from_sim no)
+		(at 210.82 43.18 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ac19539-6c64-4735-ab60-56d6acb0ca92")
+	)
+	(text "DCDC 1V2"
+		(exclude_from_sim no)
+		(at 42.926 60.96 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "64782378-3736-4523-bf98-991d2cfe4364")
+	)
+	(text "POWER"
+		(exclude_from_sim no)
+		(at 40.64 33.02 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "698666e9-ad03-43a7-80b6-0b42726819e7")
+	)
+	(text "Current_\nsampling*4"
+		(exclude_from_sim no)
+		(at 124.714 92.964 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "789f8e08-b3a5-4121-b45f-b529ec9b35cd")
+	)
+	(text "System Block Diagram"
+		(exclude_from_sim no)
+		(at 67.183 26.543 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d185d7c-2d1f-4a51-a731-7bd7e0e0b8cd")
+	)
+	(text "DCDC_IN输入增加跳帽"
+		(exclude_from_sim no)
+		(at 182.88 81.28 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "87ff6c85-7b5b-497a-826f-43fa0d19fc2f")
+	)
+	(text "20260723"
+		(exclude_from_sim no)
+		(at 252.984 54.356 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.5)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a7fcc40-a332-46d1-a189-266ab9d94409")
+	)
+	(text "SDM*4"
+		(exclude_from_sim no)
+		(at 45.72 161.29 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d9444fc-b9c3-430d-b0d6-d4566800acfc")
+	)
+	(text "JTAG20PIN\n"
+		(exclude_from_sim no)
+		(at 124.46 47.498 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1f44efb-de91-4a03-9244-27eb25c34466")
+	)
+	(text "RS485*4"
+		(exclude_from_sim no)
+		(at 45.466 123.952 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a497f6c9-751e-4ab4-92b0-90a804a7cdd5")
+	)
+	(text "JTAG20PIN\n"
+		(exclude_from_sim no)
+		(at 124.968 69.088 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8aadb4a-8bf7-48ad-a8f9-262b4d86e65c")
+	)
+	(text "QEI单端和差分之间\n增加3P电阻进行二选一"
+		(exclude_from_sim no)
+		(at 182.88 76.2 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.375)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc0fdc0d-e739-4ab0-bc9f-8f54eadeb1db")
+	)
+	(text "DCDC 12V"
+		(exclude_from_sim no)
+		(at 42.926 50.8 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7536631-c916-4d20-9278-ae466a9d12c2")
+	)
+	(text "BOOT SW\n"
+		(exclude_from_sim no)
+		(at 123.952 161.544 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd482ca9-9a95-4f1a-b6fe-259de0e53743")
+	)
+	(text "QEI"
+		(exclude_from_sim no)
+		(at 130.81 132.08 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d619c355-2148-448b-bb22-d3efa0da1278")
+	)
+	(text "修订历史\n"
+		(exclude_from_sim no)
+		(at 222.25 36.83 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "d90b2be7-1211-42d1-9719-a1d8f6d72c66")
+	)
+	(text "System Block Diagram"
+		(exclude_from_sim no)
+		(at 190.5 171.45 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9deab7f-ed3e-48f7-8bc9-1a3908b10f78")
+	)
+	(text "VREF_3V3"
+		(exclude_from_sim no)
+		(at 43.18 39.37 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd13f797-f09f-4a7b-a270-6fe5f8644f4c")
+	)
+	(text "OCP"
+		(exclude_from_sim no)
+		(at 131.064 111.252 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6d5fed8-fafa-4c00-9fe1-d20daec94712")
+	)
+	(text "Reset KEY\n"
+		(exclude_from_sim no)
+		(at 124.968 156.972 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff2a3440-5f20-4a66-afce-4f92dd05c502")
+	)
+	(sheet
+		(at 33.02 16.51)
+		(size 129.54 177.8)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f1049d94-3709-48ef-97b5-91120e738f00")
+		(property "Sheetname" "MAINENTRY"
+			(at 33.02 15.7984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MAINENTRY.kicad_sch"
+			(at 33.02 194.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

@@ -38,8 +38,6 @@ static void ec_slave_init(ec_slave_t *slave,
 
 static void ec_slave_clear(ec_slave_t *slave)
 {
-    int i;
-
     if (slave->sii_image) {
         ec_osal_free(slave->sii_image);
         slave->sii_image = NULL;
@@ -47,7 +45,7 @@ static void ec_slave_clear(ec_slave_t *slave)
     }
 
     if (slave->sii.strings) {
-        for (i = 0; i < slave->sii.string_count; i++)
+        for (uint32_t i = 0; i < slave->sii.string_count; i++)
             ec_osal_free(slave->sii.strings[i]);
         ec_osal_free(slave->sii.strings);
         slave->sii.strings = NULL;
@@ -61,9 +59,11 @@ static void ec_slave_clear(ec_slave_t *slave)
 
 static int ec_slave_fetch_sii_strings(ec_slave_t *slave, const uint8_t *data, size_t data_size)
 {
-    int i, ret;
+    int ret;
     uint32_t size;
     uint32_t offset;
+
+    (void)data_size;
 
     slave->sii.string_count = data[0];
 
@@ -76,7 +76,7 @@ static int ec_slave_fetch_sii_strings(ec_slave_t *slave, const uint8_t *data, si
         }
 
         offset = 1;
-        for (i = 0; i < slave->sii.string_count; i++) {
+        for (uint32_t i = 0; i < slave->sii.string_count; i++) {
             size = data[offset];
 
             slave->sii.strings[i] = ec_osal_malloc(sizeof(char) * size + 1);
@@ -95,7 +95,7 @@ static int ec_slave_fetch_sii_strings(ec_slave_t *slave, const uint8_t *data, si
     return 0;
 
 errorout2:
-    for (i = 0; i < slave->sii.string_count; i++) {
+    for (uint32_t i = 0; i < slave->sii.string_count; i++) {
         ec_osal_free(slave->sii.strings[i]);
     }
     ec_osal_free(slave->sii.strings);
@@ -435,6 +435,14 @@ static int ec_slave_config(ec_slave_t *slave)
 
     datagram = &slave->master->main_datagram;
 
+    if (slave->master->dc_sync_with_dc_ref_enable &&
+        slave == slave->master->dc_ref_clock) {
+        size_t flags = ec_osal_enter_critical_section();
+        slave->master->dc_sync0_valid = false;
+        slave->master->dc_sync_integral = 0;
+        ec_osal_leave_critical_section(flags);
+    }
+
     coe_support = slave->sii.mailbox_protocols & EC_MBXPROT_COE ? true : false;
     pdo_sm_count = coe_support ? (slave->sm_count - 2) : slave->sm_count;
     pdo_sm_offset = coe_support ? 2 : 0;
@@ -746,9 +754,11 @@ static int ec_slave_config(ec_slave_t *slave)
         }
 
         uint64_t dc_start_time;
-        uint32_t remainder = EC_DC_START_OFFSET / (slave->config->dc_sync[0].cycle_time + slave->config->dc_sync[1].cycle_time);
+        uint32_t remainder;
 
-        dc_start_time = ec_timestamp_get_time_ns() + EC_DC_START_OFFSET +
+        dc_start_time = ec_timestamp_get_time_ns() + EC_DC_START_OFFSET;
+        remainder = (dc_start_time - slave->master->dc_start_time) % (slave->config->dc_sync[0].cycle_time + slave->config->dc_sync[1].cycle_time);
+        dc_start_time = dc_start_time +
                         slave->config->dc_sync[0].cycle_time + slave->config->dc_sync[1].cycle_time - remainder +
                         slave->config->dc_sync[0].shift_time;
         ec_datagram_fpwr(datagram, slave->station_address, ESCREG_OF(ESCREG->START_TIME_CO), 8);
@@ -768,6 +778,13 @@ static int ec_slave_config(ec_slave_t *slave)
         if (ret < 0) {
             step = 27;
             goto errorout;
+        }
+
+        if (slave->master->dc_sync_with_dc_ref_enable && slave == slave->master->dc_ref_clock) {
+            size_t flags = ec_osal_enter_critical_section();
+            slave->master->dc_sync0_start_time = dc_start_time;
+            slave->master->dc_sync0_valid = true;
+            ec_osal_leave_critical_section(flags);
         }
     }
 
@@ -791,6 +808,12 @@ static int ec_slave_config(ec_slave_t *slave)
 
 errorout:
     if (ret < 0) {
+        if (slave->master->dc_sync_with_dc_ref_enable &&
+            slave == slave->master->dc_ref_clock) {
+            size_t flags = ec_osal_enter_critical_section();
+            slave->master->dc_sync0_valid = false;
+            ec_osal_leave_critical_section(flags);
+        }
         EC_SLAVE_LOG_ERR("Configure slave %u failed at step %u, errorcode: %d\n", slave->index, step, ret);
         return ret;
     } else {
@@ -1052,7 +1075,7 @@ void ec_slaves_scanning(ec_master_t *master)
         memset(master->slaves, 0, sizeof(ec_slave_t) * count);
 
         slave_index = 0;
-        for (uint8_t netdev_idx = EC_NETDEV_MAIN; netdev_idx < CONFIG_EC_MAX_NETDEVS; netdev_idx++) {
+        for (netdev_idx = EC_NETDEV_MAIN; netdev_idx < CONFIG_EC_MAX_NETDEVS; netdev_idx++) {
             autoinc_address = 0;
             for (uint32_t j = 0; j < master->slaves_working_counter[netdev_idx]; j++) {
                 slave = master->slaves + slave_index;
@@ -1064,7 +1087,7 @@ void ec_slaves_scanning(ec_master_t *master)
             }
         }
 
-        for (uint8_t netdev_idx = EC_NETDEV_MAIN; netdev_idx < CONFIG_EC_MAX_NETDEVS; netdev_idx++) {
+        for (netdev_idx = EC_NETDEV_MAIN; netdev_idx < CONFIG_EC_MAX_NETDEVS; netdev_idx++) {
             if (master->slaves_working_counter[netdev_idx] == 0) {
                 continue;
             }
@@ -1091,7 +1114,7 @@ void ec_slaves_scanning(ec_master_t *master)
             ref_time[netdev_idx] = datagram->jiffies_sent;
         }
 
-        for (uint32_t slave_index = 0; slave_index < master->slave_count; slave_index++) {
+        for (slave_index = 0; slave_index < master->slave_count; slave_index++) {
             slave = master->slaves + slave_index;
 
             EC_SLAVE_LOG_INFO("Scanning slave %u on %s\n", slave->index, master->netdev[slave->netdev_idx]->name);
@@ -1185,7 +1208,7 @@ void ec_slaves_scanning(ec_master_t *master)
                     goto mutex_unlock;
                 }
 
-                slave->system_time_offset = ref_time[netdev_idx] - EC_READ_U64(datagram->data);
+                slave->system_time_offset = ref_time[slave->netdev_idx] - EC_READ_U64(datagram->data);
             } else {
             }
 

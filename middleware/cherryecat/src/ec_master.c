@@ -27,6 +27,8 @@ EC_FAST_CODE_SECTION void ec_master_queue_datagram(ec_master_t *master, ec_datag
 
 EC_FAST_CODE_SECTION void ec_master_unqueue_datagram(ec_master_t *master, ec_datagram_t *datagram)
 {
+    (void)master;
+
     ec_dlist_del_init(&datagram->queue);
 
     if (datagram->waiter) {
@@ -44,6 +46,8 @@ EC_FAST_CODE_SECTION void ec_master_send_datagrams(ec_master_t *master, uint8_t 
     uint64_t jiffies_sent;
     unsigned int datagram_count, more_datagrams_waiting;
     ec_dlist_t sent_datagrams;
+
+    (void)datagram_count;
 
     datagram_count = 0;
     ec_dlist_init(&sent_datagrams);
@@ -149,6 +153,8 @@ EC_FAST_CODE_SECTION void ec_master_receive_datagrams(ec_master_t *master,
     uint64_t jiffies_received;
     uint32_t datagram_count;
     ec_datagram_t *datagram;
+
+    (void)datagram_count;
 
     if (size < EC_FRAME_HEADER_SIZE) {
         EC_LOG_ERR("Corrupted frame received on %s (size %u < %u byte)\n",
@@ -260,6 +266,10 @@ EC_FAST_CODE_SECTION void ec_master_send(ec_master_t *master)
     }
 
     for (netdev_idx = EC_NETDEV_MAIN; netdev_idx < CONFIG_EC_MAX_NETDEVS; netdev_idx++) {
+        if (!master->netdev[netdev_idx]) {
+            continue;
+        }
+
         if (!master->netdev[netdev_idx]->link_state) {
             // link is down, no datagram can be sent
             ec_dlist_for_each_entry_safe(datagram, n, &master->datagram_queue, queue)
@@ -268,10 +278,6 @@ EC_FAST_CODE_SECTION void ec_master_send(ec_master_t *master)
                     datagram->state = EC_DATAGRAM_ERROR;
                     ec_master_unqueue_datagram(master, datagram);
                 }
-            }
-
-            if (!master->netdev[netdev_idx]) {
-                continue;
             }
 
             // clear frame statistics
@@ -450,6 +456,7 @@ int ec_master_init(ec_master_t *master, uint8_t master_index)
 
 void ec_master_deinit(ec_master_t *master)
 {
+    (void)master;
 }
 
 int ec_master_start(ec_master_t *master)
@@ -457,12 +464,19 @@ int ec_master_start(ec_master_t *master)
     ec_slave_t *slave;
     uint32_t bitlen;
     uint8_t sm_idx;
+    uint8_t netdev_idx;
 
     EC_ASSERT_MSG(master->cycle_time >= (40 * 1000), "Cycle time %u ns is too small. Minimum is 40000 ns.\n", master->cycle_time);
     EC_ASSERT_MSG(master->cycle_time >= master->shift_time, "Shift time %u ns is larger than cycle time %u ns.\n", master->shift_time, master->cycle_time);
 
     if (master->started) {
         return 0;
+    }
+
+    for (netdev_idx = EC_NETDEV_MAIN; netdev_idx < CONFIG_EC_MAX_NETDEVS; netdev_idx++) {
+        if (master->netdev[netdev_idx] == NULL || master->netdev[netdev_idx]->link_state == 0) {
+            return -EC_ERR_INVAL;
+        }
     }
 
     while (!master->scan_done) {
@@ -478,6 +492,9 @@ int ec_master_start(ec_master_t *master)
     master->nonperiod_suspend = true;
     master->interval = 0;
     master->dc_sync_integral = 0;
+    master->dc_start_time = 0;
+    master->dc_sync0_start_time = 0;
+    master->dc_sync0_valid = false;
 
     // wait for non-periodic thread to suspend
     while (master->nonperiod_suspend) {
@@ -755,9 +772,14 @@ EC_FAST_CODE_SECTION void ec_master_dc_sync_with_pi(ec_master_t *master, uint64_
 {
     int64_t delta;
 
-    delta = (dc_ref_time - master->shift_time) % master->cycle_time;
-    if (delta > (master->cycle_time / 2)) {
-        delta = delta - master->cycle_time;
+    delta = (int64_t)(dc_ref_time % master->cycle_time) -
+            (int64_t)(master->dc_sync0_start_time % master->cycle_time) + master->shift_time;
+
+    delta %= master->cycle_time;
+    if (delta > (int64_t)(master->cycle_time / 2)) {
+        delta -= master->cycle_time;
+    } else if (delta < -(int64_t)(master->cycle_time / 2)) {
+        delta += master->cycle_time;
     }
     if (delta > 0) {
         master->dc_sync_integral++;
@@ -785,6 +807,10 @@ EC_FAST_CODE_SECTION void ec_master_period_process(void *arg)
     }
 
     start_time = ec_timestamp_get_time_ns();
+
+    if (master->dc_start_time == 0) {
+        master->dc_start_time = start_time;
+    }
 
     if (master->dc_ref_clock) {
         if (master->dc_sync_with_dc_ref_enable) {

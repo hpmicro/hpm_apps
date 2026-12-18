@@ -36,8 +36,8 @@ MONITOR_NOCACHE_RAM_SECTION static bingfifo_t monitor_bingfifo;
 
 #ifdef MONITOR_UART_DMA_ENABLE
 MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(4) bool monitor_uart_tx_done;
-MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(8) static dma_linked_descriptor_t tx_descriptors[2];
-MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(8) static dma_linked_descriptor_t rx_descriptors[2];
+MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(32) static dma_linked_descriptor_t tx_descriptors[2];
+MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(32) static dma_linked_descriptor_t rx_descriptors[2];
 MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(4) static bool dma_done = true;
 MONITOR_NOCACHE_RAM_SECTION MONITOR_ATTR_ALIGN(4) static uint8_t dma_recv_buf[MONITOR_RINGBUFFSER_SIZE];
 static dma_channel_config_t first_tx_dma_ch_config;
@@ -217,7 +217,7 @@ static void debug_printf(uint8_t *str)
 
 static void uart_channel_handle(uart_cb_t uart_cb)
 {
-    bool new_data;
+    bool new_data = false;
     uint32_t drop = 0, expect = 0;
 #ifdef MONITOR_UART_DMA_ENABLE
     uint32_t recv_len;
@@ -248,6 +248,7 @@ static void uart_channel_handle(uart_cb_t uart_cb)
             // full data
             new_data = true;
             monitor_bingfifo.expect_len = monitor_bingfifo.len;
+            break;
         }
         if (uart_receive_byte(MONITOR_UART_BASE, &monitor_bingfifo.fifo[monitor_bingfifo.len]) != status_success)
             break;
@@ -263,17 +264,17 @@ static void uart_channel_handle(uart_cb_t uart_cb)
             MONITOR_LOG_DBG("drop:%d, expect:%d\r\n", drop, expect);
             if (drop > 0)
             {
-                if(drop >= monitor_bingfifo.len)
+                if (drop >= monitor_bingfifo.len)
                 {
                     monitor_bingfifo.len = 0;
                 }
                 else
                 {
-                    memcpy(monitor_bingfifo.fifo, monitor_bingfifo.fifo + drop, drop);
+                    memmove(monitor_bingfifo.fifo, monitor_bingfifo.fifo + drop, monitor_bingfifo.len - drop);
                     monitor_bingfifo.len -= drop;
                 }
-                monitor_bingfifo.expect_len = monitor_bingfifo.len + expect;
             }
+            monitor_bingfifo.expect_len = monitor_bingfifo.len + expect;
 #if (CONFIG_MONITOR_DBG_LEVEL >= MONITOR_DBG_LOG)
             debug_printf((uint8_t *)"last");
 #endif

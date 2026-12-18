@@ -1,0 +1,71 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "beb44ed8-7622-45cf-bbfb-b2d5b9d8c208")
+	(paper "A4")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevA")
+		(date "2024-09-29")
+		(rev "C")
+	)
+	(lib_symbols)
+	(text "System Block Diagram"
+		(exclude_from_sim no)
+		(at 190.5 171.45 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.6)
+				(bold yes)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9deab7f-ed3e-48f7-8bc9-1a3908b10f78")
+	)
+	(sheet
+		(at 97.79 50.8)
+		(size 73.66 48.26)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f1049d94-3709-48ef-97b5-91120e738f00")
+		(property "Sheetname" "MAINENTRY"
+			(at 97.79 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Sheetfile" "MAINENTRY.kicad_sch"
+			(at 97.79 99.6446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SDMF"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

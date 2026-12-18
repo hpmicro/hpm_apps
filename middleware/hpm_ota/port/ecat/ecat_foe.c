@@ -13,6 +13,7 @@
 #include "hpm_ecat_foe.h"
 #include "hpm_flash.h"
 #include "ota_port.h"
+#include "hpm_timer.h"
 
 extern bool foe_reset_request;
 
@@ -27,6 +28,8 @@ int hpm_ota_init(void)
         {
         }
     }
+
+    hpm_timer_init();
 
     board_init_ethercat(HPM_ESC); /* init ESC function pins */
     board_init_switch_led();      /* init switch and led for ECAT display */

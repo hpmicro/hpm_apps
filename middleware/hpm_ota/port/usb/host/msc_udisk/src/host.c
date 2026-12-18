@@ -18,6 +18,7 @@
 #include "hpm_ota.h"
 #include "hpm_flash.h"
 #include "ota_port.h"
+#include "hpm_timer.h"
 
 /*---------------------------------------------------------------------*
  * Macro Enum Declaration
@@ -362,6 +363,7 @@ int hpm_ota_init(void)
         {
         }
     }
+    hpm_timer_init();
     board_init_led_pins();
     if (BOARD_TUH_RHPORT == 0) {
         board_init_usb(HPM_USB0);

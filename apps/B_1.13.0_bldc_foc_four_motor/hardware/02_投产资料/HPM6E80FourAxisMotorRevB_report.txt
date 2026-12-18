@@ -1,0 +1,57 @@
+PCB 统计报告
+=====================
+- 日期: 2026/8/21 16:13:40
+- 工程: HPM6E80FourAxisMotorRevB
+- 电路板名称: HPM6E80FourAxisMotorRevB
+
+电路板
+-----
+- 宽度: 9748.04 mils
+- 高度: 5519.09 mils
+- 区: 53784014.92 mils²
+
+焊盘
+----
+- 通孔: 200
+- 贴片: 2848
+- 连接器: 0
+- 非金属化 (NPTH): 8
+
+过孔
+----
+- 通孔: 3675
+- 盲孔/埋孔: 0
+- 微孔: 0
+
+元件
+----------
+
+|           |  顶层 |  底层 |  合计 |
+|-----------|-----|-----|-----|
+|直插 (THT):  | 156 |   4 | 160 |
+|贴片:        | 487 | 200 | 687 |
+|未指定:       |  85 |   6 |  91 |
+|总计:        | 728 | 210 | 938 |
+
+钻孔
+-----------
+
+|   数量 | 形状 |        X 尺寸 |        Y 尺寸 |          电镀 | 过孔/焊盘 |    起始层 |       停止层 |
+|------|----|-------------|-------------|-------------|-------|--------|-----------|
+| 3675 | 圆角 |  10.00 mils |  10.00 mils |   金属化 (PTH) |    过孔 | TOP.Cu | BOTTOM.Cu |
+|   68 | 圆角 |  39.37 mils |  39.37 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|   24 | 圆角 |  40.00 mils |  40.00 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|   24 | 圆角 |  35.98 mils |  35.98 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|   20 | 圆角 |  33.46 mils |  33.46 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|   12 | 圆角 |  47.24 mils |  47.24 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|   12 | 圆角 |  70.87 mils |  70.87 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|   12 | 插槽 |  85.00 mils |  45.00 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    8 | 圆角 | 125.98 mils | 125.98 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    4 | 圆角 |  27.56 mils |  27.56 mils | 非金属化 (NPTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    4 | 插槽 |  66.93 mils |  27.56 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    4 | 插槽 |  55.12 mils |  27.56 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    4 | 圆角 | 185.04 mils | 185.04 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    4 | 圆角 | 127.95 mils | 127.95 mils | 非金属化 (NPTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    4 | 圆角 |  74.80 mils |  74.80 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    2 | 圆角 |  62.99 mils |  62.99 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |
+|    2 | 圆角 |  54.72 mils |  54.72 mils |   金属化 (PTH) |    焊盘 | TOP.Cu | BOTTOM.Cu |

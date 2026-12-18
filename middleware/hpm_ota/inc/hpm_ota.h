@@ -109,6 +109,57 @@ typedef struct
  */
 void hpm_ota_soc_reset(void);
 
+#define HPM_BOOT_FLAG_MAGIC       0x48504D4Fu
+
+/**
+ * @brief Set the boot flag to request bootloader entry.
+ */
+static inline void hpm_ota_set_boot_flag(void)
+{
+    *(volatile uint32_t *)HPM_BOOT_FLAG_ADDR = HPM_BOOT_FLAG_MAGIC;
+}
+
+/**
+ * @brief Clear the boot flag.
+ */
+static inline void hpm_ota_clear_boot_flag(void)
+{
+    *(volatile uint32_t *)HPM_BOOT_FLAG_ADDR = 0;
+}
+
+/**
+ * @brief Get the boot flag value.
+ *
+ * @return true if bootloader entry was requested.
+ */
+static inline bool hpm_ota_get_boot_flag(void)
+{
+    return (*(volatile uint32_t *)HPM_BOOT_FLAG_ADDR == HPM_BOOT_FLAG_MAGIC);
+}
+
+/**
+ * @brief Check and clear the boot flag.
+ *
+ * @return true if bootloader entry was requested.
+ */
+static inline bool hpm_ota_consume_boot_flag(void)
+{
+    bool requested = hpm_ota_get_boot_flag();
+    if (requested) {
+        hpm_ota_clear_boot_flag();
+    }
+    return requested;
+}
+
+/**
+ * @brief Set the boot flag and reset to enter the bootloader.
+ */
+static inline void hpm_ota_bootuser_jump(void)
+{
+    hpm_ota_set_boot_flag();
+    hpm_ota_soc_reset();
+}
+
 
 /**
  * @brief IMG max size
@@ -117,6 +168,14 @@ void hpm_ota_soc_reset(void);
  * @param [in] ota_index ota index ;固件包index
  */
 uint32_t hpm_ota_img_maxsize(uint8_t ota_index);
+
+/**
+ * @brief Get the maximum size of the partition containing the specified address.
+ *
+ * @param [in] addr flash partition address (offset or absolute address)
+ * @return partition size, 0 if the address is not in a recognized partition.
+ */
+uint32_t hpm_ota_partition_maxsize(uint32_t addr);
 
 /**
  * @brief hpm ota get now running app index

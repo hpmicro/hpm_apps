@@ -1,0 +1,6824 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "544bf56f-2a95-4cdf-a4e4-1760ca6e507f")
+	(paper "A4")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevB")
+		(date "2026-07-24")
+		(rev "B")
+		(comment 1 "Current_sampling")
+	)
+	(lib_symbols
+		(symbol "00_HPM_power:+3.3VA"
+			(power)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3.3VA"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3.3VA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3VA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0) hide
+					(name "+3.3VA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "00_HPM_power:GND"
+			(power)
+			(pin_names
+				(offset 0.002)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR118"
+				(at -0.254 -3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0.508 -3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 -5.334 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0) hide
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "02_HPM_Resistor:10K_0603"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10K"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+				(at 2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "RC0603FR-0710KL\n"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "YAGEO\n"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "10K_0603_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10K_0603_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "02_HPM_Resistor:10Ω_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10Ω"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+				(at 2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "0402WGF100JTCE"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "UNI-ROYAL(厚声)"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "10Ω_0402_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10Ω_0402_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "02_HPM_Resistor:1K_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1K"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "0402WGF1001TCE"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "UNI-ROYAL(厚声)"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "1K_0402_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1K_0402_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "03_HPM_Capacitance:0.1uF,50V_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "0.1uF,50V"
+				(at -3.81 12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+				(at 3.81 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "0402B104K500NT"
+				(at 2.54 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "SAMSUNG(三星)"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0.1uF,50V_0402_0_1"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0.1uF,50V_0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "03_HPM_Capacitance:10nF,50V_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at -3.81 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10nF,50V"
+				(at -3.81 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+				(at 3.81 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" " CL05B103KB5NNNC"
+				(at 2.54 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "SAMSUNG(三星)"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "10nF,50V_0402_0_1"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10nF,50V_0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "03_HPM_Capacitance:10uF,10V_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at -3.81 15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10uF,10V"
+				(at -3.81 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "03_HPM_Capacitance:C_0402"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "CL05A106MP5NUNC"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" " SAMSUNG(三星)"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "10uF,10V_0402_0_1"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10uF,10V_0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "03_HPM_Capacitance:27pF,50V_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "27pF,50V"
+				(at 1.27 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "03_HPM_Capacitance:C_0402"
+				(at 3.81 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "0402CG270J500NT"
+				(at 2.54 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" " FH(风华) "
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "27pF,50V_0402_0_1"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "27pF,50V_0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "06_HPM_Function_IC:TP2274-SR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 9.398 1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TP2274-SR0"
+				(at 0 -19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "06_HPM_SO:SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL"
+				(at 12.7 -24.13 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "运算放大器 "
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "TP2274-SR"
+				(at 5.08 -11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "3PEAK(思瑞浦)"
+				(at 3.81 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOP65P640X120-14N"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TP2274-SR_1_0"
+				(polyline
+					(pts
+						(xy 1.016 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 7.62) (xy 2.54 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.778) (xy 1.778 3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 7.62) (xy 5.08 10.16)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 10.16 5.08) (xy 0 10.16) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+						(color 0 0 255 1)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 13.97 270)
+					(length 5.08)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 90)
+					(length 5.08)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TP2274-SR_2_0"
+				(polyline
+					(pts
+						(xy 1.016 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 7.62) (xy 2.54 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.778) (xy 1.778 3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 8.89) (xy 2.54 10.16)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 10.16 5.08) (xy 0 10.16) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+						(color 0 0 255 1)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TP2274-SR_3_0"
+				(polyline
+					(pts
+						(xy 1.016 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 7.62) (xy 2.54 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.778) (xy 1.778 3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 8.89) (xy 2.54 10.16)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 10.16 5.08) (xy 0 10.16) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+						(color 0 0 255 1)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TP2274-SR_4_0"
+				(polyline
+					(pts
+						(xy 1.016 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 7.62) (xy 2.54 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.778) (xy 1.778 3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 8.89) (xy 2.54 10.16)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 10.16 5.08) (xy 0 10.16) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+						(color 0 0 255 1)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(junction
+		(at 142.24 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01186fd8-24b8-445c-9fca-af8a7ecfef40")
+	)
+	(junction
+		(at 154.94 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13b1c3da-6591-4340-b43d-1478fd74c1ee")
+	)
+	(junction
+		(at 127 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c79bed4-3a42-41b7-a963-2ec0ce2e9eeb")
+	)
+	(junction
+		(at 154.94 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e4e3adf-b51d-40ac-a0b7-e3a664a2ffeb")
+	)
+	(junction
+		(at 127 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ce3576f-456e-4ddf-ae3c-d7f1febf9b42")
+	)
+	(junction
+		(at 196.85 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "446e42ec-9fdf-46bc-ac45-076d1e476424")
+	)
+	(junction
+		(at 97.79 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "459201a7-65ec-46a9-aa5d-56bdfe5233f4")
+	)
+	(junction
+		(at 120.65 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5492b323-bd47-4c9b-8919-678355eb875d")
+	)
+	(junction
+		(at 120.65 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5943550f-30f9-43bd-80d5-a63e39dbc639")
+	)
+	(junction
+		(at 120.65 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "633a739f-01b3-4bfd-98d6-1bfadcc9c025")
+	)
+	(junction
+		(at 127 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6509e54e-bc36-42ec-91b1-0050cf9b0f06")
+	)
+	(junction
+		(at 158.75 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "695719a9-e730-43e9-900a-c7529002962b")
+	)
+	(junction
+		(at 120.65 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b8b5bf2-2378-4b21-8a3d-33804b2d0427")
+	)
+	(junction
+		(at 120.65 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6cf218fd-a257-4528-934d-065739d36dfb")
+	)
+	(junction
+		(at 97.79 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7212a207-9978-4a6c-8321-1f2cf5caa138")
+	)
+	(junction
+		(at 154.94 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "729653e5-f38b-4659-8607-8d724870102d")
+	)
+	(junction
+		(at 96.52 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "753a07d3-a5f2-469e-a4ba-0325058f9606")
+	)
+	(junction
+		(at 154.94 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "859acaae-58bf-450c-ac31-a513b3474951")
+	)
+	(junction
+		(at 154.94 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9182a7df-fe78-496a-89a6-932df04d8ab1")
+	)
+	(junction
+		(at 154.94 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "927bdb63-e0de-47de-a398-fc3eded5c3b0")
+	)
+	(junction
+		(at 196.85 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad0e90e7-9997-4f86-8a2c-28f583d097f4")
+	)
+	(junction
+		(at 127 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0949f8e-3c74-488a-a0d9-5c6455f90361")
+	)
+	(junction
+		(at 127 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c140096d-e623-4b2b-8faf-dbcbd23330db")
+	)
+	(junction
+		(at 120.65 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da515719-a374-452a-b491-ba5b66ec2548")
+	)
+	(junction
+		(at 196.85 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dbab3a1a-0def-4acd-aade-6275f5be8359")
+	)
+	(junction
+		(at 127 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e57eec20-f975-4437-8e63-0383f9b74a2d")
+	)
+	(junction
+		(at 91.44 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f233ecc2-3026-4d46-a94d-22cd945e1b98")
+	)
+	(wire
+		(pts
+			(xy 154.94 91.44) (xy 152.4 91.44)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "004ba480-7600-4e41-bd24-b856db4acc99")
+	)
+	(wire
+		(pts
+			(xy 120.65 102.87) (xy 120.65 93.98)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "0075dc98-1662-406a-b561-e2c278fc6bc1")
+	)
+	(wire
+		(pts
+			(xy 109.22 138.43) (xy 127 138.43)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "02c5904b-73d3-4eec-9b59-ca2527b593c6")
+	)
+	(wire
+		(pts
+			(xy 109.22 143.51) (xy 120.65 143.51)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "0442be6e-192a-4a24-b1c1-87843123a276")
+	)
+	(wire
+		(pts
+			(xy 127 138.43) (xy 127 128.27)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "04fe0ec1-e373-4cf8-9f48-8ff2d5c313ca")
+	)
+	(wire
+		(pts
+			(xy 96.52 53.34) (xy 91.44 53.34)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "0ac77bda-b962-4dc3-89d4-4f5cd154891a")
+	)
+	(wire
+		(pts
+			(xy 59.69 39.37) (xy 101.6 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0adba0f9-2fd2-4996-a3e1-9f3e096e2e25")
+	)
+	(wire
+		(pts
+			(xy 127 21.59) (xy 137.16 21.59)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "0f5c1d5e-2e4c-493b-9719-32f7443fb238")
+	)
+	(wire
+		(pts
+			(xy 127 39.37) (xy 132.08 39.37)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "1301c902-3eff-4409-b131-d3a993051d89")
+	)
+	(wire
+		(pts
+			(xy 127 128.27) (xy 127 123.19)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "131e5c62-7b60-471e-a75d-3d3c3d92cfc5")
+	)
+	(wire
+		(pts
+			(xy 120.65 143.51) (xy 120.65 152.4)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "195a8660-88ff-4374-9670-180ad02be48f")
+	)
+	(wire
+		(pts
+			(xy 120.65 53.34) (xy 120.65 44.45)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "1abd9b55-de3c-4852-b0a8-ee20c16e01c8")
+	)
+	(wire
+		(pts
+			(xy 144.78 21.59) (xy 154.94 21.59)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "1b0196cd-56fe-407e-be3b-1b3a88948897")
+	)
+	(wire
+		(pts
+			(xy 109.22 88.9) (xy 127 88.9)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "1b35b5b0-fa8d-4341-bda1-c4d83262c8c4")
+	)
+	(wire
+		(pts
+			(xy 101.6 53.34) (xy 96.52 53.34)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "1dcae550-4947-4c74-9a50-a1bff12b1412")
+	)
+	(wire
+		(pts
+			(xy 143.51 128.27) (xy 154.94 128.27)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "23e2bd10-8170-4d3a-9c61-7ac2904467f5")
+	)
+	(wire
+		(pts
+			(xy 196.85 140.97) (xy 213.36 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24eba018-cf40-4a3f-8a28-21c02aae407d")
+	)
+	(wire
+		(pts
+			(xy 193.04 91.44) (xy 196.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "254ab320-8d5a-460a-a78d-2609cde9ff37")
+	)
+	(wire
+		(pts
+			(xy 127 128.27) (xy 135.89 128.27)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "26f1e78f-a4cd-47da-a41d-025c9be13470")
+	)
+	(wire
+		(pts
+			(xy 143.51 78.74) (xy 154.94 78.74)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "29a4f8f1-134f-4e55-b803-bbae63865828")
+	)
+	(wire
+		(pts
+			(xy 142.24 31.75) (xy 142.24 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29c4af49-0c15-4873-806b-b3c8872a5c19")
+	)
+	(wire
+		(pts
+			(xy 97.79 158.75) (xy 97.79 152.4)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "3078226e-3b7d-4c58-adf0-169fa4c2d984")
+	)
+	(wire
+		(pts
+			(xy 127 88.9) (xy 127 78.74)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "320f828d-ac31-421a-be1a-221a1e8f130c")
+	)
+	(wire
+		(pts
+			(xy 154.94 73.66) (xy 154.94 78.74)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "32668800-4e1a-426b-9517-5ffc2c740319")
+	)
+	(wire
+		(pts
+			(xy 111.76 158.75) (xy 120.65 158.75)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "3351c5f9-6bab-4cb5-ba25-495df0b1c6a1")
+	)
+	(wire
+		(pts
+			(xy 120.65 93.98) (xy 132.08 93.98)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "37d21593-c78f-487c-aeb9-1379d3459e5e")
+	)
+	(wire
+		(pts
+			(xy 110.49 59.69) (xy 120.65 59.69)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "38d36359-4313-4e9b-b674-14cfe9530402")
+	)
+	(wire
+		(pts
+			(xy 143.51 123.19) (xy 154.94 123.19)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "3ab275ff-f562-48c3-9117-a67b2938a3e3")
+	)
+	(wire
+		(pts
+			(xy 127 26.67) (xy 127 39.37)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "410782f0-c811-4e6e-ab5d-389f1838818a")
+	)
+	(wire
+		(pts
+			(xy 127 26.67) (xy 137.16 26.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "4aaef3d5-ef0d-4eeb-807e-6828352eb8b2")
+	)
+	(wire
+		(pts
+			(xy 130.81 52.07) (xy 142.24 52.07)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "4b9c474a-851a-456d-8df9-dd26f606d57f")
+	)
+	(wire
+		(pts
+			(xy 120.65 44.45) (xy 132.08 44.45)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "4e50aa05-f587-48d6-ab34-5063f95aec19")
+	)
+	(wire
+		(pts
+			(xy 110.49 102.87) (xy 120.65 102.87)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "4f3cd104-f427-4fb2-990c-2e68475c334c")
+	)
+	(wire
+		(pts
+			(xy 193.04 140.97) (xy 196.85 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc05c39-0dcc-4c28-8e93-e7d00fc9c2e2")
+	)
+	(wire
+		(pts
+			(xy 142.24 62.23) (xy 142.24 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52dd3da5-4145-4652-9bbe-724f4d778944")
+	)
+	(wire
+		(pts
+			(xy 158.75 52.07) (xy 152.4 52.07)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "568f83f1-7faa-4e89-b074-093e675c2b93")
+	)
+	(wire
+		(pts
+			(xy 109.22 93.98) (xy 120.65 93.98)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "56d5162f-7b8d-430b-b11a-87c237a5c63b")
+	)
+	(wire
+		(pts
+			(xy 109.22 53.34) (xy 120.65 53.34)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "578de63c-c36f-4344-8d47-99453bdec5ec")
+	)
+	(wire
+		(pts
+			(xy 142.24 31.75) (xy 147.32 31.75)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "585e5926-3993-456a-8bdf-8d1ff79d6188")
+	)
+	(wire
+		(pts
+			(xy 91.44 102.87) (xy 91.44 152.4)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "5b9556cb-0284-45ca-a541-5d6ab947f917")
+	)
+	(wire
+		(pts
+			(xy 160.02 41.91) (xy 185.42 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5be87f2b-8ec7-4643-8237-3fde3d45a204")
+	)
+	(wire
+		(pts
+			(xy 59.69 44.45) (xy 101.6 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "609c6193-5ea0-4a48-be9e-26d59f91200c")
+	)
+	(wire
+		(pts
+			(xy 120.65 59.69) (xy 120.65 53.34)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "6340f4c2-5df5-489e-9c22-053b1502351a")
+	)
+	(wire
+		(pts
+			(xy 111.76 109.22) (xy 120.65 109.22)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "652d6d0e-4fc6-40c1-acd4-a6529c9ea03a")
+	)
+	(wire
+		(pts
+			(xy 160.02 41.91) (xy 154.94 41.91)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "66b0eda5-25c1-4326-9ab7-190343972e0f")
+	)
+	(wire
+		(pts
+			(xy 154.94 140.97) (xy 152.4 140.97)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "67567507-b7f5-4601-a99c-cddfb3858a90")
+	)
+	(wire
+		(pts
+			(xy 102.87 102.87) (xy 97.79 102.87)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "6bb15ed9-78b4-457c-b546-8215a03427dc")
+	)
+	(wire
+		(pts
+			(xy 97.79 109.22) (xy 97.79 102.87)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "6c76f0fb-6618-484f-8032-dd4b9cf6a61d")
+	)
+	(wire
+		(pts
+			(xy 213.36 91.44) (xy 196.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e288ba3-1ce3-49e8-9dab-41cbc50fefc4")
+	)
+	(wire
+		(pts
+			(xy 158.75 52.07) (xy 158.75 62.23)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "7432b592-ed59-4ace-9b5f-21176df3ee89")
+	)
+	(wire
+		(pts
+			(xy 127 73.66) (xy 135.89 73.66)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "79026f5a-0c2b-4ac7-953e-e7d4e570a418")
+	)
+	(wire
+		(pts
+			(xy 144.78 62.23) (xy 142.24 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a555982-30c1-4c81-a592-e03dede81131")
+	)
+	(wire
+		(pts
+			(xy 91.44 53.34) (xy 91.44 102.87)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "84d58568-a235-4472-b7cd-efd8b7953386")
+	)
+	(wire
+		(pts
+			(xy 102.87 152.4) (xy 97.79 152.4)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "88770c3a-d38b-439b-b267-bee00c61a9a2")
+	)
+	(wire
+		(pts
+			(xy 154.94 78.74) (xy 154.94 91.44)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "88fa1707-f703-4321-86f5-dc9f81bf7654")
+	)
+	(wire
+		(pts
+			(xy 59.69 138.43) (xy 101.6 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89b1815c-c34c-47de-8bfb-1e43a1a06596")
+	)
+	(wire
+		(pts
+			(xy 144.78 26.67) (xy 154.94 26.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "8c06ff15-f623-4ec7-8e61-17aa7c8053fc")
+	)
+	(wire
+		(pts
+			(xy 154.94 91.44) (xy 185.42 91.44)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "8e75a26c-f31e-41b6-9e17-565f8d6f5b82")
+	)
+	(wire
+		(pts
+			(xy 154.94 128.27) (xy 154.94 140.97)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "98e2060b-df1a-473f-ba31-c708e4fa0791")
+	)
+	(wire
+		(pts
+			(xy 59.69 88.9) (xy 101.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99e69f17-5efd-458e-a20a-d2b5f064f6c0")
+	)
+	(wire
+		(pts
+			(xy 120.65 152.4) (xy 120.65 158.75)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "a966e425-2f42-48e4-bd04-21d2c8f620b2")
+	)
+	(wire
+		(pts
+			(xy 142.24 52.07) (xy 144.78 52.07)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "ab4bee45-d668-4657-8840-a71d5615c8ff")
+	)
+	(wire
+		(pts
+			(xy 120.65 109.22) (xy 120.65 102.87)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "ac8c8afc-3dab-4847-92b7-162b573230a3")
+	)
+	(wire
+		(pts
+			(xy 154.94 41.91) (xy 152.4 41.91)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "ac99d4b8-3999-4532-a308-1f55070412c8")
+	)
+	(wire
+		(pts
+			(xy 59.69 143.51) (xy 101.6 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4c8b6b3-dbdd-40c8-8dab-3a806cf2e03f")
+	)
+	(wire
+		(pts
+			(xy 127 78.74) (xy 127 73.66)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "b924fce8-4bb7-42da-b7e7-12b0164cc52d")
+	)
+	(wire
+		(pts
+			(xy 158.75 62.23) (xy 152.4 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b954e0ff-d8e2-406b-be61-d847b8e997cd")
+	)
+	(wire
+		(pts
+			(xy 154.94 140.97) (xy 185.42 140.97)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "b95f3fe5-a895-43af-a76d-e27868c3d654")
+	)
+	(wire
+		(pts
+			(xy 127 78.74) (xy 135.89 78.74)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "ba80d307-5e20-4b32-a3b3-3462c5e85b24")
+	)
+	(wire
+		(pts
+			(xy 193.04 41.91) (xy 196.85 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2c21495-82a1-478d-b37b-7bda04543e35")
+	)
+	(wire
+		(pts
+			(xy 104.14 158.75) (xy 97.79 158.75)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "c3f21832-5735-49ce-84f5-e214ac8eb983")
+	)
+	(wire
+		(pts
+			(xy 127 88.9) (xy 132.08 88.9)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "c4586b93-50f9-4f5d-bc89-d6671bf88606")
+	)
+	(wire
+		(pts
+			(xy 91.44 102.87) (xy 97.79 102.87)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "c9c43774-1dce-4b09-b4d4-232fc61b8234")
+	)
+	(wire
+		(pts
+			(xy 104.14 109.22) (xy 97.79 109.22)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "d0c9b8c7-a9af-4f31-8226-0a58f409e28d")
+	)
+	(wire
+		(pts
+			(xy 110.49 152.4) (xy 120.65 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6ecf926-75d1-45ce-a065-ef8079f61694")
+	)
+	(wire
+		(pts
+			(xy 102.87 59.69) (xy 96.52 59.69)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "d9771796-32ca-47e5-b23a-f06eef790bfa")
+	)
+	(wire
+		(pts
+			(xy 109.22 39.37) (xy 127 39.37)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "dc6ae90c-afba-4b6e-ba37-90ae2a351b7c")
+	)
+	(wire
+		(pts
+			(xy 154.94 41.91) (xy 154.94 26.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "de520352-1dd8-4d7c-9292-cd64ff5b010d")
+	)
+	(wire
+		(pts
+			(xy 142.24 49.53) (xy 142.24 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e360f059-0805-4fae-9c0e-068586a92e64")
+	)
+	(wire
+		(pts
+			(xy 127 123.19) (xy 135.89 123.19)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "e7d33fab-4937-47b7-984d-42a938fd84f8")
+	)
+	(wire
+		(pts
+			(xy 127 138.43) (xy 132.08 138.43)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "e81aea6a-aa8a-4b52-9292-09832c0902f3")
+	)
+	(wire
+		(pts
+			(xy 96.52 59.69) (xy 96.52 53.34)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "e9690b80-7b68-4639-9bfc-7fa175119318")
+	)
+	(wire
+		(pts
+			(xy 196.85 41.91) (xy 213.36 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed3e1153-e652-4d61-894d-4bde3e157b7f")
+	)
+	(wire
+		(pts
+			(xy 154.94 123.19) (xy 154.94 128.27)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "f5472e81-5c37-42fe-bc91-2d6bff97410a")
+	)
+	(wire
+		(pts
+			(xy 109.22 44.45) (xy 120.65 44.45)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "f56cf910-1dec-4b9e-b4ab-5f282ad22ae7")
+	)
+	(wire
+		(pts
+			(xy 154.94 26.67) (xy 154.94 21.59)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "f5c3b8ea-f7ab-4e6e-87eb-d4c6178fd3a3")
+	)
+	(wire
+		(pts
+			(xy 91.44 152.4) (xy 97.79 152.4)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "fade655c-0e1a-48fd-9c5f-c8976baf3208")
+	)
+	(wire
+		(pts
+			(xy 143.51 73.66) (xy 154.94 73.66)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "fb8168b9-24dc-4546-be96-82d1aebb82ff")
+	)
+	(wire
+		(pts
+			(xy 59.69 93.98) (xy 101.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe3907a9-2c61-470e-8c30-b38c1fa21978")
+	)
+	(wire
+		(pts
+			(xy 120.65 143.51) (xy 132.08 143.51)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "fe8b0542-5bf3-431d-a6e1-921aa3a92a12")
+	)
+	(wire
+		(pts
+			(xy 127 21.59) (xy 127 26.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(uuid "ff0c86f4-7ad4-44d2-8d73-6316640061dc")
+	)
+	(global_label "DIF1"
+		(shape input)
+		(at 91.44 152.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "320f1722-0ae4-41ae-89b7-8add94b34d60")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 84.2819 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(hierarchical_label "MT_IU_N"
+		(shape input)
+		(at 59.69 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "21b032bc-7ce2-4e26-9921-21690d078f2d")
+	)
+	(hierarchical_label "IVBUS_N"
+		(shape input)
+		(at 59.69 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36557326-f23f-45ac-81e5-ab22f91c0a09")
+	)
+	(hierarchical_label "IV"
+		(shape input)
+		(at 213.36 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54a869a0-ad84-4347-b986-a3029130b69c")
+	)
+	(hierarchical_label "MT_IV_P"
+		(shape input)
+		(at 59.69 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "560a805e-570e-4243-9542-2ed7d6c83b5f")
+	)
+	(hierarchical_label "IU"
+		(shape input)
+		(at 213.36 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad8db83c-6ece-4e32-9029-1092dd7e0c4e")
+	)
+	(hierarchical_label "MT_IU_P"
+		(shape input)
+		(at 59.69 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "afb6cb75-a89e-4ed0-8ae5-a508f7c4eeb7")
+	)
+	(hierarchical_label "IVBUS_P"
+		(shape input)
+		(at 59.69 143.51 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b84580ef-49f3-455a-899c-8bb7a08c03d1")
+	)
+	(hierarchical_label "MT_IV_N"
+		(shape input)
+		(at 59.69 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ca348cd2-88f3-4063-87f0-7288c77c5ebe")
+	)
+	(hierarchical_label "IVBUS"
+		(shape input)
+		(at 213.36 140.97 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d41bf423-c548-46e4-9cb1-abbff298bcce")
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:27pF,50V_0402")
+		(at 139.7 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0772929c-3f31-45a9-aa55-fefb42e894ed")
+		(property "Reference" "C154"
+			(at 137.16 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27pF,50V"
+			(at 152.4 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 147.32 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 139.7 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402CG270J500NT"
+			(at 149.86 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " FH(风华) "
+			(at 144.78 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 139.7 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ca62f23-417d-4025-b647-fa7ce003cdd4")
+		)
+		(pin "2"
+			(uuid "9d515fc3-d4cd-40d4-8585-ec504c5a654f")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C154")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C143")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C165")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:27pF,50V_0402")
+		(at 106.68 152.4 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0aaef4cf-3b0c-4854-934b-2a5345ae0da3")
+		(property "Reference" "C153"
+			(at 104.14 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27pF,50V"
+			(at 119.38 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 114.3 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 106.68 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402CG270J500NT"
+			(at 116.84 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " FH(风华) "
+			(at 111.76 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 106.68 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4dbea9c3-5436-4bb1-912e-a5fef984764b")
+		)
+		(pin "2"
+			(uuid "3d35227d-cd73-4760-aa18-f9caa3c13752")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C153")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C142")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C164")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C129")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 189.23 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "152c7964-19c3-4994-acda-3abdebbbd451")
+		(property "Reference" "R159"
+			(at 189.23 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 189.23 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 191.77 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 190.5 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 190.5 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 189.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fe980036-0807-4d11-b021-3f2073f7ca83")
+		)
+		(pin "2"
+			(uuid "22afcccd-a275-4beb-8e31-65e171314f92")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R159")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R144")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R454")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:1K_0402")
+		(at 105.41 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fcc95b8-972a-41ba-81e6-c0463c674531")
+		(property "Reference" "R146"
+			(at 105.41 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KΩ,0.1%"
+			(at 105.41 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 105.41 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "RT0603BRD071KL"
+			(at 105.41 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " YAGEO(国巨)"
+			(at 105.41 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b15f1bfc-fab9-4da8-add8-d8fe28fd1d07")
+		)
+		(pin "1"
+			(uuid "9a70694c-87df-4224-8268-88a3f145aebb")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R146")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R131")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R165")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 189.23 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fffe5bc-47b9-43d3-9be6-7911d58a66c4")
+		(property "Reference" "R158"
+			(at 189.23 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 189.23 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 191.77 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 190.5 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 190.5 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 189.23 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f5018bef-ff1e-4097-bdd6-65aa6171dfb4")
+		)
+		(pin "2"
+			(uuid "a0784aad-a10c-4455-9838-2dc34d643969")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R158")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R143")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R453")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:+3.3VA")
+		(at 130.81 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "23eab792-4706-4939-bb4e-c5bd1f81ee7f")
+		(property "Reference" "#PWR0226"
+			(at 130.81 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 130.81 48.514 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e015ff47-6298-4f8f-83c6-976e25ab2beb")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "#PWR0226")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "#PWR0220")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "#PWR0232")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:10nF,50V_0402")
+		(at 196.85 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "26df9026-ce7a-49e2-9e16-6d76de0e8a81")
+		(property "Reference" "C160"
+			(at 199.39 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF,50V"
+			(at 199.39 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(at 200.66 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" " CL05B103KB5NNNC"
+			(at 199.39 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "SAMSUNG(三星)"
+			(at 198.12 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 196.85 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "09dcb834-5f62-41c2-bca6-cf0881d4327a")
+		)
+		(pin "2"
+			(uuid "325deb3c-d5f7-40c5-a00f-0236e8bd7415")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C160")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C149")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C172")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C136")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10K_0603")
+		(at 107.95 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "354843a8-8fb4-4d24-8a77-ee55167211e0")
+		(property "Reference" "R152"
+			(at 103.124 108.204 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20K"
+			(at 113.03 108.204 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 110.49 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 107.95 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF2002T5E"
+			(at 109.22 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 109.22 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 107.95 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1e42333c-39cf-4f90-a7dd-3e28a142d341")
+		)
+		(pin "1"
+			(uuid "b0aba0ef-822a-4ddd-9c88-7f67a41e9ad1")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R152")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R137")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R343")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:1K_0402")
+		(at 105.41 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e91a279-e49e-4fc5-a569-bfec897ad170")
+		(property "Reference" "R148"
+			(at 105.41 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KΩ,0.1%"
+			(at 105.41 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "RT0603BRD071KL"
+			(at 105.41 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "YAGEO(国巨)"
+			(at 105.41 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9b2cfc3b-2787-4d43-bae5-3a88dfb475aa")
+		)
+		(pin "1"
+			(uuid "08a95163-4f33-46f0-9e6a-0bb9373fd4c1")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R148")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R133")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R167")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:27pF,50V_0402")
+		(at 139.7 123.19 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "48fe22e5-a5e0-48ce-8a6c-ca2a90184df7")
+		(property "Reference" "C155"
+			(at 137.16 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27pF,50V"
+			(at 152.4 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 147.32 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 139.7 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402CG270J500NT"
+			(at 149.86 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " FH(风华) "
+			(at 144.78 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 139.7 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "32e2c90c-51ac-47d2-9540-afc31b3146f1")
+		)
+		(pin "2"
+			(uuid "c2a4ad7a-3fe0-4aeb-a628-e08de2dc6fcc")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C155")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C144")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C166")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C131")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:0.1uF,50V_0402")
+		(at 148.59 52.07 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4f57d841-0650-4058-b992-9d4cfc44e501")
+		(property "Reference" "C157"
+			(at 147.32 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF,50V"
+			(at 143.51 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(at 140.97 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402B104K500NT"
+			(at 138.43 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "SAMSUNG(三星)"
+			(at 143.51 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 148.59 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "bdf8af3f-825b-40ab-898e-1a3f365a6e6d")
+		)
+		(pin "1"
+			(uuid "7a3b1ff9-e99d-4f93-a766-d6ad40cd83c0")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C157")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C146")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C168")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C133")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:27pF,50V_0402")
+		(at 106.68 102.87 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5648543f-bdf3-4846-9c3b-9a6b0108197e")
+		(property "Reference" "C152"
+			(at 104.14 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27pF,50V"
+			(at 119.38 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 114.3 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 106.68 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402CG270J500NT"
+			(at 116.84 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " FH(风华) "
+			(at 111.76 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 106.68 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e90cc786-5a8a-4b73-80af-26e408bef0fc")
+		)
+		(pin "2"
+			(uuid "9df42414-82ed-4e65-b07d-f7c9eb751444")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C152")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C141")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C163")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:1K_0402")
+		(at 105.41 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5dc3a80b-d024-4d94-b62a-0ffaf8cfe14e")
+		(property "Reference" "R145"
+			(at 105.41 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KΩ,0.1%"
+			(at 105.41 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 105.41 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 39.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "RT0603BRD071KL"
+			(at 105.41 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " YAGEO(国巨)"
+			(at 105.41 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a9cd246f-20f4-4b65-bdd3-ee1fc9d08230")
+		)
+		(pin "1"
+			(uuid "679bc1d5-19ec-4535-ba10-3e2e3671899b")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R145")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R130")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R164")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10K_0603")
+		(at 139.7 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6bfc4ee1-e0e2-4438-b396-45418f1632b3")
+		(property "Reference" "R155"
+			(at 134.874 127.254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20K"
+			(at 144.78 127.254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 142.24 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 139.7 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF2002T5E"
+			(at 140.97 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 140.97 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 139.7 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "65dbf6e9-a1d6-4396-8af3-7bb8082f370c")
+		)
+		(pin "1"
+			(uuid "c59457b4-8412-477f-b8bf-e794494f218f")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R155")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R140")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R449")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:GND")
+		(at 196.85 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "71c99712-5d3b-4e25-a6a7-16e508125e3a")
+		(property "Reference" "#PWR0230"
+			(at 196.596 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 197.358 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 104.394 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "98f7118d-ae14-4064-b5fb-940e221f9bb8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "#PWR0230")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "#PWR0224")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "#PWR0236")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "#PWR0214")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10K_0603")
+		(at 140.97 26.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "761393bb-d049-4eab-8e4c-d34499cfbad8")
+		(property "Reference" "R156"
+			(at 136.144 25.654 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20K"
+			(at 146.05 25.654 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 143.51 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 140.97 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF2002T5E"
+			(at 142.24 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 142.24 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 140.97 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f87f2a86-7fae-456d-9d49-d318532a276a")
+		)
+		(pin "1"
+			(uuid "56879a4f-ed61-45f4-9f32-92ef4dcfe408")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R156")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R141")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R451")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 189.23 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a232484-c585-4503-a22d-e89b727d757d")
+		(property "Reference" "R157"
+			(at 189.23 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 189.23 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 191.77 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 190.5 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 190.5 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 189.23 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "db9e19d0-390e-47fd-93b2-9cec8735d8c7")
+		)
+		(pin "2"
+			(uuid "98225b7d-abd8-44f4-b63f-f5ef085de0c2")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R157")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R142")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R452")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:10nF,50V_0402")
+		(at 196.85 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7d207970-85dc-414d-93a4-1c5ac5e0134e")
+		(property "Reference" "C159"
+			(at 199.39 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF,50V"
+			(at 199.39 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(at 200.66 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" " CL05B103KB5NNNC"
+			(at 199.39 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "SAMSUNG(三星)"
+			(at 198.12 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 196.85 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd19c138-763f-4c82-8106-9ca36d366088")
+		)
+		(pin "2"
+			(uuid "84416ab8-f711-4bd5-a81d-fa6bb6ca0793")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C159")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C148")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C171")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C135")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:27pF,50V_0402")
+		(at 140.97 21.59 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "81d6ef0e-c4c5-422b-ae68-fa428a7da56c")
+		(property "Reference" "C156"
+			(at 138.43 20.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27pF,50V"
+			(at 153.67 20.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 148.59 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 140.97 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 140.97 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402CG270J500NT"
+			(at 151.13 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " FH(风华) "
+			(at 146.05 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 140.97 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "069b42d0-95fe-4975-b8b5-33468ec4b29c")
+		)
+		(pin "2"
+			(uuid "bb113dc1-ae21-4d18-9c73-772f07dd3a48")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C156")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C145")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C167")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C132")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:10nF,50V_0402")
+		(at 196.85 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "864f92ce-30a1-4311-a31f-fcdfa992bec5")
+		(property "Reference" "C161"
+			(at 199.39 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF,50V"
+			(at 199.39 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(at 200.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" " CL05B103KB5NNNC"
+			(at 199.39 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "SAMSUNG(三星)"
+			(at 198.12 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 196.85 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8773fe01-c05f-4ca5-9bc7-ad119875bc48")
+		)
+		(pin "2"
+			(uuid "f1e89739-594d-4ad0-8156-5157f47a1162")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C161")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C150")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C173")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10K_0603")
+		(at 139.7 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "90982826-67ca-489b-b6cf-555a0e6a8722")
+		(property "Reference" "R154"
+			(at 134.874 77.724 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20K"
+			(at 144.78 77.724 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 142.24 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 139.7 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF2002T5E"
+			(at 140.97 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 140.97 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 139.7 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d74a19dd-4bf2-4684-9288-9adeaa2cc90b")
+		)
+		(pin "1"
+			(uuid "fd65fa6e-a323-4661-988f-2a54300ff868")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R154")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R139")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R345")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:1K_0402")
+		(at 105.41 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9330731d-2b17-443f-b119-659374a05fe3")
+		(property "Reference" "R147"
+			(at 105.41 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KΩ,0.1%"
+			(at 105.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 105.41 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "RT0603BRD071KL"
+			(at 105.41 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "YAGEO(国巨)"
+			(at 105.41 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7b0e806d-b03a-47aa-9ece-304bc57c7ccb")
+		)
+		(pin "1"
+			(uuid "db539f03-d5b1-497f-b915-e05fdeb2ebc6")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R147")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R132")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R166")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10K_0603")
+		(at 106.68 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "94d9bd5f-35b8-4773-816f-2c43b949b785")
+		(property "Reference" "R151"
+			(at 101.854 58.674 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20K"
+			(at 111.76 58.674 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 109.22 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 106.68 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF2002T5E"
+			(at 107.95 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 107.95 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 106.68 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c7e1abfe-245b-4650-9cfd-ca9671bcb65d")
+		)
+		(pin "1"
+			(uuid "f3a42895-ac6a-4196-ae2c-c4f45e0c86c3")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R151")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R136")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R342")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10K_0603")
+		(at 107.95 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac1bf1bd-8352-4844-aa2e-5e858540d831")
+		(property "Reference" "R153"
+			(at 103.124 157.734 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "20K"
+			(at 113.03 157.734 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 110.49 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 158.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 107.95 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF2002T5E"
+			(at 109.22 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 109.22 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 107.95 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2842e7cf-7f54-4623-9449-7586ab05b2ee")
+		)
+		(pin "1"
+			(uuid "25c80d3f-f82e-4143-a88e-23dc6c0e0a72")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R153")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R138")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R344")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:1K_0402")
+		(at 105.41 138.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b3f9c9e9-b54d-400e-abed-3f9ce5640c7d")
+		(property "Reference" "R149"
+			(at 105.41 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KΩ,0.1%"
+			(at 105.41 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 105.41 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "RT0603BRD071KL"
+			(at 105.41 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "YAGEO(国巨)"
+			(at 105.41 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c26cdb4e-13c9-42b9-b2d2-3229913e4150")
+		)
+		(pin "1"
+			(uuid "e476590a-6001-4a21-99bf-faa9f4642ea8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R149")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R134")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R337")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "06_HPM_Function_IC:TP2274-SR")
+		(at 137.16 96.52 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b6fa565f-b927-43fd-a89a-ffcf51494ed8")
+		(property "Reference" "U31"
+			(at 139.7 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP2274-SR"
+			(at 134.366 85.344 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "06_HPM_SO:SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL"
+			(at 149.86 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "运算放大器"
+			(at 137.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "TP2274-SR"
+			(at 142.24 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "3PEAK(思瑞浦)"
+			(at 140.97 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 137.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "109bc201-73ed-467d-ae0f-7c2ea0b8e6b0")
+		)
+		(pin "7"
+			(uuid "241938a7-ec62-4ba9-aea5-e67231758b9d")
+		)
+		(pin "12"
+			(uuid "5fedece5-cba1-4029-b95a-bf9e7f092b0c")
+		)
+		(pin "11"
+			(uuid "8ad9f55f-61c6-417c-9a1e-18a61ee362ca")
+		)
+		(pin "1"
+			(uuid "fe05a83e-3e6b-4ba8-8822-468f8b6940a1")
+		)
+		(pin "13"
+			(uuid "97bae05b-d44c-4088-8b94-2232cdac1043")
+		)
+		(pin "2"
+			(uuid "77b588b3-da3d-4994-98d5-12bc3a155667")
+		)
+		(pin "10"
+			(uuid "8681c73b-101b-4446-a648-83009e6812d8")
+		)
+		(pin "5"
+			(uuid "1118fc34-ddab-4327-bf23-cb6b685ce356")
+		)
+		(pin "3"
+			(uuid "dae1d2b4-9903-41a0-bd61-2fb42b4dd776")
+		)
+		(pin "9"
+			(uuid "3ce3fc06-4837-43a7-905e-8c0bce8b1004")
+		)
+		(pin "8"
+			(uuid "8b2b68b4-86e3-4c3a-9fba-9ecf2380d994")
+		)
+		(pin "4"
+			(uuid "1f6e28c1-643b-471b-9fda-2f34a3dd8493")
+		)
+		(pin "6"
+			(uuid "e20775a5-040f-498d-a40a-5d17119c9976")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "U31")
+					(unit 2)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "U18")
+					(unit 2)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "U19")
+					(unit 2)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "U17")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:GND")
+		(at 196.85 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bbb8e702-6de1-486b-9a3f-f41266f654b0")
+		(property "Reference" "#PWR0231"
+			(at 196.596 152.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 197.358 152.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 153.924 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "24bae4a7-b90b-4272-a892-3032af5c5cb2")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "#PWR0231")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "#PWR0225")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "#PWR0237")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "#PWR0215")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:GND")
+		(at 147.32 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd08f414-2578-446a-bad4-e17855af1faf")
+		(property "Reference" "#PWR0227"
+			(at 147.066 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.828 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 37.084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "22eaf3ec-9a80-4e47-883c-10482d707275")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "#PWR0227")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "#PWR0221")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "#PWR0233")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "06_HPM_Function_IC:TP2274-SR")
+		(at 137.16 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0ec8554-ae18-418b-90e0-23f27a6ae2ca")
+		(property "Reference" "U31"
+			(at 135.636 31.496 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP2274-SR"
+			(at 130.048 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "06_HPM_SO:SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL"
+			(at 149.86 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "运算放大器"
+			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "TP2274-SR"
+			(at 142.24 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "3PEAK(思瑞浦)"
+			(at 140.97 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "109bc201-73ed-467d-ae0f-7c2ea0b8e6b1")
+		)
+		(pin "7"
+			(uuid "82c73873-9791-409d-a0cb-f84e6994c619")
+		)
+		(pin "12"
+			(uuid "5fedece5-cba1-4029-b95a-bf9e7f092b0d")
+		)
+		(pin "11"
+			(uuid "bad26527-9ad9-441e-9cfd-0cce1744c908")
+		)
+		(pin "1"
+			(uuid "64eade05-04e7-4337-ae30-554c2f25146b")
+		)
+		(pin "13"
+			(uuid "97bae05b-d44c-4088-8b94-2232cdac1044")
+		)
+		(pin "2"
+			(uuid "af77bc42-0e3f-4fe2-a186-a0b9d205ad23")
+		)
+		(pin "10"
+			(uuid "8681c73b-101b-4446-a648-83009e6812d9")
+		)
+		(pin "5"
+			(uuid "42f18629-6600-4512-a8ce-47b88bf2130c")
+		)
+		(pin "3"
+			(uuid "62dd2ccf-adf8-4123-99dd-38d1324d71bb")
+		)
+		(pin "9"
+			(uuid "3ce3fc06-4837-43a7-905e-8c0bce8b1005")
+		)
+		(pin "8"
+			(uuid "8b2b68b4-86e3-4c3a-9fba-9ecf2380d995")
+		)
+		(pin "4"
+			(uuid "5b57deda-0330-4495-9275-80d0b6a06ef1")
+		)
+		(pin "6"
+			(uuid "81392d38-1982-4857-a6c8-424897545163")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "U31")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "U18")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "U19")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:GND")
+		(at 158.75 62.23 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c1d66289-0ae7-4f0b-b45d-e8d88afc7aaf")
+		(property "Reference" "#PWR0228"
+			(at 162.306 62.484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.306 61.722 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 164.084 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "26976266-438e-440c-a361-e7dcbcd15ec6")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "#PWR0228")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "#PWR0222")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "#PWR0234")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:GND")
+		(at 196.85 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c525a257-f011-4bff-82ff-bf568b139273")
+		(property "Reference" "#PWR0229"
+			(at 196.596 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 197.358 53.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 54.864 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c0a38883-1ba8-4204-86e5-ed8fe99cf6dc")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "#PWR0229")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "#PWR0235")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:10uF,10V_0402")
+		(at 148.59 62.23 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4deacf7-42f3-48b6-864e-140b3340d978")
+		(property "Reference" "C158"
+			(at 148.59 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF,10V"
+			(at 146.05 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 143.51 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 148.59 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "CL05A106MP5NUNC"
+			(at 140.97 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " SAMSUNG(三星)"
+			(at 138.43 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 148.59 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ade69815-e27c-4175-9d9b-be214dd8215b")
+		)
+		(pin "2"
+			(uuid "7fa74f2f-57ba-42c9-acd5-ea49ae62ea4d")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C158")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C147")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C170")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C134")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:27pF,50V_0402")
+		(at 105.41 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ea8e3b33-9a64-40da-9401-e3eff5fe53bf")
+		(property "Reference" "C151"
+			(at 102.87 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "27pF,50V"
+			(at 118.11 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_0402"
+			(at 113.03 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 105.41 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402CG270J500NT"
+			(at 115.57 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " FH(风华) "
+			(at 110.49 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6a3f4ec4-7c53-4f54-a630-06ac1e9d1273")
+		)
+		(pin "2"
+			(uuid "de350a95-1e40-4595-a338-f64df15bcbd5")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "C151")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "C140")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "C162")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "C127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "06_HPM_Function_IC:TP2274-SR")
+		(at 137.16 146.05 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "efa3adbf-5f14-4d7d-afa9-810bb64cc4bb")
+		(property "Reference" "U31"
+			(at 142.24 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP2274-SR"
+			(at 142.24 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "06_HPM_SO:SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL"
+			(at 149.86 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "运算放大器"
+			(at 137.16 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "TP2274-SR"
+			(at 142.24 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "3PEAK(思瑞浦)"
+			(at 140.97 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 137.16 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5c44dd9b-92b3-4c93-99b6-1a19fc7b4d1a")
+		)
+		(pin "11"
+			(uuid "72b8b4af-3f3b-4f0a-b735-7892de56e8ba")
+		)
+		(pin "12"
+			(uuid "f7a71882-11e7-4bdb-bca2-6a9989ab5392")
+		)
+		(pin "13"
+			(uuid "b78a35cd-3d8e-468b-bb16-8f981b32ab28")
+		)
+		(pin "10"
+			(uuid "18ea5d6b-9d67-49fd-8b0c-ee7afbabefb0")
+		)
+		(pin "3"
+			(uuid "42cf96f9-6e94-4eab-8e98-89b233ca7260")
+		)
+		(pin "1"
+			(uuid "0d64b453-1157-4d8e-955d-3148dae56c65")
+		)
+		(pin "6"
+			(uuid "04562f4c-99bd-457c-9a16-ade9cbe11027")
+		)
+		(pin "4"
+			(uuid "eafa87b3-beff-4d23-8648-b027b1205632")
+		)
+		(pin "5"
+			(uuid "ee749c9e-c4c2-408e-9dff-fb075edd99d0")
+		)
+		(pin "14"
+			(uuid "d4e3a6d3-5ded-410f-870b-938be81a488e")
+		)
+		(pin "8"
+			(uuid "fb22bf30-bccd-451e-b1a5-73ac918203d1")
+		)
+		(pin "9"
+			(uuid "6696422c-ee49-4eba-8ca1-43c796fb3ae2")
+		)
+		(pin "7"
+			(uuid "deb24f0b-2d11-4729-8788-154190c0f1af")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "U31")
+					(unit 3)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "U18")
+					(unit 3)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "U19")
+					(unit 3)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "U17")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:1K_0402")
+		(at 105.41 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ff352c5a-afbf-4547-b21b-3ca78d4bfad0")
+		(property "Reference" "R150"
+			(at 105.41 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1KΩ,0.1%"
+			(at 105.41 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 105.41 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 143.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "RT0603BRD071KL"
+			(at 105.41 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "YAGEO(国巨)"
+			(at 105.41 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 105.41 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "436bf84c-2b40-4716-a3b3-442db81d113f")
+		)
+		(pin "1"
+			(uuid "61dd33fe-3cf5-474a-b06e-363c362de210")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/4b9f121a-c81e-4fb5-ae09-1c656ad6cb35"
+					(reference "R150")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/59c72392-ea39-4e95-95bf-3a0a42cfa6ec"
+					(reference "R135")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/9619eb11-5732-417b-8e30-e5d6270171ab"
+					(reference "R341")
+					(unit 1)
+				)
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/1f3a1c34-7e4c-45ed-972f-f90c58db3290/bf58c875-efa9-4aa6-9d4f-26999ba4908b"
+					(reference "R95")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

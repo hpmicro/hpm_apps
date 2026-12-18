@@ -615,6 +615,55 @@ ATTR_WEAK const ota_app_key_t* hpm_ota_get_key_info(void)
     return (ota_app_key_t*)&app_key;
 }
 
+/*
+ * EXiP AES counter word order
+ * HPM_OTA_EXIP_CTR_SWAP is defined by CMake only for SDK < v1.12.0 on the
+ * affected SoCs.
+ */
+#ifdef HPM_OTA_EXIP_CTR_SWAP
+ATTR_RAMFUNC
+static inline void hpm_ota_exip_ctr_swap(exip_region_param_t *param)
+{
+    uint32_t *ctr_32 = (uint32_t *)param->ctr;
+    uint32_t temp = ctr_32[0];
+    ctr_32[0] = ctr_32[1];
+    ctr_32[1] = temp;
+}
+#endif
+
+#ifdef HPM_OTA_EXIP_REGION_CONFIG_WA
+ATTR_RAMFUNC
+static inline bool hpm_ota_exip_region_config(XPI_Type *base, uint32_t index, exip_region_param_t *param)
+{
+    if ((base != HPM_XPI0) || (index >= 4U) || (param == NULL)) {
+        return false;
+    }
+
+    /* ROM exip_region_config writes key words to different regions. */
+    exip_region_context_t ctx;
+    ctx.region_start = param->start;
+    ctx.region_end = param->start + param->len;
+    ctx.index = (uint8_t)index;
+    ctx.enable = true;
+    ctx.valid = true;
+    ctx.lock = false;
+    memcpy(ctx.aes_key, param->key, sizeof(ctx.aes_key));
+    memcpy(&ctx.nonce[0], &param->ctr[4], sizeof(uint32_t));
+    memcpy(&ctx.nonce[4], &param->ctr[0], sizeof(uint32_t));
+    bool result = ROM_API_TABLE_ROOT->exip_api_if->configure_region(base, &ctx) == status_success;
+    ROM_API_TABLE_ROOT->xpi_driver_if->software_reset(base);
+    fencei();
+    return result;
+}
+
+#else
+ATTR_RAMFUNC
+static inline bool hpm_ota_exip_region_config(XPI_Type *base, uint32_t index, const exip_region_param_t *param)
+{
+    return rom_xpi_nor_exip_region_config(base, index, (exip_region_param_t *)param);
+}
+#endif
+
 int hpm_ota_app_exip_config(hpm_app_header_t *app_header, uint8_t appindex)
 {
     (void) appindex;
@@ -626,6 +675,7 @@ int hpm_ota_app_exip_config(hpm_app_header_t *app_header, uint8_t appindex)
     if(appkey == NULL)
         return -1;
     memcpy(&exip_region.key, appkey->exip_region[0].key, 16);
+    /* app key order -> ROM API order, see the EXiP counter word order note */
     memcpy(&exip_region.ctr[0], &appkey->exip_region[0].ctr[4], 4);
     memcpy(&exip_region.ctr[4], &appkey->exip_region[0].ctr[0], 4);
 
@@ -635,7 +685,10 @@ int hpm_ota_app_exip_config(hpm_app_header_t *app_header, uint8_t appindex)
     HPM_LOG_INFO("exip config start:0x%08x, len:0x%08x\r\n", exip_region.start, exip_region.len);
 
     rom_xpi_nor_exip_disable(HPM_XPI0);
-    if(!rom_xpi_nor_exip_region_config(HPM_XPI0, HPM_OTA_USER_EXIP_INDEX, &exip_region))
+#ifdef HPM_OTA_EXIP_CTR_SWAP
+    hpm_ota_exip_ctr_swap(&exip_region);
+#endif
+    if(!hpm_ota_exip_region_config(HPM_XPI0, HPM_OTA_USER_EXIP_INDEX, &exip_region))
         return -2;
 
     rom_xpi_nor_exip_enable(HPM_XPI0);

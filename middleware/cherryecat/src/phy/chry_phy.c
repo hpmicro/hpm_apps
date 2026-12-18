@@ -9,6 +9,7 @@
 #include "phy/chry_phy.h"
 
 #include "phy/chry_phy_dp83848.h"
+#include "phy/chry_phy_dp83825.h"
 #include "phy/chry_phy_dp83847.h"
 #include "phy/chry_phy_jl1111.h"
 #include "phy/chry_phy_ksz8081.h"
@@ -16,9 +17,11 @@
 #include "phy/chry_phy_rtl8201.h"
 #include "phy/chry_phy_rtl8211.h"
 #include "phy/chry_phy_yt8522.h"
+#include "phy/chry_phy_lan8742.h"
 
 const struct chry_phy_driver *g_phy_driver_table[] = {
     &dp83848_driver,
+    &dp83825_driver,
     &dp83847_driver,
     &jl1111_driver,
     &ksz8081_driver,
@@ -26,6 +29,7 @@ const struct chry_phy_driver *g_phy_driver_table[] = {
     &rtl8201_driver,
     &rtl8211_driver,
     &yt8522_driver,
+    &lan8742_driver,
 
 };
 
@@ -38,6 +42,15 @@ int chry_phy_init(struct chry_phy_device *phydev, struct chry_phy_config *config
     uint32_t phy_id;
     bool extended_status = false;
     uint16_t phy_addr;
+
+    if (phydev == NULL || config == NULL) {
+        return -1;
+    }
+
+    phydev->mdio_write = config->mdio_write;
+    phydev->mdio_read = config->mdio_read;
+    phydev->user_data = config->user_data;
+    phydev->phy_port = config->phy_port;
 
     for (uint16_t i = 0; i < 32; i++) {
         phy_addr = i;
@@ -63,7 +76,6 @@ int chry_phy_init(struct chry_phy_device *phydev, struct chry_phy_config *config
     }
 
 phydrv_found:
-    phydev->phy_port = config->phy_port;
     phydev->phy_id = phy_id;
     phydev->phy_addr = phy_addr;
     phydev->driver = phydrv;

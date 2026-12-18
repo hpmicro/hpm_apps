@@ -1,0 +1,10635 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "4d56c405-c8ea-4749-a7b9-475a55c0ed56")
+	(paper "A3")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevA")
+		(date "2026-06-02")
+		(rev "A")
+		(comment 1 "MAINENTRY")
+	)
+	(lib_symbols
+		(symbol "02_HPM_Resistor:0Ω_0603"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0Ω"
+				(at 1.27 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+				(at 2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "0603WAF0000T5E"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "UNI-ROYAL(厚声)"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0Ω_0603_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0Ω_0603_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "02_HPM_Resistor:10Ω_0402"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10Ω"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+				(at 2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "0402WGF100JTCE"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "UNI-ROYAL(厚声)"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "10Ω_0402_0_1"
+				(rectangle
+					(start 2.54 -1.016)
+					(end -2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10Ω_0402_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(junction
+		(at 160.02 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2c7a0a5-a5f9-4d9a-a641-da5c0063aef9")
+	)
+	(junction
+		(at 161.29 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a35f8e44-e6dd-46ae-98bd-0d3672ed663c")
+	)
+	(junction
+		(at 161.29 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cacfde7e-cb96-4c05-b743-daf82f1ab409")
+	)
+	(junction
+		(at 161.29 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcf439d1-dad4-434f-98b8-bb6db38bdd16")
+	)
+	(wire
+		(pts
+			(xy 270.51 95.25) (xy 279.4 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00dbbc9b-0f07-45e0-a0ff-c3615a0b4a2c")
+	)
+	(wire
+		(pts
+			(xy 270.51 73.66) (xy 279.4 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03822930-2a66-4661-90cf-d25d8e671f22")
+	)
+	(wire
+		(pts
+			(xy 328.93 50.8) (xy 335.28 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04777d0f-533f-4964-8892-73ee84eb3863")
+	)
+	(wire
+		(pts
+			(xy 220.98 95.25) (xy 234.95 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04971bd7-d13c-4f06-a4db-29ff1e1b8b6c")
+	)
+	(wire
+		(pts
+			(xy 160.02 90.17) (xy 160.02 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0703cc68-d036-40f7-b9af-cf84ab405948")
+	)
+	(wire
+		(pts
+			(xy 162.56 148.59) (xy 172.72 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0750357f-91fc-4239-b2f7-bc1c6e8fe210")
+	)
+	(wire
+		(pts
+			(xy 270.51 182.88) (xy 292.1 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075f0ecb-17b9-4e87-ac95-7e6819629660")
+	)
+	(wire
+		(pts
+			(xy 387.35 161.29) (xy 378.46 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "077a1a13-a9da-422b-9aa7-fc827c5b00f7")
+	)
+	(wire
+		(pts
+			(xy 166.37 25.4) (xy 161.29 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ea2d86-159c-40ce-9fe3-cb08ea29c4a7")
+	)
+	(wire
+		(pts
+			(xy 173.99 31.75) (xy 184.15 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aec7710-3d46-4d29-a68d-a5635a48853f")
+	)
+	(wire
+		(pts
+			(xy 177.8 21.59) (xy 184.15 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b10e366-d4c8-462e-bea9-034059c47551")
+	)
+	(wire
+		(pts
+			(xy 173.99 90.17) (xy 184.15 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd6a162-7933-40e7-94ab-a066520fe4bb")
+	)
+	(wire
+		(pts
+			(xy 270.51 162.56) (xy 292.1 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d03ac3f-2ef9-437d-9dd6-2d906c6542c6")
+	)
+	(wire
+		(pts
+			(xy 408.94 34.29) (xy 400.05 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2040c8-a751-4d0b-97af-c47ce99fe96a")
+	)
+	(wire
+		(pts
+			(xy 220.98 64.77) (xy 234.95 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e376525-32ba-4c92-a52a-2c790b3ad3a8")
+	)
+	(wire
+		(pts
+			(xy 184.15 157.48) (xy 180.34 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f07c3d7-4291-4078-8347-dc1ab3e63633")
+	)
+	(wire
+		(pts
+			(xy 215.9 261.62) (xy 227.33 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f255677-81b8-4516-9963-5dab2de57cc1")
+	)
+	(wire
+		(pts
+			(xy 215.9 232.41) (xy 223.52 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "110541c6-2e94-4f7f-860a-2be40ac1bc9c")
+	)
+	(wire
+		(pts
+			(xy 378.46 139.7) (xy 387.35 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1292a9e9-45ce-407d-91ef-6489e397f9fa")
+	)
+	(wire
+		(pts
+			(xy 220.98 97.79) (xy 234.95 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "130b66e4-7693-43a0-b577-989e48d05e8b")
+	)
+	(wire
+		(pts
+			(xy 378.46 152.4) (xy 387.35 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "145ae796-4bdc-48e2-a434-c742cc27e6f9")
+	)
+	(bus
+		(pts
+			(xy 74.93 148.59) (xy 85.09 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "149bd618-c205-4fa9-aa08-78c0ee59e1e3")
+	)
+	(wire
+		(pts
+			(xy 270.51 111.76) (xy 292.1 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15aca8e8-c76a-400e-bfa4-b4f41c1ae663")
+	)
+	(wire
+		(pts
+			(xy 270.51 27.94) (xy 279.4 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "166f1a4d-d144-4d46-94af-3ad730ce5752")
+	)
+	(wire
+		(pts
+			(xy 162.56 143.51) (xy 172.72 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16c9e42c-0801-432a-acbd-e91007fb5c1f")
+	)
+	(wire
+		(pts
+			(xy 162.56 157.48) (xy 172.72 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "172da2f3-5556-4106-b86d-54e88e4d5150")
+	)
+	(wire
+		(pts
+			(xy 220.98 33.02) (xy 234.95 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17e6124d-7c9e-4323-8a2e-1db6a1747b89")
+	)
+	(wire
+		(pts
+			(xy 270.51 49.53) (xy 279.4 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19be34ca-1436-4fca-916f-7c985908c80e")
+	)
+	(wire
+		(pts
+			(xy 270.51 156.21) (xy 292.1 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a9bd5cf-6ac4-4c6b-b989-75052b820fd2")
+	)
+	(wire
+		(pts
+			(xy 173.99 95.25) (xy 184.15 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ad04793-73a7-4654-b586-4301effa8589")
+	)
+	(wire
+		(pts
+			(xy 270.51 30.48) (xy 279.4 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c477629-69e3-4237-b6c0-a321fecaab95")
+	)
+	(wire
+		(pts
+			(xy 328.93 69.85) (xy 335.28 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ce253c2-0f26-4180-a813-016b6adc02b0")
+	)
+	(wire
+		(pts
+			(xy 270.51 109.22) (xy 292.1 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d20a883-fb05-4cc6-bb05-61fd1fdc4788")
+	)
+	(wire
+		(pts
+			(xy 220.98 77.47) (xy 234.95 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dab34b7-847b-4441-8682-53ec19adb6d1")
+	)
+	(wire
+		(pts
+			(xy 215.9 217.17) (xy 223.52 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de4430a-6d89-48a7-816b-59a569de11bf")
+	)
+	(wire
+		(pts
+			(xy 342.9 26.67) (xy 351.79 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "209c628f-00d3-4eb4-b7b1-83781fc474a2")
+	)
+	(wire
+		(pts
+			(xy 166.37 73.66) (xy 161.29 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d73ba4-6b90-4969-a275-d93c925ea92e")
+	)
+	(wire
+		(pts
+			(xy 184.15 135.89) (xy 180.34 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "229fadd0-0071-4eca-9eb6-70bbe2b37599")
+	)
+	(wire
+		(pts
+			(xy 173.99 25.4) (xy 184.15 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22b7de72-9cdc-4d34-8a49-96fa4891f580")
+	)
+	(wire
+		(pts
+			(xy 215.9 222.25) (xy 223.52 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23d35bd0-2366-422a-b382-246236998efd")
+	)
+	(wire
+		(pts
+			(xy 328.93 59.69) (xy 335.28 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25415f04-3406-4a9b-8ffa-8d82f0fd2fe9")
+	)
+	(wire
+		(pts
+			(xy 328.93 45.72) (xy 335.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26bf2294-67f8-4aa7-ab3d-19eb0cec3000")
+	)
+	(wire
+		(pts
+			(xy 127 31.75) (xy 137.16 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27a6ee77-b2c2-4973-872b-cb19885487b9")
+	)
+	(wire
+		(pts
+			(xy 342.9 40.64) (xy 351.79 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f8ecba-cdc8-47cb-a8ab-32469a0d419d")
+	)
+	(wire
+		(pts
+			(xy 378.46 130.81) (xy 387.35 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ac92e52-a977-4e99-84b6-4bb12a5d012b")
+	)
+	(wire
+		(pts
+			(xy 328.93 85.09) (xy 335.28 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b2de565-436e-4208-b55c-7da2854ccfd5")
+	)
+	(wire
+		(pts
+			(xy 270.51 118.11) (xy 292.1 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba52172-c4c0-4a41-b6a9-a50c04f1be64")
+	)
+	(wire
+		(pts
+			(xy 342.9 59.69) (xy 351.79 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d040ba2-343f-4deb-9797-4689c7f20ef3")
+	)
+	(wire
+		(pts
+			(xy 166.37 45.72) (xy 161.29 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d7df989-9b4b-488e-a539-fce5f87e48a6")
+	)
+	(wire
+		(pts
+			(xy 270.51 77.47) (xy 279.4 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e1b42d1-aaa4-47f3-beed-8bc3f700e17e")
+	)
+	(wire
+		(pts
+			(xy 328.93 129.54) (xy 342.9 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f95a900-d351-40c8-8295-3779e97da1d4")
+	)
+	(wire
+		(pts
+			(xy 328.93 118.11) (xy 342.9 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fa4dc0e-418d-44c5-a654-5fad6216bb9d")
+	)
+	(wire
+		(pts
+			(xy 160.02 90.17) (xy 166.37 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31e48249-2d41-4530-9ab4-f782a08893bb")
+	)
+	(wire
+		(pts
+			(xy 270.51 234.95) (xy 278.13 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36854eec-b793-4a64-a6d5-19e58b40cac8")
+	)
+	(wire
+		(pts
+			(xy 270.51 152.4) (xy 292.1 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37791b22-fac9-4011-8865-9ba08affa41a")
+	)
+	(wire
+		(pts
+			(xy 215.9 247.65) (xy 223.52 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a6bb58-219b-4dd9-9687-96b9f2eb8906")
+	)
+	(wire
+		(pts
+			(xy 270.51 176.53) (xy 292.1 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab60227-2a5e-4454-a9d0-fabfa5afa8cf")
+	)
+	(wire
+		(pts
+			(xy 328.93 143.51) (xy 342.9 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f14f7de-9ce3-4f2f-8c72-96ef236e5784")
+	)
+	(wire
+		(pts
+			(xy 270.51 240.03) (xy 278.13 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4188ddd5-c6d8-4de2-81b2-c60a48163d2a")
+	)
+	(wire
+		(pts
+			(xy 172.72 119.38) (xy 163.83 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "425f53f8-e5bb-48d4-9956-9414bc8f6c3c")
+	)
+	(wire
+		(pts
+			(xy 270.51 227.33) (xy 278.13 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "435a2068-5251-47dc-bd64-722c049df1d3")
+	)
+	(wire
+		(pts
+			(xy 342.9 162.56) (xy 328.93 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45c3e7f3-1b1d-422a-82cd-11a474273d70")
+	)
+	(wire
+		(pts
+			(xy 184.15 146.05) (xy 180.34 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "475435f9-2888-44a8-aa03-452d36d6aa8c")
+	)
+	(wire
+		(pts
+			(xy 387.35 114.3) (xy 378.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48321c5f-6d15-4d43-a05b-de1b3682b163")
+	)
+	(wire
+		(pts
+			(xy 184.15 133.35) (xy 180.34 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49520507-9bcb-49a3-9ca7-1ce9a5676424")
+	)
+	(wire
+		(pts
+			(xy 220.98 55.88) (xy 234.95 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49b1e2f0-8f5b-4a16-9ca2-f369ca53884c")
+	)
+	(wire
+		(pts
+			(xy 177.8 41.91) (xy 184.15 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49e9bb2a-3eef-4008-a3c7-2b05a5231a89")
+	)
+	(wire
+		(pts
+			(xy 270.51 219.71) (xy 278.13 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aa04246-2ff1-43f4-a7b0-21929e39d892")
+	)
+	(wire
+		(pts
+			(xy 328.93 154.94) (xy 342.9 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c90507d-9c25-4722-a7c7-3ec87bd7d200")
+	)
+	(wire
+		(pts
+			(xy 270.51 58.42) (xy 279.4 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3a4487-7fde-4018-8e76-74746d45280d")
+	)
+	(wire
+		(pts
+			(xy 270.51 142.24) (xy 292.1 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e4189be-5ec7-477f-8b4a-da708db68e92")
+	)
+	(wire
+		(pts
+			(xy 215.9 252.73) (xy 223.52 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f39128b-f3fa-4c8d-844c-f3d1d6ad41f4")
+	)
+	(bus
+		(pts
+			(xy 127 149.86) (xy 137.16 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50b31e80-b4cb-4d28-9ce3-2c389c165f35")
+	)
+	(wire
+		(pts
+			(xy 270.51 135.89) (xy 292.1 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50f68538-b29a-4692-856f-4f4465d2b112")
+	)
+	(wire
+		(pts
+			(xy 184.15 148.59) (xy 180.34 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50fa3024-21ea-46d9-a6b4-3dc725821481")
+	)
+	(wire
+		(pts
+			(xy 220.98 53.34) (xy 234.95 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5139c1a2-8d1a-4dc9-8669-186d93594351")
+	)
+	(wire
+		(pts
+			(xy 270.51 138.43) (xy 292.1 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "523b31ad-3036-4297-be80-66e8823c765b")
+	)
+	(wire
+		(pts
+			(xy 220.98 24.13) (xy 234.95 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52628eaa-fb28-4ef8-8c4d-266b7b86fac9")
+	)
+	(wire
+		(pts
+			(xy 328.93 26.67) (xy 335.28 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53e3dc03-93e0-4ff1-8b28-0db4c94d1ee4")
+	)
+	(wire
+		(pts
+			(xy 328.93 21.59) (xy 335.28 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54d77f22-5915-4850-852a-3f464973ab37")
+	)
+	(wire
+		(pts
+			(xy 270.51 179.07) (xy 292.1 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551e1794-96b2-4e63-816a-f4f986a8afea")
+	)
+	(wire
+		(pts
+			(xy 328.93 31.75) (xy 335.28 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55c79b8b-e32e-44af-a60a-6bec30627711")
+	)
+	(wire
+		(pts
+			(xy 177.8 86.36) (xy 184.15 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57a028c8-c539-485c-b0cf-a8bf073053f4")
+	)
+	(wire
+		(pts
+			(xy 215.9 240.03) (xy 223.52 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f421d5-2199-4c07-b32f-096570506135")
+	)
+	(wire
+		(pts
+			(xy 270.51 124.46) (xy 292.1 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "593f30b2-4b1a-4045-a981-91311494d99c")
+	)
+	(wire
+		(pts
+			(xy 215.9 209.55) (xy 223.52 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5df4343e-b5e2-431d-9a7a-586867c68631")
+	)
+	(wire
+		(pts
+			(xy 270.51 212.09) (xy 278.13 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f635d56-bdbc-4cad-aba5-ce1c5b45f0a2")
+	)
+	(wire
+		(pts
+			(xy 162.56 133.35) (xy 172.72 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f8d2b41-567d-410b-9c84-215400d416c5")
+	)
+	(wire
+		(pts
+			(xy 215.9 214.63) (xy 223.52 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fbef4be-f579-4063-bd8c-65b50a966e2e")
+	)
+	(wire
+		(pts
+			(xy 152.4 90.17) (xy 160.02 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60285a34-723e-4f5d-a214-1af1dffe493f")
+	)
+	(wire
+		(pts
+			(xy 328.93 80.01) (xy 335.28 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "619672af-64b0-49af-9e22-83a1480ad3e1")
+	)
+	(wire
+		(pts
+			(xy 378.46 137.16) (xy 387.35 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62a51f5e-d978-439c-8a94-965b75208684")
+	)
+	(wire
+		(pts
+			(xy 161.29 67.31) (xy 161.29 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6305c774-a52d-4ab3-acfe-c4193d569fab")
+	)
+	(wire
+		(pts
+			(xy 270.51 55.88) (xy 279.4 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6771c20d-11ab-4fee-bd02-76490532ea58")
+	)
+	(wire
+		(pts
+			(xy 177.8 35.56) (xy 184.15 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67d49a8b-3612-4ccf-9e71-42e83b08fd3c")
+	)
+	(wire
+		(pts
+			(xy 184.15 160.02) (xy 180.34 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68597bd0-c974-432b-a3b8-f4063e0d1061")
+	)
+	(wire
+		(pts
+			(xy 342.9 69.85) (xy 351.79 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae67d0a-6898-4deb-ac83-f0941fa973a3")
+	)
+	(wire
+		(pts
+			(xy 220.98 67.31) (xy 234.95 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e8c9fc6-a8cb-407a-b8a4-ec7fcf437aca")
+	)
+	(wire
+		(pts
+			(xy 270.51 214.63) (xy 278.13 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ee2f4e4-88a7-4077-b469-50ce14aba1f9")
+	)
+	(wire
+		(pts
+			(xy 328.93 158.75) (xy 342.9 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f11d48b-dfc4-470d-8633-7e9211d4806d")
+	)
+	(wire
+		(pts
+			(xy 270.51 158.75) (xy 292.1 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722e75d6-91e3-4f89-ac2f-e7bf2d55c4a3")
+	)
+	(wire
+		(pts
+			(xy 328.93 64.77) (xy 335.28 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74fde543-8ee1-45cf-8bc9-e86438ba54bf")
+	)
+	(wire
+		(pts
+			(xy 270.51 86.36) (xy 279.4 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c2ed99-85a5-467f-ae50-0ccff6a4f19d")
+	)
+	(wire
+		(pts
+			(xy 342.9 139.7) (xy 328.93 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7727b1b6-8f3f-49f9-8b6b-fe0d02bca693")
+	)
+	(wire
+		(pts
+			(xy 173.99 52.07) (xy 184.15 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7743874b-cf05-4bcb-9b47-be6f31f191cf")
+	)
+	(wire
+		(pts
+			(xy 378.46 142.24) (xy 387.35 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785a0a4b-0fe8-4026-b5da-5f26a3415767")
+	)
+	(wire
+		(pts
+			(xy 270.51 24.13) (xy 279.4 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "788d19b6-5f58-4888-803b-e198fbdc886f")
+	)
+	(wire
+		(pts
+			(xy 401.32 63.5) (xy 408.94 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79bf2f0b-3aee-4db4-834e-304ff2626f9e")
+	)
+	(wire
+		(pts
+			(xy 328.93 125.73) (xy 342.9 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a79883e-a7ac-482a-9efa-805c6cdcf70e")
+	)
+	(wire
+		(pts
+			(xy 270.51 224.79) (xy 278.13 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b168725-0643-42e4-b8d5-c2805357e9ab")
+	)
+	(wire
+		(pts
+			(xy 160.02 95.25) (xy 166.37 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b42d207-dc46-4774-942f-d67c7d5137e1")
+	)
+	(wire
+		(pts
+			(xy 127 34.29) (xy 137.16 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b585a38-5a88-418b-995b-35e0a513e948")
+	)
+	(wire
+		(pts
+			(xy 270.51 52.07) (xy 279.4 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cb54a30-5141-469f-aab2-d2edd4068977")
+	)
+	(wire
+		(pts
+			(xy 162.56 130.81) (xy 172.72 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d2f29d0-23a2-4391-b192-07a4f7ab7f8a")
+	)
+	(wire
+		(pts
+			(xy 270.51 71.12) (xy 279.4 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d4ba29c-f9a7-487b-b69b-831878f951e4")
+	)
+	(bus
+		(pts
+			(xy 127 72.39) (xy 137.16 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7db266c3-90a4-4d0b-8e10-f2661fe426b9")
+	)
+	(wire
+		(pts
+			(xy 166.37 31.75) (xy 161.29 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e5d1297-641f-45dd-81f6-20fda3394ad3")
+	)
+	(wire
+		(pts
+			(xy 215.9 250.19) (xy 223.52 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e91e5e8-865a-44f5-b282-6e8090389820")
+	)
+	(wire
+		(pts
+			(xy 270.51 92.71) (xy 279.4 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1bdaac-600c-46bd-826e-73a711c30656")
+	)
+	(wire
+		(pts
+			(xy 387.35 111.76) (xy 378.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f475467-9d39-4f4a-b0fe-1288a28a3624")
+	)
+	(wire
+		(pts
+			(xy 161.29 67.31) (xy 166.37 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f547a87-e9e5-49af-b7e1-8b3c249c6396")
+	)
+	(wire
+		(pts
+			(xy 270.51 242.57) (xy 278.13 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f768614-5858-4744-821e-fb8c6f8bca9c")
+	)
+	(wire
+		(pts
+			(xy 177.8 77.47) (xy 184.15 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f9de85b-e1da-47dc-bd42-698da3220acd")
+	)
+	(wire
+		(pts
+			(xy 408.94 31.75) (xy 400.05 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80bdca9d-eebf-48b3-83d2-3b7b6001df34")
+	)
+	(wire
+		(pts
+			(xy 270.51 101.6) (xy 279.4 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83dba2b1-e3a8-441a-93e0-dae8253487bc")
+	)
+	(wire
+		(pts
+			(xy 342.9 45.72) (xy 351.79 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8467f1ae-95dc-49f4-b7f6-87ab4a8f1f35")
+	)
+	(wire
+		(pts
+			(xy 215.9 245.11) (xy 223.52 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85b464b9-da32-4922-9261-74d27ea63c2d")
+	)
+	(wire
+		(pts
+			(xy 342.9 147.32) (xy 328.93 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8825c011-fc24-4088-a08f-27d78a16fefa")
+	)
+	(wire
+		(pts
+			(xy 270.51 255.27) (xy 283.21 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "886919ad-3370-4644-a5dd-f8a1f81f6d82")
+	)
+	(wire
+		(pts
+			(xy 328.93 40.64) (xy 335.28 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bce173e-69ed-4037-a64a-84201c6c8750")
+	)
+	(wire
+		(pts
+			(xy 173.99 45.72) (xy 184.15 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bd5a8a8-f239-43ee-82af-fb25b239f7bb")
+	)
+	(wire
+		(pts
+			(xy 270.51 185.42) (xy 292.1 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c32d604-e124-404c-aaa7-0b9ae0d8dd42")
+	)
+	(wire
+		(pts
+			(xy 215.9 242.57) (xy 223.52 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d2a183d-0c88-400d-bdf5-03173e135189")
+	)
+	(wire
+		(pts
+			(xy 215.9 257.81) (xy 223.52 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dafd5a8-61d9-4be2-91d9-e4aed0be2ba5")
+	)
+	(wire
+		(pts
+			(xy 161.29 52.07) (xy 161.29 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91736c5d-95cd-4ab7-ac01-bbf2431f6eff")
+	)
+	(wire
+		(pts
+			(xy 342.9 31.75) (xy 351.79 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91f1b65c-3383-4f6f-908a-59d4cea9c7c3")
+	)
+	(wire
+		(pts
+			(xy 270.51 88.9) (xy 279.4 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9426130f-86e3-4e8a-872f-7bfbba9f8880")
+	)
+	(wire
+		(pts
+			(xy 184.15 130.81) (xy 180.34 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "945b11fa-d378-4312-a227-537a51482cb0")
+	)
+	(wire
+		(pts
+			(xy 270.51 170.18) (xy 292.1 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95838989-7ada-4ec8-afb0-775eea771280")
+	)
+	(wire
+		(pts
+			(xy 172.72 124.46) (xy 163.83 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96688271-caa9-475a-8b22-e1dd0793c29a")
+	)
+	(wire
+		(pts
+			(xy 162.56 146.05) (xy 172.72 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "975468c6-e67b-4031-8a86-94d95a9e62a4")
+	)
+	(wire
+		(pts
+			(xy 270.51 252.73) (xy 278.13 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97b7271f-a719-42a6-943a-4c204ee6949d")
+	)
+	(wire
+		(pts
+			(xy 342.9 80.01) (xy 351.79 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "991cff1c-f636-4f27-9c35-8a4128a533e3")
+	)
+	(wire
+		(pts
+			(xy 387.35 128.27) (xy 378.46 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "993c0085-5f71-4fdc-a62f-f5c948515ee9")
+	)
+	(wire
+		(pts
+			(xy 328.93 110.49) (xy 342.9 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99ad12c3-2def-467b-8296-7b9d6219e18f")
+	)
+	(wire
+		(pts
+			(xy 184.15 119.38) (xy 180.34 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c539583-7b1a-4ca0-b5eb-d95bddf602b1")
+	)
+	(wire
+		(pts
+			(xy 378.46 116.84) (xy 387.35 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc8b6a4-abab-48ad-bbcc-b16a9772de55")
+	)
+	(wire
+		(pts
+			(xy 172.72 121.92) (xy 163.83 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d940ed6-c681-4180-bd98-2c3f2cba7cb1")
+	)
+	(wire
+		(pts
+			(xy 270.51 132.08) (xy 292.1 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df72c1f-b65e-462b-b37b-a2c2d7f09dd6")
+	)
+	(wire
+		(pts
+			(xy 177.8 99.06) (xy 184.15 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0ba7d0-f0b6-471e-a6c1-5423bc6cc242")
+	)
+	(wire
+		(pts
+			(xy 270.51 237.49) (xy 278.13 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ed5f209-b3b8-422f-984b-61e41e81fcf3")
+	)
+	(wire
+		(pts
+			(xy 270.51 34.29) (xy 279.4 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f46aebe-093e-47f3-86a9-64fb64545e26")
+	)
+	(wire
+		(pts
+			(xy 270.51 80.01) (xy 279.4 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a14e9aa7-49b5-4024-af54-43ab38fd586f")
+	)
+	(wire
+		(pts
+			(xy 270.51 247.65) (xy 278.13 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2e0519a-a502-48f8-9d64-19775117b566")
+	)
+	(wire
+		(pts
+			(xy 270.51 121.92) (xy 292.1 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a30b5b44-9ce0-45a4-afe5-0f3795bfc752")
+	)
+	(wire
+		(pts
+			(xy 270.51 144.78) (xy 292.1 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3766ba8-eb93-412a-a6d2-a6f87ef2f40a")
+	)
+	(wire
+		(pts
+			(xy 220.98 85.09) (xy 234.95 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3a02475-e84f-40a0-bceb-37470f390815")
+	)
+	(wire
+		(pts
+			(xy 177.8 63.5) (xy 184.15 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4604ebc-8446-46e5-af79-f01ccd9b01f9")
+	)
+	(wire
+		(pts
+			(xy 215.9 219.71) (xy 223.52 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a3816e-b919-41ee-aa66-71e8d46a9b07")
+	)
+	(wire
+		(pts
+			(xy 162.56 135.89) (xy 172.72 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7dfb8fd-cd55-45f1-8c13-4a27ea14a104")
+	)
+	(wire
+		(pts
+			(xy 153.67 25.4) (xy 161.29 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8cd1d4b-bded-4806-82b8-433012bffb89")
+	)
+	(wire
+		(pts
+			(xy 215.9 255.27) (xy 223.52 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9aec8e4-69dd-4c2f-a414-4471d5e37976")
+	)
+	(bus
+		(pts
+			(xy 74.93 72.39) (xy 85.09 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aadc6dc3-e638-4c4c-95e8-2adddb72c553")
+	)
+	(wire
+		(pts
+			(xy 220.98 74.93) (xy 234.95 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abe1213d-7804-4b50-9bab-caf151aa06d3")
+	)
+	(wire
+		(pts
+			(xy 270.51 149.86) (xy 292.1 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae2a9fca-17fc-49ae-a8d8-d99d0c702d26")
+	)
+	(wire
+		(pts
+			(xy 270.51 222.25) (xy 278.13 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae9091a7-6e97-4372-853b-23002b0aca2d")
+	)
+	(wire
+		(pts
+			(xy 270.51 229.87) (xy 278.13 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0b94760-372b-4d98-adfe-d4588af3aa18")
+	)
+	(wire
+		(pts
+			(xy 215.9 229.87) (xy 223.52 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0d936e1-8b54-457e-9e95-cb7787b496f8")
+	)
+	(wire
+		(pts
+			(xy 270.51 36.83) (xy 279.4 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3414adb-5050-47eb-9ad2-2429c7287009")
+	)
+	(wire
+		(pts
+			(xy 328.93 133.35) (xy 342.9 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8bfdfeb-7540-498d-b6ed-a4349c494557")
+	)
+	(wire
+		(pts
+			(xy 387.35 157.48) (xy 378.46 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba730b77-8edd-4308-a800-07a546f0dc95")
+	)
+	(wire
+		(pts
+			(xy 270.51 232.41) (xy 278.13 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbd4b3f5-2454-4fa0-889e-ea83c9c2b528")
+	)
+	(wire
+		(pts
+			(xy 378.46 147.32) (xy 387.35 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc46fa01-a46d-4dfc-8f89-0327558dc368")
+	)
+	(wire
+		(pts
+			(xy 378.46 149.86) (xy 387.35 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be82a9b3-49c8-49da-aece-f7fe1e2b8193")
+	)
+	(wire
+		(pts
+			(xy 342.9 85.09) (xy 351.79 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c039396b-ac90-44ea-82a9-7512439ece7f")
+	)
+	(wire
+		(pts
+			(xy 162.56 154.94) (xy 172.72 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c169f633-b3de-455a-a9e4-a4b0afd983ff")
+	)
+	(wire
+		(pts
+			(xy 220.98 21.59) (xy 234.95 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c17bfa13-2564-4089-80fd-9cd5ccb84ed2")
+	)
+	(wire
+		(pts
+			(xy 270.51 115.57) (xy 292.1 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c37f2a5c-e2c4-42b0-8cf7-d196ff231a01")
+	)
+	(wire
+		(pts
+			(xy 270.51 99.06) (xy 279.4 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4cfd5b0-675b-4ee5-853f-8bbc02ae9ab5")
+	)
+	(wire
+		(pts
+			(xy 162.56 160.02) (xy 172.72 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c679b2bf-fc77-4fa6-a878-9d48bc8811a5")
+	)
+	(wire
+		(pts
+			(xy 270.51 21.59) (xy 279.4 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6c54a29-2022-4307-9daa-99090013d2d9")
+	)
+	(wire
+		(pts
+			(xy 270.51 45.72) (xy 279.4 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c84030c4-b972-44e5-b42e-98fc666ae9a4")
+	)
+	(wire
+		(pts
+			(xy 215.9 212.09) (xy 223.52 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8c7bed3-ac88-4b57-802f-eeb5b51d6909")
+	)
+	(wire
+		(pts
+			(xy 270.51 129.54) (xy 292.1 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca787763-250f-4e80-a0c4-df38c50ae646")
+	)
+	(wire
+		(pts
+			(xy 270.51 217.17) (xy 278.13 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb3f1ca1-4441-4158-8452-a7ae6f7d8654")
+	)
+	(wire
+		(pts
+			(xy 184.15 121.92) (xy 180.34 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccff089b-6b3e-4dac-b078-171afbfb0866")
+	)
+	(wire
+		(pts
+			(xy 184.15 143.51) (xy 180.34 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdd121d0-b257-4f9f-8b33-5bee508e1a60")
+	)
+	(wire
+		(pts
+			(xy 270.51 165.1) (xy 292.1 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdfd28bd-a614-4366-af02-2166fd0db38f")
+	)
+	(wire
+		(pts
+			(xy 153.67 67.31) (xy 161.29 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ced8441d-bb7e-4836-bcfc-42fb3b98be69")
+	)
+	(wire
+		(pts
+			(xy 184.15 154.94) (xy 180.34 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0f033e7-50c8-41e8-9a0e-c2773ec71b1e")
+	)
+	(wire
+		(pts
+			(xy 270.51 209.55) (xy 278.13 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d31d6452-6442-4153-b126-87a12cfcf208")
+	)
+	(wire
+		(pts
+			(xy 270.51 67.31) (xy 279.4 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d584adc8-c039-4517-8459-8c5683791fb8")
+	)
+	(wire
+		(pts
+			(xy 220.98 30.48) (xy 234.95 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8cd1d64-81df-4b26-abb3-c5e114dfb609")
+	)
+	(wire
+		(pts
+			(xy 220.98 87.63) (xy 234.95 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db77c89d-5d9c-4f75-8e0e-d1692f219208")
+	)
+	(wire
+		(pts
+			(xy 342.9 21.59) (xy 351.79 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db946de6-8033-425c-9945-016094dc0a5a")
+	)
+	(wire
+		(pts
+			(xy 328.93 90.17) (xy 335.28 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db9c5394-ddd4-4206-8f91-c76e30bb37c1")
+	)
+	(wire
+		(pts
+			(xy 342.9 90.17) (xy 351.79 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd1615ad-4878-42bb-9f2b-7d61825a3feb")
+	)
+	(wire
+		(pts
+			(xy 270.51 64.77) (xy 279.4 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de1b17df-2cf6-4b72-bd9b-50751f965711")
+	)
+	(wire
+		(pts
+			(xy 400.05 26.67) (xy 408.94 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff98c5a-3fe8-4a21-ab30-c59b9937c007")
+	)
+	(wire
+		(pts
+			(xy 215.9 237.49) (xy 223.52 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e22d93ba-b72a-4ad6-b634-97c4f40fc6d2")
+	)
+	(wire
+		(pts
+			(xy 270.51 250.19) (xy 278.13 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e23cb7ec-ac57-4443-9844-be7ebd22883d")
+	)
+	(bus
+		(pts
+			(xy 127 147.32) (xy 137.16 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2a38273-5806-45c7-80a8-1a8c75c8e2a1")
+	)
+	(wire
+		(pts
+			(xy 184.15 124.46) (xy 180.34 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e474ca0d-830f-45c1-aa0f-6441a58dce35")
+	)
+	(bus
+		(pts
+			(xy 74.93 111.76) (xy 85.09 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e506da00-b9d5-4cca-8fa8-e8b7b22572f8")
+	)
+	(wire
+		(pts
+			(xy 270.51 43.18) (xy 279.4 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e511f4d3-3da9-442c-b621-9a44f88b66df")
+	)
+	(wire
+		(pts
+			(xy 184.15 67.31) (xy 173.99 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6063872-2b09-462f-9d3e-fa8d50d6104f")
+	)
+	(wire
+		(pts
+			(xy 153.67 45.72) (xy 161.29 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6bbd6d9-2cff-4426-abc2-65895c7da4e0")
+	)
+	(wire
+		(pts
+			(xy 342.9 64.77) (xy 351.79 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6df14f1-c1c8-4b1a-86cd-38c1ca36fecf")
+	)
+	(wire
+		(pts
+			(xy 400.05 24.13) (xy 408.94 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea323e91-25a6-4e42-85d2-fb2200a79310")
+	)
+	(wire
+		(pts
+			(xy 166.37 52.07) (xy 161.29 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb7e62a6-32d6-4c39-a39c-14f376328ea9")
+	)
+	(wire
+		(pts
+			(xy 220.98 43.18) (xy 234.95 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc33185-27fc-4778-9c4e-ac3315a0f080")
+	)
+	(wire
+		(pts
+			(xy 177.8 55.88) (xy 184.15 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee1e5329-8b77-43ff-bd89-82ca2fb22534")
+	)
+	(wire
+		(pts
+			(xy 270.51 245.11) (xy 278.13 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee3e3e2d-8071-46de-8604-fc1945f9030a")
+	)
+	(wire
+		(pts
+			(xy 220.98 45.72) (xy 234.95 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1eb4986-c738-497b-95f2-a45dd34c1312")
+	)
+	(wire
+		(pts
+			(xy 328.93 114.3) (xy 342.9 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f255208a-5121-4dcf-9b4b-a4c9ec0a85f0")
+	)
+	(wire
+		(pts
+			(xy 215.9 227.33) (xy 223.52 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2dc452c-93a0-4cc3-990e-f36fe9e0a2b6")
+	)
+	(wire
+		(pts
+			(xy 173.99 73.66) (xy 184.15 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51b0b10-004a-4a8b-b8e6-16e1fd8b30c8")
+	)
+	(wire
+		(pts
+			(xy 387.35 125.73) (xy 378.46 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6e53d01-f7a1-4232-9087-e1ecfa89b783")
+	)
+	(bus
+		(pts
+			(xy 74.93 109.22) (xy 85.09 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7ef5aaf-d704-453c-8dd4-ebddbf9dc7c7")
+	)
+	(wire
+		(pts
+			(xy 342.9 50.8) (xy 351.79 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f1e6b2-aeec-4a97-843c-af08c505d399")
+	)
+	(wire
+		(pts
+			(xy 270.51 172.72) (xy 292.1 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f2b74d-825a-453e-8849-f67a36940136")
+	)
+	(bus
+		(pts
+			(xy 127 110.49) (xy 137.16 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8aa6a48-4169-43ac-b304-e250872f4a7d")
+	)
+	(wire
+		(pts
+			(xy 215.9 234.95) (xy 223.52 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcc72f8e-b8bb-4108-9df7-234dbe6e8447")
+	)
+	(wire
+		(pts
+			(xy 161.29 31.75) (xy 161.29 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe30228e-9b20-4d4b-b795-fdf06d9ae691")
+	)
+	(wire
+		(pts
+			(xy 215.9 224.79) (xy 223.52 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe3f97bb-88ce-4f54-9fc7-019069de6ebf")
+	)
+	(text "ADC0"
+		(exclude_from_sim no)
+		(at 335.28 150.876 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "000d9418-ded5-48b5-830c-fb453b055bbe")
+	)
+	(text "TMR1"
+		(exclude_from_sim no)
+		(at 154.94 86.614 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0253ebff-a153-4df8-abf8-21e9cd52f695")
+	)
+	(text "TMR1"
+		(exclude_from_sim no)
+		(at 155.956 64.262 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0829f6f9-2ff3-4623-8e37-f69c019706ac")
+	)
+	(text "PWM0"
+		(exclude_from_sim no)
+		(at 283.718 20.828 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0bb7e6d6-d413-4ffb-b5b2-0b00834bf489")
+	)
+	(text "B4"
+		(exclude_from_sim no)
+		(at 158.75 157.988 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c3c1fd6-b72e-4fd1-9843-0d14a5c8558c")
+	)
+	(text "Z2"
+		(exclude_from_sim no)
+		(at 158.75 136.398 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1394354b-e212-418e-9a72-be965aee2c0d")
+	)
+	(text "ADC1"
+		(exclude_from_sim no)
+		(at 335.534 122.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1c40424f-28f4-400a-9e30-ca3632e47610")
+	)
+	(text "A3"
+		(exclude_from_sim no)
+		(at 158.75 144.018 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ca59cde-f1ab-4d8c-91e9-da01390c25df")
+	)
+	(text "ADC"
+		(exclude_from_sim no)
+		(at 406.4 59.182 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2369a558-8209-45a1-afaa-503203668f68")
+	)
+	(text "SEI2"
+		(exclude_from_sim no)
+		(at 355.092 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "23b103c2-a2d7-4b86-83f8-770eb4f51966")
+	)
+	(text "QEI3"
+		(exclude_from_sim no)
+		(at 160.02 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2d05964f-dfdf-4015-b548-ab7701e3bd9e")
+	)
+	(text "B1"
+		(exclude_from_sim no)
+		(at 158.75 122.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e5633a2-1257-4bde-8f5a-ed4e7024a6d8")
+	)
+	(text "Z3"
+		(exclude_from_sim no)
+		(at 158.75 149.098 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5125ebc1-7cdf-4ec5-9351-0789954a9367")
+	)
+	(text "PWM1"
+		(exclude_from_sim no)
+		(at 283.464 42.164 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5476de7e-e850-4143-bf2b-1760879798d4")
+	)
+	(text "B3"
+		(exclude_from_sim no)
+		(at 158.75 146.558 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "634f6078-3d66-4a13-bd3d-8ad0a6a62f2c")
+	)
+	(text "TMR1"
+		(exclude_from_sim no)
+		(at 155.956 42.418 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6aa33ab8-80ca-4d34-9ac1-772750dacd5b")
+	)
+	(text "ADC2"
+		(exclude_from_sim no)
+		(at 335.534 136.398 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7ee9bc42-e46c-4e54-bcbc-367d9cb96b1a")
+	)
+	(text "TRGM"
+		(exclude_from_sim no)
+		(at 391.414 109.982 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "89e4a97f-3bbe-4e46-8953-e766e324c831")
+	)
+	(text "A1"
+		(exclude_from_sim no)
+		(at 158.75 119.888 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ea74962-3b99-4166-9193-3d3948eb8257")
+	)
+	(text "Z1"
+		(exclude_from_sim no)
+		(at 158.75 124.968 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9637c3cb-90eb-44bf-ba10-264eb8f9acfd")
+	)
+	(text "QEI1"
+		(exclude_from_sim no)
+		(at 160.274 141.224 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9bb12296-8335-4b49-8b6b-1bedc228ed8e")
+	)
+	(text "SEI1"
+		(exclude_from_sim no)
+		(at 354.838 79.502 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a05e410a-c827-44bd-a8b6-b3f8e3aa1a9b")
+	)
+	(text "A4"
+		(exclude_from_sim no)
+		(at 158.75 155.448 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a801035e-8d88-4a59-a1d2-ec18e996e638")
+	)
+	(text "PWM2"
+		(exclude_from_sim no)
+		(at 283.972 64.262 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ac63e2b7-d43e-41b6-a5e6-0ba175c87e7b")
+	)
+	(text "PWM3"
+		(exclude_from_sim no)
+		(at 282.956 85.598 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b4e52724-5759-44f5-ad5e-6180c6cd7b2b")
+	)
+	(text "TMR1"
+		(exclude_from_sim no)
+		(at 156.464 21.844 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b6a6a755-5cdd-4ad1-a1a2-38ced7b949ee")
+	)
+	(text "TMR3"
+		(exclude_from_sim no)
+		(at 390.906 160.782 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b8f004f0-968c-48b5-ac18-c89550b7b462")
+	)
+	(text "SEI3"
+		(exclude_from_sim no)
+		(at 355.346 58.928 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cdadd202-ddf0-44f6-aafa-ef51421397cb")
+	)
+	(text "QEI0"
+		(exclude_from_sim no)
+		(at 160.02 117.094 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d1cca436-60cf-4493-8320-c86c9b9a700a")
+	)
+	(text "A2"
+		(exclude_from_sim no)
+		(at 158.75 131.318 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "da0d0c0d-80c6-44fa-a7eb-2f8d05b325ed")
+	)
+	(text "ADC"
+		(exclude_from_sim no)
+		(at 390.652 156.464 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e6b0a4d5-208f-4023-9157-95a2ea3b6fe9")
+	)
+	(text "SEI0"
+		(exclude_from_sim no)
+		(at 355.6 21.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ed816e43-c252-4fcb-8610-a34f61479147")
+	)
+	(text "Z4"
+		(exclude_from_sim no)
+		(at 158.75 160.528 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "efa9c643-dc97-4512-9e36-f9562af027db")
+	)
+	(text "QEI2"
+		(exclude_from_sim no)
+		(at 160.02 152.908 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f0ad442d-5aa7-4ec1-8ce0-408be734a4ba")
+	)
+	(text "B2"
+		(exclude_from_sim no)
+		(at 158.75 133.858 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0b52dc7-bd56-4d0f-b38a-6336f3bbd527")
+	)
+	(text "ADC3"
+		(exclude_from_sim no)
+		(at 335.788 106.934 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f693195d-4a2f-41c4-8c27-298a568cdfcd")
+	)
+	(label "PE26"
+		(at 387.35 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0243c092-4d36-4c04-8ff5-2ecb3fa6b5cc")
+	)
+	(label "PC15"
+		(at 351.79 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0259792c-6c39-4151-8652-ceaea8561bf6")
+	)
+	(label "PE[0..31]"
+		(at 137.16 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02af578d-6b8c-46de-b683-4b6d49c400d7")
+	)
+	(label "PB29"
+		(at 177.8 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "03f298ea-39ec-4364-8ad0-d125e4d87fc4")
+	)
+	(label "PE0"
+		(at 153.67 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "05dd15d0-1a3e-4d72-8439-201517f73d89")
+	)
+	(label "PC5"
+		(at 351.79 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c44a8a1-bc55-4fe1-88c5-0042cc9ce36d")
+	)
+	(label "PD29"
+		(at 351.79 69.85 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0cfb49b1-fc47-47ef-a723-ba2e628e1f1e")
+	)
+	(label "PZ[0..5]"
+		(at 137.16 149.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1208e620-06af-4789-8b57-5ebf671a5eb0")
+	)
+	(label "PA9"
+		(at 278.13 250.19 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "146e6cfd-34c6-4fb3-b9d1-ef42a8e9d24b")
+	)
+	(label "PC6"
+		(at 163.83 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15496926-ed78-4072-bc11-347134371ef2")
+	)
+	(label "PB27"
+		(at 177.8 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16b5612a-b35b-4bd7-a6b1-0e112f285ecd")
+	)
+	(label "PD21"
+		(at 351.79 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "18f84fc5-2fb2-4fc3-ad00-6cbe7e66a211")
+	)
+	(label "PC16"
+		(at 279.4 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b386b1b-c609-4530-aefb-11da4d84ffe9")
+	)
+	(label "PA1"
+		(at 408.94 24.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b413918-dde7-41d2-beb2-1ec480ba747c")
+	)
+	(label "PD2"
+		(at 279.4 27.94 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e1df452-a096-4cb5-82db-c1c0cca3cbeb")
+	)
+	(label "PE2"
+		(at 153.67 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2166d7bb-2a09-4b81-846b-bc10b18b115a")
+	)
+	(label "ECAT_3.3V"
+		(at 227.33 261.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22327c6f-350d-4e90-8140-f06df6c23f3a")
+	)
+	(label "PD30"
+		(at 162.56 143.51 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23b6988f-162b-4557-8069-1507f589388e")
+	)
+	(label "PF17"
+		(at 332.74 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23d46863-865e-445d-bd03-2b1ffcc0fada")
+	)
+	(label "PB31"
+		(at 177.8 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2548af02-f36e-451a-85c3-00fc25448464")
+	)
+	(label "PA31"
+		(at 278.13 245.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25663036-5701-4232-9e74-2ff8a9f71bc2")
+	)
+	(label "PA26"
+		(at 223.52 232.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26802b95-5f17-44a4-8299-6b219d4c78c3")
+	)
+	(label "USB0_N"
+		(at 408.94 34.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2747fa27-4e78-4c42-9a37-4858e5d2486b")
+	)
+	(label "PC[5..31]"
+		(at 85.09 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "276e991e-af27-4eaf-8ec8-dea73e3f882a")
+	)
+	(label "PC18"
+		(at 279.4 71.12 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "291d701a-75bb-461c-9c9e-f8b31a6ae1c2")
+	)
+	(label "PB22"
+		(at 278.13 237.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a488ca7-9bb6-40af-b9a2-1c623d7ab7dc")
+	)
+	(label "PF18"
+		(at 332.74 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f83fac5-09ce-4d4f-8b10-5786a988d9f7")
+	)
+	(label "PA13"
+		(at 223.52 250.19 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "30ecbe1e-e143-459b-9c9b-5dee58c9147f")
+	)
+	(label "PB13"
+		(at 278.13 212.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3340dfcc-a460-4655-a35d-769a31c78ee4")
+	)
+	(label "PA30"
+		(at 223.52 242.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "346f1259-9c8a-4bb7-a0a8-ba5d5085b161")
+	)
+	(label "PE28"
+		(at 387.35 142.24 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3801226e-7ab6-42fc-8c93-728ac0aec881")
+	)
+	(label "PD3"
+		(at 279.4 30.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "399af395-c8ca-4ad1-8c74-bdcfa0b99e0a")
+	)
+	(label "PD0"
+		(at 279.4 21.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "39d39085-7cc3-4361-8aed-28d45eae1b1e")
+	)
+	(label "PA9"
+		(at 223.52 255.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3b4fd9e7-d8c6-40f8-b9b9-2e56ce33da42")
+	)
+	(label "PB7"
+		(at 177.8 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b8ecdd3-c430-445e-82c4-04d3787adca8")
+	)
+	(label "PE5"
+		(at 153.67 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c510594-eb24-4503-9d03-33e46a56e534")
+	)
+	(label "PE23"
+		(at 387.35 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3d98d162-8189-48ee-915a-c2e2310e72d7")
+	)
+	(label "PA15"
+		(at 223.52 257.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "42216513-8a6b-4e1d-9ada-5035b74eb6fa")
+	)
+	(label "PE31"
+		(at 387.35 152.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "42bb1020-1387-4058-b906-61de6d554c7f")
+	)
+	(label "PD30"
+		(at 351.79 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "43413ea1-bcb6-4025-a765-203cc865a469")
+	)
+	(label "PC15"
+		(at 162.56 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "443c2b35-e7b8-48d1-bfd8-580ffde486bc")
+	)
+	(label "PB12"
+		(at 278.13 209.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "449e4150-46ec-4d54-ba4d-0661e510a27c")
+	)
+	(label "PB[0..31]"
+		(at 137.16 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "44d33fe8-e9c0-4b29-9d85-e56e492e31d1")
+	)
+	(label "PD22"
+		(at 351.79 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "44e7b0b7-3c42-4026-9617-47be0ce380b0")
+	)
+	(label "PF13"
+		(at 332.74 125.73 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "487ca63f-8962-4254-80b5-c921eb66e07f")
+	)
+	(label "PB6"
+		(at 177.8 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a051815-5bac-49b9-a2dc-dc74304cc166")
+	)
+	(label "PD9"
+		(at 279.4 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a66ee27-dda1-4b91-82f8-dc690447de6b")
+	)
+	(label "PB21"
+		(at 278.13 234.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4af99b28-4da6-4dc4-b572-025d13669ef3")
+	)
+	(label "PC6"
+		(at 351.79 26.67 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5207e6bd-8f2e-4077-9f39-1c9a8da73d85")
+	)
+	(label "PA[0..31]"
+		(at 85.09 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "530f27e4-5bf3-4969-958c-dda9a84de037")
+	)
+	(label "PB16"
+		(at 278.13 219.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "53c0c045-39f5-4b43-8176-1454bbcd3bdc")
+	)
+	(label "PA27"
+		(at 223.52 234.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "554ba081-54b5-4ba8-bc18-23930f95c073")
+	)
+	(label "PC26"
+		(at 279.4 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "59eb1da5-c2f9-4469-ac1f-f0c8868e787d")
+	)
+	(label "PB20"
+		(at 278.13 232.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5c180dc9-21ae-401d-9a2c-d657ac6886d1")
+	)
+	(label "PC28"
+		(at 279.4 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5dfa8477-ed32-4f8e-a092-e9fe6ad651b1")
+	)
+	(label "PE22"
+		(at 387.35 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5ecb01f6-92a2-4e45-bb7c-a7bdb5c9bb22")
+	)
+	(label "PB17"
+		(at 278.13 222.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "616aa0d1-0af8-4df1-9c3c-b140a24a8440")
+	)
+	(label "PD23"
+		(at 351.79 80.01 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61b8a511-327f-4474-a048-f9dae3e4bddd")
+	)
+	(label "PC7"
+		(at 351.79 21.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "63152979-bfe8-4f6f-a9eb-11eeb5fd303c")
+	)
+	(label "PD29"
+		(at 162.56 148.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6824e1e7-7ef7-4de2-b0c6-ed8881ba6976")
+	)
+	(label "PD31"
+		(at 162.56 146.05 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69847f95-9d4b-45ab-be12-1cfb89ddc141")
+	)
+	(label "PD31"
+		(at 351.79 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b435973-b065-4995-8704-801017206e53")
+	)
+	(label "PD21"
+		(at 162.56 160.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cd43a48-de9a-4b25-bf3e-e1d9ee2d68e6")
+	)
+	(label "PD4"
+		(at 279.4 34.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f85f31a-1b89-486a-a29c-b68e7266b85c")
+	)
+	(label "PA16"
+		(at 223.52 209.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6fb0029d-f454-4f47-bf79-f5a767f510c6")
+	)
+	(label "PB19"
+		(at 278.13 229.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "74796ef2-88e4-4df9-987b-096b5f700bdb")
+	)
+	(label "PE20"
+		(at 387.35 125.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "75658699-e0a3-48b7-9f89-e1ddc3af0245")
+	)
+	(label "PB8"
+		(at 177.8 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7680cdd2-ae4b-41ca-908c-2220e25420eb")
+	)
+	(label "PB18"
+		(at 278.13 227.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7863cf6b-0166-46df-a7e2-4932ce663a95")
+	)
+	(label "PD8"
+		(at 279.4 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "79afad45-9534-42fa-beb9-68f800d3489f")
+	)
+	(label "PE21"
+		(at 387.35 128.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7a7b4f5a-3520-4c38-956a-818e8b8b0aa9")
+	)
+	(label "PC19"
+		(at 279.4 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7eb3ee38-c367-4a01-9e0f-e3a4124c9a7c")
+	)
+	(label "PF2"
+		(at 332.74 158.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83f3544a-47d8-40a6-9f1b-ad84e259e510")
+	)
+	(label "PC21"
+		(at 279.4 80.01 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "845512e0-2c73-48bc-a9f4-db79d1ec8041")
+	)
+	(label "PB28"
+		(at 177.8 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87fb957b-3f09-4ba6-b24c-98a11c09540b")
+	)
+	(label "PF[0..31]"
+		(at 85.09 148.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "88261b83-220b-49c3-b839-1d63088f9d1a")
+	)
+	(label "PF5"
+		(at 387.35 157.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "88c3599c-4572-4c21-aae7-ae1f1d2471b9")
+	)
+	(label "PB30"
+		(at 177.8 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89501a82-bf69-495e-81e1-06a7c5093303")
+	)
+	(label "PC14"
+		(at 162.56 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e9d02e2-c795-486e-845c-bffd939cd422")
+	)
+	(label "PB9"
+		(at 177.8 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8eba7324-1ca9-4bcc-adc1-370086140834")
+	)
+	(label "PD23"
+		(at 162.56 154.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92160dbf-4b16-41c9-b328-762cae9345be")
+	)
+	(label "PA29"
+		(at 223.52 240.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9221e590-fa7e-4e21-85f9-1a642a194c23")
+	)
+	(label "PE18"
+		(at 387.35 161.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "954d7720-6b0f-4ae4-bbe8-75c83dd817fa")
+	)
+	(label "PA28"
+		(at 223.52 237.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "97d918d6-0d0f-4877-8250-d045b5745408")
+	)
+	(label "PC13"
+		(at 162.56 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9946e55d-d745-4849-bef2-da6eaa672ba0")
+	)
+	(label "PA23"
+		(at 223.52 224.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "994e8963-6205-4f65-94cc-5d9047ea4f48")
+	)
+	(label "PD13"
+		(at 279.4 58.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c74751c-b91c-4efc-ad67-caea71b59513")
+	)
+	(label "PC17"
+		(at 279.4 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9d6cebeb-b6bc-42c5-a3e1-4979cccf8518")
+	)
+	(label "PA18"
+		(at 223.52 214.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9d81e25e-2074-44ea-b7e9-22f0ed2f0a29")
+	)
+	(label "PB2"
+		(at 177.8 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9edf6643-7352-47a1-8fd0-768634d24b82")
+	)
+	(label "PE13"
+		(at 152.4 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fdf8382-29f7-4d4d-b6fd-a662bdf88e25")
+	)
+	(label "PE30"
+		(at 387.35 149.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a08c0d28-040c-4a5c-b1f2-24d820580ec5")
+	)
+	(label "PA22"
+		(at 278.13 224.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a1a45d6d-09a1-4eab-813b-9c7cf9998561")
+	)
+	(label "PA30"
+		(at 278.13 242.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a1b1d072-3bac-4721-9f62-96ccd4093b00")
+	)
+	(label "USB0_N"
+		(at 137.16 34.29 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a537b2b7-f21e-40b6-a551-75fce850afd7")
+	)
+	(label "PY[0..7]"
+		(at 137.16 147.32 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a78e893e-f9ef-45c1-80f0-1c014b8cf61f")
+	)
+	(label "PE29"
+		(at 387.35 147.32 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a9a248e8-05d4-44f4-a764-55cc666771af")
+	)
+	(label "PF26"
+		(at 332.74 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa1bb6bb-f724-4a0a-ad4d-df9d2b683694")
+	)
+	(label "PC7"
+		(at 163.83 119.38 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa54a4e3-1654-4346-81b1-420f73bd9ab9")
+	)
+	(label "PA21"
+		(at 223.52 222.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac6ade17-2191-4ff4-a4d6-3ab1b5f213cb")
+	)
+	(label "PA12"
+		(at 223.52 247.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "acc0a374-3736-4280-8a23-67e574404e9d")
+	)
+	(label "PC27"
+		(at 279.4 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "add15848-292d-4b75-93e9-d31126d0b270")
+	)
+	(label "PB23"
+		(at 278.13 240.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae073739-534a-4353-bfe0-b58e84ab8e1c")
+	)
+	(label "PD12"
+		(at 279.4 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae3d91dd-e118-4f82-8af7-69ce2f9402ea")
+	)
+	(label "PF20"
+		(at 332.74 143.51 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aec302f4-b0c4-411a-b61f-cbbbd8d75baa")
+	)
+	(label "PD22"
+		(at 162.56 157.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aef8a7f0-b644-47ee-af32-dcfce67bf996")
+	)
+	(label "PE25"
+		(at 387.35 116.84 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b50c689a-ec1c-41ab-8b3f-1109f13e0783")
+	)
+	(label "PB24"
+		(at 177.8 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b533773f-6370-4fbc-8c93-b732a7f1f040")
+	)
+	(label "PA10"
+		(at 223.52 252.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc02a392-44bd-467c-9527-94285d85d79f")
+	)
+	(label "PE27"
+		(at 387.35 139.7 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc1a9f17-f6df-46eb-aa49-45b6b2511853")
+	)
+	(label "PA19"
+		(at 223.52 217.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c17720e2-8778-49ad-8bb2-f36cbda82bc4")
+	)
+	(label "PC20"
+		(at 279.4 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c5cc7e81-f1bd-461b-9736-4cc52208f034")
+	)
+	(label "PF10"
+		(at 332.74 154.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6dfaf87-2d43-4f92-9ad7-711b05d7b1fb")
+	)
+	(label "PB14"
+		(at 278.13 214.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c9ebe1cf-f6a7-4406-a397-bb8cd187a7aa")
+	)
+	(label "USB0_P"
+		(at 408.94 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cbaffe4a-ea39-4883-9b19-f0c8d572a21a")
+	)
+	(label "PA24"
+		(at 223.52 227.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cde8a8d7-b9fa-41a2-ac76-6ca58fe8349c")
+	)
+	(label "PB5"
+		(at 177.8 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf43fa88-234c-4c35-a5f1-131d01317c93")
+	)
+	(label "PC5"
+		(at 163.83 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf900ef3-7363-4d7e-bc17-55bfdb677057")
+	)
+	(label "PB4"
+		(at 177.8 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0890bf4-7591-4425-915e-84e6cf503e59")
+	)
+	(label "PC13"
+		(at 351.79 50.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1a8f3a7-9765-4f68-b43f-3f27a259b018")
+	)
+	(label "PA25"
+		(at 223.52 229.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d33ffafd-2aab-49d2-b135-4835aeb11135")
+	)
+	(label "PA17"
+		(at 223.52 212.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d35fd02c-30cb-441c-a37b-7e43aa1f8429")
+	)
+	(label "PE24"
+		(at 387.35 114.3 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d8fafac9-98ea-4e5c-bccf-89c07365d459")
+	)
+	(label "PF19"
+		(at 408.94 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "daa68b59-371a-4cf3-82ee-753cb70a6605")
+	)
+	(label "PD11"
+		(at 279.4 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e00df080-ae90-476f-8863-e47f0c029c60")
+	)
+	(label "PB15"
+		(at 278.13 217.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e0c0fa8b-eb4e-4ced-abf1-818f3e2b8091")
+	)
+	(label "PA31"
+		(at 223.52 245.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e1f70068-e554-4144-a4cd-037ec6ea6052")
+	)
+	(label "PD10"
+		(at 279.4 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e29f55a2-003b-4a5e-9305-57fb7287a37a")
+	)
+	(label "PA0"
+		(at 408.94 26.67 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e712f022-5627-40e2-ba9f-9eaf1b8e27b3")
+	)
+	(label "PB25"
+		(at 177.8 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e734f720-2503-4514-b7d5-db791cccb596")
+	)
+	(label "PB1"
+		(at 177.8 21.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8639806-4bce-4aec-9b11-5b0fe5459fdc")
+	)
+	(label "ECAT_3.3V"
+		(at 283.21 255.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e8afb0ec-9097-4be1-b11c-c082dc50af9e")
+	)
+	(label "PF14"
+		(at 332.74 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9f69ec5-57e0-4213-bcd5-3a1b19f14daf")
+	)
+	(label "USB0_P"
+		(at 137.16 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ebe426d5-945d-454e-8f88-a1363770d377")
+	)
+	(label "PC14"
+		(at 351.79 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f027c679-e2fe-45c1-87e4-3572ddd32572")
+	)
+	(label "PA10"
+		(at 278.13 247.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f228bb16-aee8-4a4e-b74c-34ec0fe8342a")
+	)
+	(label "PC29"
+		(at 279.4 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f2ab6449-3ad4-4888-80a9-cadafca987a1")
+	)
+	(label "PD5"
+		(at 279.4 36.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f41977be-7745-4f3a-8f2e-26e57d8965f2")
+	)
+	(label "PD[0..31]"
+		(at 85.09 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f4b746c2-10b3-425b-b4f3-14d97d62de97")
+	)
+	(label "PC25"
+		(at 279.4 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f62363b7-1a9e-4f80-8bf7-8f59c39a43ef")
+	)
+	(label "PB26"
+		(at 177.8 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f709c883-545a-4464-83a4-1746ce0f6687")
+	)
+	(label "PA11"
+		(at 278.13 252.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f88d3521-46f5-41b8-b028-0838bf9ebc67")
+	)
+	(label "PC24"
+		(at 279.4 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f97f4832-8ba7-458e-89a5-3d4bbc9330e4")
+	)
+	(label "PA20"
+		(at 223.52 219.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "faf159fa-c53a-4c74-88c7-54e77844e53d")
+	)
+	(label "PD1"
+		(at 279.4 24.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fc95554d-28fb-4e3f-bdaa-abfbea12fc95")
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 133.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "023d6e31-17b2-40d3-a8df-f8291628999f")
+		(property "Reference" "R473"
+			(at 171.45 132.334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 133.35 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a591c161-6f3a-418e-ad05-75771d227f9f")
+		)
+		(pin "1"
+			(uuid "03a76455-36e6-4af9-ab26-3aa23ce4e40f")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R473")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "04517dda-1aed-432c-89c5-71406f405470")
+		(property "Reference" "R429"
+			(at 164.592 44.196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 43.942 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "245cc6d8-9405-468a-a207-ace675c5c394")
+		)
+		(pin "2"
+			(uuid "042e799c-deb3-4ff6-938a-4323ab299c43")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R429")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05a74151-1f7f-4564-b5ee-fda9758fa1fc")
+		(property "Reference" "R465"
+			(at 334.01 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 50.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ee1b34d9-6bf5-4081-bd09-bf72917c0757")
+		)
+		(pin "1"
+			(uuid "8606712c-b97f-4d48-8b80-e9fddda6e323")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R465")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "26ee29b1-79b4-4e36-9834-1c222d13d274")
+		(property "Reference" "R475"
+			(at 171.45 142.494 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 143.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "95fae77e-9609-4b7c-b64c-caad3a92f98a")
+		)
+		(pin "1"
+			(uuid "2dd4b133-25a4-4138-84fd-92da3f8cd562")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R475")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ec3d67b-964a-4079-988a-2fefc95d6648")
+		(property "Reference" "R478"
+			(at 171.45 153.924 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c80f5cdb-5918-4847-81a9-51c53b248d08")
+		)
+		(pin "1"
+			(uuid "f6f4c1a0-b8b6-40bc-a9cf-848b6447b537")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R478")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 157.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3112556c-d143-4f60-8551-6d14c6c70a25")
+		(property "Reference" "R479"
+			(at 171.45 156.464 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 157.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "88e8566f-f9bd-4959-a4ba-acb8918960e5")
+		)
+		(pin "1"
+			(uuid "05144279-e5f5-45e2-82b4-0f3802bcfd78")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R479")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c540351-6c90-46f4-8efc-d35c5d484cda")
+		(property "Reference" "R466"
+			(at 334.01 58.674 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 59.69 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "69f7f495-9081-443e-8927-f18d93651bbd")
+		)
+		(pin "1"
+			(uuid "e0aa06e0-d1b4-42b2-8e0b-7bff21bb3d18")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R466")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3eee3f8c-704c-427d-a63b-4b99a07a00d7")
+		(property "Reference" "R467"
+			(at 334.01 63.754 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 64.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1977385b-107b-4de8-ae3f-47da31242193")
+		)
+		(pin "1"
+			(uuid "739b1002-837f-48ad-90fd-3099bc0298bc")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R467")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "400d0583-551b-494d-92a0-ce95da1168f7")
+		(property "Reference" "R468"
+			(at 334.01 68.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1674ee7a-48f7-4e58-bf14-e36643e46d3f")
+		)
+		(pin "1"
+			(uuid "0749c4f8-89e7-42f7-aa14-8413120bc434")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R468")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4db4238a-4a11-4d4c-8632-3eb917c90e07")
+		(property "Reference" "R432"
+			(at 164.592 30.226 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 29.972 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9ed0faa9-4d67-478f-8fc0-8c3c185cb35b")
+		)
+		(pin "2"
+			(uuid "cb5bb5cd-58f4-4695-88f7-88cf76947192")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R432")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "568464db-e285-4349-8ca2-63c1798b5494")
+		(property "Reference" "R470"
+			(at 171.45 120.904 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b2ffea30-91b0-44e9-8835-6396fd2187ff")
+		)
+		(pin "1"
+			(uuid "035b7e56-eaab-40c6-80ad-5482e95d9356")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R470")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5786dbd1-a5e3-4da6-854e-e77141cf7820")
+		(property "Reference" "R426"
+			(at 164.592 93.726 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 93.472 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7cb1e061-157c-4e26-87c3-26c7e8d54921")
+		)
+		(pin "2"
+			(uuid "458af3a1-f583-498a-8ed1-619690755e52")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R426")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "57ca5a44-7452-4053-8bb9-947f134d411f")
+		(property "Reference" "R427"
+			(at 164.592 65.786 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 65.532 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b82c4fa9-3819-477c-b97d-421c97e9e3c5")
+		)
+		(pin "2"
+			(uuid "e2d6e496-53f7-464e-876b-ce405b477df2")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R427")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5939e842-2e48-414a-a06f-973945b924fb")
+		(property "Reference" "R461"
+			(at 334.01 89.154 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1b2854a8-e656-4a4b-ba40-221a87de2ddf")
+		)
+		(pin "1"
+			(uuid "963eb6ab-5124-4fd8-9879-5444e30ff0a4")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R461")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 135.89 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b121b19-74cb-44f2-b256-5cd280ae2e42")
+		(property "Reference" "R474"
+			(at 171.45 134.874 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 135.89 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "063568db-c8b4-4215-a353-793e54c864b5")
+		)
+		(pin "1"
+			(uuid "390d8f34-5a70-4036-88c4-9d9e049d7c10")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R474")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6f118709-b26f-41a4-975e-76553e702598")
+		(property "Reference" "R471"
+			(at 171.45 123.444 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "46f6f591-275f-401d-b11d-2eeae862961b")
+		)
+		(pin "1"
+			(uuid "b6502050-0791-4048-8b98-d190a75dc57c")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R471")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7fe44759-3737-464c-be4a-9cbf056a375f")
+		(property "Reference" "R448"
+			(at 334.01 84.074 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "58e65c3e-0abf-46f9-ac66-88481d50984d")
+		)
+		(pin "1"
+			(uuid "3fcea15b-cb14-448c-9261-cf65cad8f1cc")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R448")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 21.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "98ca1758-6133-4a19-817e-1bc8326442ed")
+		(property "Reference" "R99"
+			(at 334.01 20.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 21.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c5c0f9b6-184d-4df6-bbc7-2fe723314073")
+		)
+		(pin "1"
+			(uuid "cdc532ee-2cbc-4851-a3f1-0778ac6ed499")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e77d256-94c9-46ba-8489-afae1e2f5e19")
+		(property "Reference" "R428"
+			(at 164.592 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 71.882 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba242317-2adb-410e-8201-65e26d40d692")
+		)
+		(pin "2"
+			(uuid "84ff23f2-7576-4eba-9934-3d8c847c34ff")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R428")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 26.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a91cc877-9365-446a-ac16-bcf4e8e461fa")
+		(property "Reference" "R115"
+			(at 334.01 25.654 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3874d868-e0ac-46c1-b031-315c957ec97c")
+		)
+		(pin "1"
+			(uuid "34c884f5-74d6-4831-9628-5ba6a983c137")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac4bd51e-1bfc-4341-816c-4bc52b794686")
+		(property "Reference" "R472"
+			(at 171.45 129.794 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "78222cec-9c36-41ee-b15f-8254fb247481")
+		)
+		(pin "1"
+			(uuid "8fbfcc55-fa44-4512-8a49-ffc096f9d7f0")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R472")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b009d130-8a1b-49d4-87b6-39d25e0c58a8")
+		(property "Reference" "R476"
+			(at 171.45 145.034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 146.05 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "73971072-2e2c-4d34-bf1a-45d13e3f4d47")
+		)
+		(pin "1"
+			(uuid "f88e44f5-be45-477b-9a0b-90cd34b4011f")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R476")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c31e393e-c6bb-46a0-9858-6f5c7dca40f9")
+		(property "Reference" "R431"
+			(at 164.592 23.876 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 23.622 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 25.4 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cec2f685-4620-466e-a628-3ad6e3154ed6")
+		)
+		(pin "2"
+			(uuid "d86f2111-ff5e-4a15-a092-92b0f3e06c2d")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R431")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6c66635-8c52-4ab9-8a1d-3b86c1a35890")
+		(property "Reference" "R430"
+			(at 164.592 50.546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 50.292 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6514be8d-6d09-4bc8-86a5-6217fa8b3f83")
+		)
+		(pin "2"
+			(uuid "05181119-5604-453d-a0d8-5bd0eb3eb8a6")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R430")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "caa33ca7-e3b5-4bc3-9bdb-2c0de13419ba")
+		(property "Reference" "R469"
+			(at 171.45 118.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "594bf157-163a-4682-a4c1-f15b1437af40")
+		)
+		(pin "1"
+			(uuid "d6262d68-954b-406a-bc57-ccec91b6e023")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R469")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "caeb120b-55ec-46dd-a0b3-d87d370f0bea")
+		(property "Reference" "R463"
+			(at 334.01 39.624 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b185a0f4-6ead-4681-99d8-8025dfe5a25a")
+		)
+		(pin "1"
+			(uuid "ea73b570-dd9a-45bd-9003-f0d3a965312c")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R463")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:10Ω_0402")
+		(at 170.18 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d3ce0df5-a645-4c85-bff3-5ed47a085b71")
+		(property "Reference" "R425"
+			(at 164.592 88.646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10Ω"
+			(at 175.26 88.392 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(at 172.72 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 90.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 170.18 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0402WGF100JTCE"
+			(at 171.45 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 171.45 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 170.18 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "97dd526d-7e5c-45c1-b406-3e50bed672c3")
+		)
+		(pin "2"
+			(uuid "90e14589-3066-4fd6-a0af-668342425967")
+		)
+		(instances
+			(project ""
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R425")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d9169051-4134-4233-bd32-a5db5691eac1")
+		(property "Reference" "R480"
+			(at 171.45 159.004 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 160.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "64d9e9ac-5c35-437e-93f7-5e9ba20b1cc5")
+		)
+		(pin "1"
+			(uuid "9b581b3c-b898-4eca-9143-c05ce30c465b")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R480")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da92e814-c18a-4548-937c-972ab5c9a377")
+		(property "Reference" "R446"
+			(at 334.01 30.734 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "20e2ebce-1da4-45d6-b9b3-e49ecba85b6c")
+		)
+		(pin "1"
+			(uuid "3a54a77f-85c8-4d26-b814-43974286a633")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R446")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e970c491-d02f-4077-921b-0c9b72320835")
+		(property "Reference" "R447"
+			(at 334.01 78.994 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 80.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ac5d3354-70ee-4788-a695-e6e012a4483e")
+		)
+		(pin "1"
+			(uuid "724cacf6-f97a-438c-bea6-c6585f7dc7bb")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R447")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 176.53 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f9880be4-8083-4de3-9061-0702ed8d14b5")
+		(property "Reference" "R477"
+			(at 171.45 147.574 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 181.102 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 179.07 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 176.53 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 177.8 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 177.8 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 176.53 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0c640e50-9321-4646-927f-8dc8fa4edb97")
+		)
+		(pin "1"
+			(uuid "a4a7cb72-2380-435e-98c5-4779356f4e0a")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R477")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "02_HPM_Resistor:0Ω_0603")
+		(at 339.09 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f9ad278e-5d0f-451a-b398-7e18f54cbf58")
+		(property "Reference" "R464"
+			(at 334.01 44.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0Ω"
+			(at 343.662 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(at 341.63 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 339.09 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 339.09 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "0603WAF0000T5E"
+			(at 340.36 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "UNI-ROYAL(厚声)"
+			(at 340.36 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 339.09 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e7029309-f04d-4f0b-be47-75a28de723bb")
+		)
+		(pin "1"
+			(uuid "ea4044d3-0cb8-443b-b4b1-e90a1e8a68a0")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(reference "R464")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 179.07 201.93)
+		(size 36.83 64.77)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "00ec6331-320c-41ca-90b3-2a365d4e193d")
+		(property "Sheetname" "ETHERCAT_A"
+			(at 179.07 200.66 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ETHERCAT_A.kicad_sch"
+			(at 179.07 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 215.9 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7bb8f89f-1b4b-4a3d-a28a-0cfda07fa6b6")
+		)
+		(pin "I2C_SDA" input
+			(at 215.9 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "282c8337-e334-48d8-90ec-8c1f973fc5ff")
+		)
+		(pin "PORTA_RXD1" input
+			(at 215.9 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f9bc925b-0959-47f2-aa71-0a0673279ae9")
+		)
+		(pin "PORTA_RX­_ER" input
+			(at 215.9 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f15fc133-00c6-4b2b-b952-a4f88145591d")
+		)
+		(pin "PORTA_RX_DV" input
+			(at 215.9 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8d0646f5-a509-44bd-bf12-0fcd75bda521")
+		)
+		(pin "PORTA_RXD0" input
+			(at 215.9 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "fb4a1152-9f2c-4613-9670-a323bab2703d")
+		)
+		(pin "PORTA_RXC" input
+			(at 215.9 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4b25cfe6-5027-45c3-9791-8cbf24443934")
+		)
+		(pin "PORTA_RXD2" input
+			(at 215.9 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "d30abe42-a8cd-4775-9cc8-609e65f875fe")
+		)
+		(pin "PORTA_TXD2" input
+			(at 215.9 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bc707aa3-f94a-48f2-b99a-55a177c54b5f")
+		)
+		(pin "PORTA_TXD1" input
+			(at 215.9 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "68d25447-d3c1-4bd4-9d8d-33af79d35a32")
+		)
+		(pin "PORTA_TXC" input
+			(at 215.9 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "433d9c81-83ca-481c-b94c-ae4850e5e0ec")
+		)
+		(pin "PORTA_TX_EN" input
+			(at 215.9 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "76f83572-c963-4890-8414-4324f5174b97")
+		)
+		(pin "PORTA_TXD0" input
+			(at 215.9 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3518c570-eded-4b7d-a08d-afeb21bfab08")
+		)
+		(pin "PORTA_TXD3" input
+			(at 215.9 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "17e4f017-d20c-41fe-9d05-fed78de3e0ec")
+		)
+		(pin "PORTA_RXD3" input
+			(at 215.9 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "d996ed99-b45c-4f99-a745-5cc65935795b")
+		)
+		(pin "PORTA_MDIO" input
+			(at 215.9 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "96df7214-9487-4e4c-b253-b48423148848")
+		)
+		(pin "PORTA_MDC" input
+			(at 215.9 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1a4288fa-cf90-4820-8a8b-df0a0fdaba76")
+		)
+		(pin "PORTA_RESET" input
+			(at 215.9 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e6b4b5a2-1a7b-42d9-b521-3a56925d636a")
+		)
+		(pin "PORTA_LINK" input
+			(at 215.9 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f6ab237f-21a1-46a3-8240-dc9147ffa563")
+		)
+		(pin "ECAT_3.3V" input
+			(at 215.9 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3e9a8193-a156-4571-a38a-76a7b6b62262")
+		)
+		(pin "PORTA_XI" input
+			(at 215.9 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "44be3970-efc1-469e-95bc-5313dca0e23e")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 342.9 105.41)
+		(size 35.56 64.77)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "1da139e2-b891-438e-84f1-c886bc00b9a9")
+		(property "Sheetname" "OCP"
+			(at 342.9 104.1596 0)
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "OCP.kicad_sch"
+			(at 342.9 170.9384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "NTC_Board" input
+			(at 378.46 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f7ddc611-e98c-4265-9574-eed063b192c7")
+		)
+		(pin "IV2" input
+			(at 342.9 129.54 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "8a1c8753-f2c4-4621-b12a-4870f6663de4")
+		)
+		(pin "IU2" input
+			(at 342.9 125.73 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "41d24247-bbd5-4a3f-af42-77cc6ee7f4cd")
+		)
+		(pin "IU4" input
+			(at 342.9 154.94 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f275cdb5-1891-4c5f-a962-0451452833ea")
+		)
+		(pin "IV4" input
+			(at 342.9 158.75 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "1695e76e-95f4-40f3-bfe4-207e9a21c021")
+		)
+		(pin "IV3" input
+			(at 342.9 143.51 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "970be93e-2fc5-44f0-9ed9-2ed01e2a90a7")
+		)
+		(pin "IU3" input
+			(at 342.9 139.7 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "1750b665-b48a-4fda-abbe-f8058e1610d0")
+		)
+		(pin "IVBUS3" input
+			(at 342.9 147.32 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d76a453f-1184-46cb-b409-c2f471aaad09")
+		)
+		(pin "IVBUS2" input
+			(at 342.9 133.35 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "035ac935-df29-453b-9999-0402a6701ce4")
+		)
+		(pin "IVBUS4" input
+			(at 342.9 162.56 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "234d2283-25ed-4f38-8da6-9d53609da66d")
+		)
+		(pin "IVBUS1" input
+			(at 342.9 118.11 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f04b7bf8-b78c-42e3-9ac4-ed156dc5c7a6")
+		)
+		(pin "IV1" input
+			(at 342.9 114.3 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "016fa3c6-2422-46a5-a232-576e42bf2871")
+		)
+		(pin "IU1" input
+			(at 342.9 110.49 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "df72d6e0-2c39-4a0d-b043-652f421013ef")
+		)
+		(pin "OCP_V4" input
+			(at 378.46 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "fedd986b-3104-40e9-b63d-8c3bbfd44738")
+		)
+		(pin "OCP_U4" input
+			(at 378.46 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "71c71f09-2645-4d95-9774-9761b82027a7")
+		)
+		(pin "OCP_V1" input
+			(at 378.46 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "872f15da-ed2a-4b78-9586-7c2d091b7dd3")
+		)
+		(pin "OCP_U1" input
+			(at 378.46 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "26121fa0-30c9-4c45-bf51-9135f20e9933")
+		)
+		(pin "OCP_V2" input
+			(at 378.46 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "04911edb-6cbb-4520-9119-2617881c781c")
+		)
+		(pin "OCP_U2" input
+			(at 378.46 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "43bb9219-f2fd-42ca-abd6-a5ead70c6cdf")
+		)
+		(pin "OCP_V3" input
+			(at 378.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0ee0a025-d6fc-421e-8af2-46ed391e627c")
+		)
+		(pin "OCP_U3" input
+			(at 378.46 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6aabe7db-5b7c-43ed-96ae-920fe6e455d1")
+		)
+		(pin "OCP_PWM" input
+			(at 378.46 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "57f29cbe-734d-45ee-b04a-88634d925864")
+		)
+		(pin "OCP_IVBUS4" input
+			(at 378.46 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b477ffd1-2302-499c-88db-b00d025bee69")
+		)
+		(pin "OCP_IVBUS3" input
+			(at 378.46 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "860dc006-c778-4f89-8667-49e69f4aa241")
+		)
+		(pin "OCP_IVBUS1" input
+			(at 378.46 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "96c99952-4d1b-438e-a26a-544febb53bbe")
+		)
+		(pin "OCP_IVBUS2" input
+			(at 378.46 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ad470a96-b085-4f1e-8c58-43869e1743ee")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 292.1 105.41)
+		(size 36.83 86.36)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "1f3a1c34-7e4c-45ed-972f-f90c58db3290")
+		(property "Sheetname" "CS"
+			(at 292.1 104.5246 0)
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CS.kicad_sch"
+			(at 292.608 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "IVBUS1" input
+			(at 328.93 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1d6ce147-20f9-463e-af60-ca7d44098428")
+		)
+		(pin "IU1" input
+			(at 328.93 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "839686d7-ae58-450d-8f57-990a79d17457")
+		)
+		(pin "IV1" input
+			(at 328.93 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4cf22764-4103-4a26-bb90-9fd76104f689")
+		)
+		(pin "IV2" input
+			(at 328.93 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c2323842-2889-4c13-b9c9-4f58c2cba940")
+		)
+		(pin "IU2" input
+			(at 328.93 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2f6ea73e-175d-4592-87bc-de988f843e50")
+		)
+		(pin "IVBUS2" input
+			(at 328.93 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4b6b1bd0-21f8-453a-81c5-5b956108222c")
+		)
+		(pin "IVBUS4" input
+			(at 328.93 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8f4e8311-dd44-4326-b46d-a3656b9d64d7")
+		)
+		(pin "IU4" input
+			(at 328.93 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1d3ec3a8-7bd0-4fec-9fc3-9d5349017174")
+		)
+		(pin "IV4" input
+			(at 328.93 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bd41324b-256d-4e48-a9e1-7d1135ef8efe")
+		)
+		(pin "IV3" input
+			(at 328.93 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4e58db29-79ea-41d3-990d-16d336bc28bb")
+		)
+		(pin "IU3" input
+			(at 328.93 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ffadf498-e12f-4343-9745-bd8b1ecffb57")
+		)
+		(pin "IVBUS3" input
+			(at 328.93 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "830ee67d-0d42-4938-980e-b7f15a27f5ea")
+		)
+		(pin "IVBUS_P3" input
+			(at 292.1 165.1 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "aea34f3a-b966-4e76-aec9-a408cf40a71b")
+		)
+		(pin "IVBUS_N3" input
+			(at 292.1 162.56 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "278eb53b-7dd2-4f7e-95b0-ae732b4b964b")
+		)
+		(pin "MT_IV_P3" input
+			(at 292.1 158.75 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f72dce1e-8f61-4aaf-a31b-0ed357060ede")
+		)
+		(pin "MT_IV_N3" input
+			(at 292.1 156.21 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "502eb20a-dabc-43c6-a8b8-1fdfcf3bbb2f")
+		)
+		(pin "MT_IU_N3" input
+			(at 292.1 149.86 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "9201bd97-986b-4095-a13b-548d2d7701dd")
+		)
+		(pin "MT_IU_P3" input
+			(at 292.1 152.4 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "2da3627f-82b8-4458-a591-f2f0649054bf")
+		)
+		(pin "MT_IU_N1" input
+			(at 292.1 109.22 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "0d298efd-5235-4271-83c3-beb2b1b1cb7b")
+		)
+		(pin "MT_IU_N2" input
+			(at 292.1 129.54 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "1920d0d8-dea1-47df-ba13-e3e235efeab6")
+		)
+		(pin "MT_IU_P2" input
+			(at 292.1 132.08 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "75291858-86bc-4c9f-a46a-164f28e30695")
+		)
+		(pin "MT_IV_N2" input
+			(at 292.1 135.89 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "50830c71-572d-4587-bc5a-9d475a84fe5c")
+		)
+		(pin "IVBUS_N2" input
+			(at 292.1 142.24 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f0808e46-1b01-45d6-b428-101e6ef5846e")
+		)
+		(pin "IVBUS_P2" input
+			(at 292.1 144.78 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "16162c81-6f27-4cad-b7a2-2a499e0570b8")
+		)
+		(pin "MT_IV_P2" input
+			(at 292.1 138.43 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "16263010-ca7d-47d5-b780-6daae6473ee6")
+		)
+		(pin "MT_IV_P1" input
+			(at 292.1 118.11 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "9659c64e-5e55-4862-a4cc-3e89471d09db")
+		)
+		(pin "MT_IU_P1" input
+			(at 292.1 111.76 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7947c418-e95d-4a92-909b-dd758043f003")
+		)
+		(pin "MT_IV_N1" input
+			(at 292.1 115.57 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "b42a0988-5d0c-459e-94f8-9f694bc92521")
+		)
+		(pin "IVBUS_N1" input
+			(at 292.1 121.92 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "45c28b99-82a7-4cbf-a6c6-6aee28b2bed7")
+		)
+		(pin "IVBUS_P1" input
+			(at 292.1 124.46 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "975b786d-b33c-43df-96bc-f356114965e0")
+		)
+		(pin "MT_IV_N4" input
+			(at 292.1 176.53 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "00f7d135-374a-463b-bf85-13072946f6c0")
+		)
+		(pin "IVBUS_N4" input
+			(at 292.1 182.88 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "2fe0be4a-c6f7-47b1-aecc-713f5c516f48")
+		)
+		(pin "MT_IV_P4" input
+			(at 292.1 179.07 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "88cd0d1f-a696-4489-8c5d-620c19073a11")
+		)
+		(pin "IVBUS_P4" input
+			(at 292.1 185.42 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "611571ec-21aa-44d8-917b-abb67722d683")
+		)
+		(pin "MT_IU_P4" input
+			(at 292.1 172.72 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "05257d65-0679-4fa2-881f-bf8590600315")
+		)
+		(pin "MT_IU_N4" input
+			(at 292.1 170.18 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "02c1176c-757e-41d0-930d-30479bc0f197")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 20.32)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "25fbddd4-121b-45bc-9d5c-b1a29b271505")
+		(property "Sheetname" "MCU_POWER"
+			(at 34.29 24.13 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_POWER.kicad_sch"
+			(at 34.29 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 364.49 54.61)
+		(size 36.83 20.32)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "26258b01-d699-48f1-bf49-060b9aea75c9")
+		(property "Sheetname" "POWER"
+			(at 365.252 53.848 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 364.49 77.216 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBUS_Det" input
+			(at 401.32 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "24724afa-f086-438a-a2df-bb79b3d4c497")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 292.1 17.78)
+		(size 36.83 78.74)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "2dda6564-240e-411c-87a3-0164d71f620d")
+		(property "Sheetname" "RS485"
+			(at 292.608 17.018 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RS485.kicad_sch"
+			(at 293.116 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SEI_DE3" input
+			(at 328.93 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "eba1cae7-8c8b-4a1c-a6d3-b6abd6429843")
+		)
+		(pin "SEI_TXD3" input
+			(at 328.93 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "23cb7c05-f815-4b46-81ad-eb0a2a44c183")
+		)
+		(pin "SEI_RXD3" input
+			(at 328.93 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7c8fd13b-651b-4542-bc42-1fc692af2df0")
+		)
+		(pin "SEI_TXD1" input
+			(at 328.93 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "74b2754a-457e-4192-b776-cd3a2f766535")
+		)
+		(pin "SEI_DE1" input
+			(at 328.93 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9f509849-b850-436e-a092-2f3239691bb4")
+		)
+		(pin "SEI_RXD1" input
+			(at 328.93 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9c8b2076-164a-40d4-b58e-e9182d1bf79d")
+		)
+		(pin "SEI_RXD4" input
+			(at 328.93 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a3678452-7217-474e-8422-b201c5671eed")
+		)
+		(pin "SEI_TXD4" input
+			(at 328.93 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b1bdd126-ecac-4804-9241-49bff183926a")
+		)
+		(pin "SEI_DE4" input
+			(at 328.93 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "45fe0ad4-87a6-4077-b246-79f7f84d546d")
+		)
+		(pin "SEI_DE2" input
+			(at 328.93 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "242df4c1-8156-40d2-8a12-14f55340c62c")
+		)
+		(pin "SEI_RXD2" input
+			(at 328.93 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "93d11859-d7d6-4df9-aadd-0cf82cbcdbc9")
+		)
+		(pin "SEI_TXD2" input
+			(at 328.93 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bb187fcc-2fe7-45c4-87fc-181670056573")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 115.57)
+		(size 36.83 52.07)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "31771df4-4f7a-4a0f-8799-c6df3f02902e")
+		(property "Sheetname" "QEI"
+			(at 184.15 114.8584 0)
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "QEI.kicad_sch"
+			(at 184.658 169.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "QEI2_B" input
+			(at 184.15 133.35 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "32d66ec3-a812-48eb-b177-68e58175025f")
+		)
+		(pin "QEI2_Z" input
+			(at 184.15 135.89 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "786ff0bb-97dc-4c23-8214-7e55de88de19")
+		)
+		(pin "QEI2_A" input
+			(at 184.15 130.81 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "801ec98a-5c6e-4b2b-ada8-2a9edd8ad1b3")
+		)
+		(pin "QEI1_A" input
+			(at 184.15 119.38 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "b7f374e2-2a5e-49a8-bd7b-4598af81b2e9")
+		)
+		(pin "QEI1_B" input
+			(at 184.15 121.92 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "2671c407-1d8d-4c8c-83b0-10fdd2d29b41")
+		)
+		(pin "QEI1_Z" input
+			(at 184.15 124.46 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "da144e08-7fca-4a36-9f1c-bfc2f36a7369")
+		)
+		(pin "QEI3_B" input
+			(at 184.15 146.05 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c23580bb-8562-483c-bbff-1032c6b8234c")
+		)
+		(pin "QEI3_A" input
+			(at 184.15 143.51 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "8e25748a-bc99-464f-981e-f431968aec52")
+		)
+		(pin "QEI3_Z" input
+			(at 184.15 148.59 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "b22c46b8-8929-4828-a846-3b833e7a9b11")
+		)
+		(pin "QEI4_A" input
+			(at 184.15 154.94 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "baed95a3-8316-473a-bc63-22f16d85f3b2")
+		)
+		(pin "QEI4_B" input
+			(at 184.15 157.48 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "4268df47-e549-41a8-819c-92b6598882ba")
+		)
+		(pin "QEI4_Z" input
+			(at 184.15 160.02 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "8f61b4d0-1163-46f9-828f-c70c857cf516")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "26")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 234.95 201.93)
+		(size 35.56 64.77)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "3a910f40-0a09-4108-80d6-1fa75b40b1af")
+		(property "Sheetname" "ETHERCAT_B"
+			(at 234.95 200.66 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ETHERCAT_B.kicad_sch"
+			(at 236.22 268.986 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PORTB_RXD3" input
+			(at 270.51 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3e544f0a-f8e9-45a2-8008-e53fd49cdc26")
+		)
+		(pin "PORTB_XI" input
+			(at 270.51 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c5599725-ab3e-4ab9-a142-7c9c2fc1f6e5")
+		)
+		(pin "PORTB_MDIO" input
+			(at 270.51 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "062e8d9f-6fad-44b6-8bc6-9de2c333c9aa")
+		)
+		(pin "PORTB_MDC" input
+			(at 270.51 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e030dbfa-d2be-4293-8dae-a56e9f31e778")
+		)
+		(pin "PORTB_RESET" input
+			(at 270.51 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "88e87674-59bf-4429-b823-a00a40309bba")
+		)
+		(pin "ECAT_3.3V" input
+			(at 270.51 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2e7e638b-18d4-44ca-975c-69f92fdfaac5")
+		)
+		(pin "PORTB_LINK" input
+			(at 270.51 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e4d91a91-3e17-4ad6-a869-3e19aa63475b")
+		)
+		(pin "PORTB_RXD1" input
+			(at 270.51 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c51a0ab3-0577-4d5c-be30-552ecbec5644")
+		)
+		(pin "PORTB_RX­_ER" input
+			(at 270.51 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ddc8f9d2-d78d-4306-b427-426d47a6bace")
+		)
+		(pin "PORTB_RX_DV" input
+			(at 270.51 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "11f47cae-f7d3-4de9-a0ef-8d3f42cc4587")
+		)
+		(pin "PORTB_RXD0" input
+			(at 270.51 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6c3c95a3-9ace-4324-b927-cc8ec2fbe18f")
+		)
+		(pin "PORTB_RXC" input
+			(at 270.51 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "11d94f6a-cd2e-4fb2-9a85-26c553068bfb")
+		)
+		(pin "PORTB_RXD2" input
+			(at 270.51 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "34acf4a3-a8ca-48df-b9db-6506dd5b09e5")
+		)
+		(pin "PORTB_TXD2" input
+			(at 270.51 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "402d343f-0e8c-4927-bdc9-641bfdfac259")
+		)
+		(pin "PORTB_TXD1" input
+			(at 270.51 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ffaff16d-dfc6-4083-9add-8a3c371eafb1")
+		)
+		(pin "PORTB_TXC" input
+			(at 270.51 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8d4dc7bc-953c-49a7-a251-eef1d1bd2d22")
+		)
+		(pin "PORTB_TX_EN" input
+			(at 270.51 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "797be2a3-e0ae-4755-8ffe-116215d6bdf0")
+		)
+		(pin "PORTB_TXD0" input
+			(at 270.51 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ede38e1b-2551-4f31-8f91-82cbd8b38103")
+		)
+		(pin "PORTB_TXD3" input
+			(at 270.51 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "59bace64-6b78-4b56-b7fe-7a5735e29058")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 134.62)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "461aadfd-1dc7-48b2-9324-43aebd74c5e7")
+		(property "Sheetname" "MCU_PY&PZ"
+			(at 86.36 138.43 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_PY&PZ.kicad_sch"
+			(at 86.36 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PZ[0..5]" input
+			(at 127 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0d0fc41c-d120-4ad5-8a6a-ae4b21c8b4ea")
+		)
+		(pin "PY[0..7]" input
+			(at 127 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9338d3d0-dd61-4313-96b6-571bd3d2f3a8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 58.42)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "64c6c979-a234-4d9b-ab9c-77c628dd08ef")
+		(property "Sheetname" "MCU_PA&JTAG"
+			(at 34.925 62.865 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_PA&JTAG.kicad_sch"
+			(at 34.29 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PA[0..31]" input
+			(at 74.93 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "d73cebb7-7cd1-4803-98f7-fab97aac6150")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 96.52)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "80972795-ef8c-4d10-a412-3b571d8c109e")
+		(property "Sheetname" "MCU_PE"
+			(at 86.36 100.33 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_PE.kicad_sch"
+			(at 86.36 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PE[0..31]" input
+			(at 127 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2a628cc6-8651-4162-ba59-7075e6eb8bc7")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 234.95 17.78)
+		(size 35.56 172.72)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "acbbddcc-44c0-41a1-b1a0-fdfffc8cee30")
+		(property "Sheetname" "M_DRV"
+			(at 234.95 16.5296 0)
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "M_DRV.kicad_sch"
+			(at 234.95 191.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_UH1" input
+			(at 270.51 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "36555dfb-642c-4c0c-80e1-a50cb464c45e")
+		)
+		(pin "PWM_VH1" input
+			(at 270.51 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "65f7fc9a-9ebc-4fdf-bc4a-5a8fca63939f")
+		)
+		(pin "PWM_WH1" input
+			(at 270.51 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c1a96d68-544c-4e04-9716-1b9e3386142d")
+		)
+		(pin "PWM_UL1" input
+			(at 270.51 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3256f671-8239-4428-bb4e-03c2c35150ed")
+		)
+		(pin "PWM_VL1" input
+			(at 270.51 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5f00810b-a23a-43fa-b22d-c17b52a98f1b")
+		)
+		(pin "PWM_WL1" input
+			(at 270.51 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a0554eac-e172-4031-9f25-caf6e9e57494")
+		)
+		(pin "U1+" input
+			(at 234.95 21.59 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c00ff9be-df14-439c-b203-f769dfb168f9")
+		)
+		(pin "V1+" input
+			(at 234.95 30.48 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "057429c0-e351-4514-b586-907203e4cccf")
+		)
+		(pin "PWM_VL2" input
+			(at 270.51 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "752397e0-da6b-4a88-bc78-c33174475464")
+		)
+		(pin "PWM_UL2" input
+			(at 270.51 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7d109bf4-7106-4f94-a4f3-e3dc63eadcc2")
+		)
+		(pin "PWM_WH2" input
+			(at 270.51 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6709b086-2405-42ff-b0c9-42d174bbd8df")
+		)
+		(pin "PWM_WL2" input
+			(at 270.51 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2fe87e08-99cf-4a58-a4c5-353d174225e7")
+		)
+		(pin "PWM_UH2" input
+			(at 270.51 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f2b9beea-2478-4a32-b763-42d25e89e60f")
+		)
+		(pin "PWM_VH2" input
+			(at 270.51 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "08e12b12-af62-4442-be60-4778c7d3ab48")
+		)
+		(pin "U2+" input
+			(at 234.95 43.18 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "9cafc90a-0192-43c6-ba08-510cf7bed21a")
+		)
+		(pin "V2+" input
+			(at 234.95 53.34 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5b24956d-cad8-404b-9012-af306fae375a")
+		)
+		(pin "PWM_UL3" input
+			(at 270.51 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ffde0619-ce43-4c72-b139-6687abb69456")
+		)
+		(pin "PWM_UH3" input
+			(at 270.51 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9210419c-fd74-41a8-81d2-07ecb62c0c2c")
+		)
+		(pin "V3+" input
+			(at 234.95 74.93 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "699a401c-cd75-4e95-9769-0d8eb7025562")
+		)
+		(pin "PWM_WL3" input
+			(at 270.51 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4d73d8a3-ae8d-4b02-9ad3-021ba32a579f")
+		)
+		(pin "U3+" input
+			(at 234.95 64.77 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f4313dd9-24f4-455a-ab8b-902c62dc1ef0")
+		)
+		(pin "PWM_VH3" input
+			(at 270.51 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0b13aabd-ffc2-4803-981e-bfd0d17fafc6")
+		)
+		(pin "PWM_WH3" input
+			(at 270.51 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b0696cb3-6670-4115-914a-b732d8f1b061")
+		)
+		(pin "PWM_VL3" input
+			(at 270.51 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7d3dbf6e-a172-48d8-a78b-534b599af18b")
+		)
+		(pin "V4+" input
+			(at 234.95 95.25 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "34d1276e-a6fa-47ca-811c-0c589d988e07")
+		)
+		(pin "U4+" input
+			(at 234.95 85.09 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f2265c6d-8bf1-4f4c-ab23-30d82ca4a920")
+		)
+		(pin "PWM_UH4" input
+			(at 270.51 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5cb03c56-7bc8-4263-8135-76b94abb6efd")
+		)
+		(pin "PWM_UL4" input
+			(at 270.51 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "06ed9e12-d76a-4aa0-9c24-226899b88010")
+		)
+		(pin "PWM_WH4" input
+			(at 270.51 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3b35c0dd-497b-4fa6-817a-ef9f16e37034")
+		)
+		(pin "PWM_VH4" input
+			(at 270.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b5bdbf5d-10ff-4bd0-b79e-d55b53fc9249")
+		)
+		(pin "PWM_VL4" input
+			(at 270.51 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1058a700-b16d-4902-ae56-c1370053ea9d")
+		)
+		(pin "PWM_WL4" input
+			(at 270.51 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9d5cc8e7-a747-455a-a3e0-b1caaf4bd435")
+		)
+		(pin "MT_IV_N2" input
+			(at 270.51 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3334c280-f7d2-4017-9487-adc53f032428")
+		)
+		(pin "IVBUS_P2" input
+			(at 270.51 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "87c2bcd7-d404-4ec5-af0e-304ad7a5d3c4")
+		)
+		(pin "MT_IV_P2" input
+			(at 270.51 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f12df945-ca4f-4ced-be5d-971aa0b167cc")
+		)
+		(pin "MT_IU_N2" input
+			(at 270.51 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2a3256b4-7b30-4607-8917-f8b95accb74b")
+		)
+		(pin "IVBUS_N2" input
+			(at 270.51 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "98b6c551-581b-42a4-b7d0-7ddfad7db58d")
+		)
+		(pin "MT_IU_P2" input
+			(at 270.51 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2a29e3e6-51a3-4ca4-bdde-a03cab3e5495")
+		)
+		(pin "MT_IU_N1" input
+			(at 270.51 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b2e45c25-eb88-485a-8f25-6294140c6090")
+		)
+		(pin "MT_IV_P1" input
+			(at 270.51 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3ea4ffe3-58fe-4d22-8fa3-0be789ff2453")
+		)
+		(pin "IVBUS_P1" input
+			(at 270.51 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f0035ca5-2c64-478a-aad1-b7bc1d1cd817")
+		)
+		(pin "IVBUS_N1" input
+			(at 270.51 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6e396117-1006-4bd1-913b-d404c3f6719e")
+		)
+		(pin "MT_IU_P1" input
+			(at 270.51 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4d2771bc-0481-4416-8963-ee5329d38425")
+		)
+		(pin "MT_IV_N1" input
+			(at 270.51 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f8901e1e-4049-4d24-95a4-dedcc808b0d0")
+		)
+		(pin "IVBUS_P4" input
+			(at 270.51 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ba0db4dd-9ae4-4736-a4e9-78d0c9513a91")
+		)
+		(pin "MT_IU_N4" input
+			(at 270.51 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5526e747-9d16-496d-8580-844d7889a3d5")
+		)
+		(pin "MT_IV_P4" input
+			(at 270.51 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f82d2b8c-9624-424f-b246-cfe975989944")
+		)
+		(pin "IVBUS_N4" input
+			(at 270.51 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6ca4012b-81a9-419e-b5cb-e4659206f8b4")
+		)
+		(pin "MT_IU_P4" input
+			(at 270.51 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6999ed94-0f62-45f6-ab7a-aa9069726b55")
+		)
+		(pin "MT_IV_N4" input
+			(at 270.51 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ce6a3f66-1cde-4f59-899b-38eb7cb70e6c")
+		)
+		(pin "IVBUS_P3" input
+			(at 270.51 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "57d0d6d3-eb21-4de7-b86d-ac7902b4aa36")
+		)
+		(pin "MT_IV_P3" input
+			(at 270.51 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "912b521c-9874-441d-9789-b00c47e29c75")
+		)
+		(pin "MT_IU_N3" input
+			(at 270.51 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9f3f9ae3-2d66-48ea-bdca-c3c32c4e7553")
+		)
+		(pin "MT_IU_P3" input
+			(at 270.51 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "71ca6456-86fe-4cc9-8f3e-c049be533047")
+		)
+		(pin "IVBUS_N3" input
+			(at 270.51 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "616630a6-c4cf-4bc0-8dba-d49d73ab7b77")
+		)
+		(pin "MT_IV_N3" input
+			(at 270.51 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "edac3ea4-0fc9-4dfe-a3e5-8973c5101866")
+		)
+		(pin "V2-" input
+			(at 234.95 55.88 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "70f54942-d4d3-4add-b2f0-5f000a59ed87")
+		)
+		(pin "U2-" input
+			(at 234.95 45.72 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "aa25ed0f-5fe4-418d-9142-3d232e9d3a46")
+		)
+		(pin "U3-" input
+			(at 234.95 67.31 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a6a398a7-5126-4cc9-9e97-49446c7ee020")
+		)
+		(pin "V3-" input
+			(at 234.95 77.47 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7f766460-4fa5-476a-b31a-5343c1dda885")
+		)
+		(pin "U4-" input
+			(at 234.95 87.63 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "324ea8d8-fb79-42e7-9801-d28dd0da7ffa")
+		)
+		(pin "V4-" input
+			(at 234.95 97.79 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "f8a393aa-b460-4498-a4a0-0ff8ddb264be")
+		)
+		(pin "U1-" input
+			(at 234.95 24.13 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a560dfb9-a264-4bac-bd44-441bc42cee96")
+		)
+		(pin "V1-" input
+			(at 234.95 33.02 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "14888ee6-409b-49e5-b83e-75ed6acc9997")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 17.78)
+		(size 36.83 90.17)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "dea6ae0c-116b-4442-bcc9-9e670e72e86b")
+		(property "Sheetname" "SDFM"
+			(at 184.15 16.5296 0)
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SDFM.kicad_sch"
+			(at 184.15 108.7084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDM_DATA2" input
+			(at 184.15 35.56 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c519f75e-914a-4f28-9663-7c7290482041")
+		)
+		(pin "SDM_CLK2" input
+			(at 184.15 31.75 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "38a4a430-0396-42c5-b756-5e468c927a21")
+		)
+		(pin "SDM_CLK1" input
+			(at 184.15 25.4 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "3f9ad9d2-64ee-44dd-aed8-d80c61f3edb0")
+		)
+		(pin "SDM_DATA1" input
+			(at 184.15 21.59 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "45ac4c0f-3ab3-48bc-900e-1974ee09d02b")
+		)
+		(pin "V1+" input
+			(at 220.98 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "71c4bed3-c5ee-4dfb-87c2-054990ded2dd")
+		)
+		(pin "U1+" input
+			(at 220.98 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9aa9ec8f-66a3-48da-b172-d2be2f718645")
+		)
+		(pin "U3+" input
+			(at 220.98 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "28dcc556-8f0c-44aa-a6ad-5c7a4fe3f115")
+		)
+		(pin "V3+" input
+			(at 220.98 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "95aa5e8d-92da-4846-872f-ad2e9e6704fd")
+		)
+		(pin "U2+" input
+			(at 220.98 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b1ef611c-9834-4b57-a67b-ab763695808c")
+		)
+		(pin "SDM_DATA4" input
+			(at 184.15 55.88 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "9a7cc565-ff00-4282-8e1c-b20773d2e7ed")
+		)
+		(pin "SDM_DATA3" input
+			(at 184.15 41.91 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "ed65126d-cd80-44d8-8043-8f35445d689e")
+		)
+		(pin "SDM_CLK3" input
+			(at 184.15 45.72 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "bf178de4-2b36-4cd3-a37f-3233981f8100")
+		)
+		(pin "SDM_CLK4" input
+			(at 184.15 52.07 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "6cb0b8de-d128-49c7-91c4-04548a9125ed")
+		)
+		(pin "V2+" input
+			(at 220.98 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0265d6e1-c65f-4513-8784-dbeefcec4431")
+		)
+		(pin "SDM_DATA5" input
+			(at 184.15 63.5 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a064d3aa-7dc7-4712-8a91-f83cc48085c1")
+		)
+		(pin "SDM_CLK6" input
+			(at 184.15 73.66 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "0a306856-b261-418c-b21c-108e75d43549")
+		)
+		(pin "SDM_DATA6" input
+			(at 184.15 77.47 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "6c9261a2-4b57-4688-968f-f3d60ec4d9b4")
+		)
+		(pin "SDM_CLK5" input
+			(at 184.15 67.31 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "50ed23da-ac66-4309-aa46-6038a396a2d7")
+		)
+		(pin "U4+" input
+			(at 220.98 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b25d7eaf-943e-4b11-bf07-ee1912ae503c")
+		)
+		(pin "V4+" input
+			(at 220.98 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4a945bb5-85db-4ae6-8ab1-4ac89032b33c")
+		)
+		(pin "SDM_DATA8" input
+			(at 184.15 99.06 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "86de1827-d29b-4f19-9790-8a0efdb60bdd")
+		)
+		(pin "SDM_DATA7" input
+			(at 184.15 86.36 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7067da4e-2566-41c8-9467-ad93da4b61fe")
+		)
+		(pin "SDM_CLK7" input
+			(at 184.15 90.17 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "38ada25d-5efe-4070-b4e1-91af2c31bcfd")
+		)
+		(pin "SDM_CLK8" input
+			(at 184.15 95.25 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "33b8ed1f-1548-4579-baf0-428941d20abd")
+		)
+		(pin "U1-" input
+			(at 220.98 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "aa0002b9-0dd3-47cd-ab0a-a2b5517e7994")
+		)
+		(pin "U3-" input
+			(at 220.98 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "45b3c5f0-1cd9-40e0-8b1d-5c2702f99b74")
+		)
+		(pin "V3-" input
+			(at 220.98 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "d21a3a20-809d-4cd6-a22e-602eff73c2fc")
+		)
+		(pin "U4-" input
+			(at 220.98 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e1a2106a-c55a-4625-b38f-dffe0e482a5c")
+		)
+		(pin "V4-" input
+			(at 220.98 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "adee9817-7d70-4ecc-b766-faad389f1e08")
+		)
+		(pin "V1-" input
+			(at 220.98 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "97ff3a32-fef8-49d3-948a-d88b9fd75a2b")
+		)
+		(pin "U2-" input
+			(at 220.98 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "121d9614-88df-4e1f-8ca3-1c4147908d72")
+		)
+		(pin "V2-" input
+			(at 220.98 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ba6ca1d1-8819-4d50-9119-ddccaae1c71d")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "29")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 134.62)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "e7136f12-2387-4abd-a480-0f0bcb9cd2e4")
+		(property "Sheetname" "MCU_PF"
+			(at 34.29 138.43 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_PF.kicad_sch"
+			(at 34.29 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PF[0..31]" input
+			(at 74.93 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4dc7457a-08bc-4354-a908-d3daa9af1e61")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 20.32)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "ec6a6f6f-ae47-4a68-be51-cbf014b7338a")
+		(property "Sheetname" "MCU_USB&OSC"
+			(at 86.36 24.13 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_USB&OSC.kicad_sch"
+			(at 86.4083 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB0_P" input
+			(at 127 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5d5f0d36-deb6-4865-86a0-2fa9efb2a1c1")
+		)
+		(pin "USB0_N" input
+			(at 127 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2dff15a9-b5a1-465b-8112-ac007f361936")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 34.29 96.52)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "ec7061b6-00a7-4ff1-9a25-a121ab0e2b02")
+		(property "Sheetname" "MCU_PC&PD"
+			(at 34.29 100.33 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_PC&PD.kicad_sch"
+			(at 34.29 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PD[0..31]" input
+			(at 74.93 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bc4b455b-e737-4958-8f7a-95711c2146ba")
+		)
+		(pin "PC[5..31]" input
+			(at 74.93 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c049b13a-78cc-43e3-9bfa-735e92e127e0")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 364.49 19.05)
+		(size 35.56 21.59)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 1.0000)
+		)
+		(uuid "ede36aad-ac34-4d4f-8b81-cc1b3553ddbb")
+		(property "Sheetname" "USB_DEBUG"
+			(at 364.49 18.288 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_DEBUG.kicad_sch"
+			(at 364.998 43.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB0_N" input
+			(at 400.05 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5a1c5396-710c-4f3e-8ad0-4df77adfdeaf")
+		)
+		(pin "USB0_P" input
+			(at 400.05 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ae7b4752-4c3d-4833-b7fa-c1f9ab0ff495")
+		)
+		(pin "URXD" input
+			(at 400.05 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "bb7a2ea2-9000-45e5-ac28-797e95dc34b0")
+		)
+		(pin "UTXD" input
+			(at 400.05 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8ac127a4-7b6d-43cf-892a-e4b249418b14")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "35")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 86.36 58.42)
+		(size 40.64 27.94)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(color 194 194 0 1.0000)
+		)
+		(uuid "fe001727-b9b6-48f9-9091-47c87be6eeea")
+		(property "Sheetname" "MCU_PB&FLASH"
+			(at 86.36 62.23 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+					(italic yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_PB&FLASH.kicad_sch"
+			(at 86.36 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PB[0..31]" input
+			(at 127 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a44b1fee-54e0-4ff3-a77d-105e31b145a8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00"
+					(page "5")
+				)
+			)
+		)
+	)
+)

@@ -2,16 +2,11 @@
 
 [中文](./README_zh.md)
 
-(hpm_monitor_instruction_en)=
-
 ## Introduction
 
 hpm_monitor is a highly efficient, user-friendly, and portable service designed for real-time viewing and configuration of global variables within devices, as well as high-speed reporting of global variables. It is commonly used as a monitoring data oscilloscope and is particularly well-suited for debugging motors, power supplies, and similar equipment.
 
 The hpm_monitor service requires the HPMicro Monitor Studio tool on a PC host computer. For detailed instructions on using the HP MicroMonitor Studio tool, please refer to the tool's help documentation.
-
-Operational Effect:
-![pc_hpm_monitor_1](doc/api/assets/pc_hpm_monitor_1.png)
 
 ## Features
 
@@ -23,19 +18,112 @@ Operational Effect:
 - **Diverse Sampling Modes**: Notify, Stream, and Buffer modes supported
 - **Custom Reporting**: Supports manual data reporting via user-defined channels
 - **Independent Memory Pool**: Completely isolated from user memory, ensuring no mutual interference
-- **Low CPU Usage**: UART/USB transmission uses DMA; Stream/Buffer modes utilize GPTMR + DMA
+- **Separate Sampling and Transport**: Notify uses CPU polling or application-pushed samples; Stream/Buffer address sampling uses GPTMR + DMA. UART optionally uses DMA; USB uses CDC endpoint transfers
 
 
 ## Protocol Version
 
-hpm_monitor currently supports the latest V2 protocol.
-``` c
-#define MONITOR_PROFILE_VERSION (2)
+The current middleware implements **V3**, defined in `core/monitor_profile.h`:
+
+```c
+#define MONITOR_PROFILE_VERSION (3)
 ```
+
+V3 changes the wire format incompatibly. Changing the version macro alone does not switch this implementation back to V2. Host encoding and decoding must match the firmware. See the [V3 protocol specification](hpm_monitor_profile_v3.md); the [V2 specification](hpm_monitor_profile_v2.md) is retained for migration reference.
+
+### What changes in V3
+
+| Area | V3 behavior |
+| --- | --- |
+| Framing | 22-byte fixed header; 24-byte minimum complete frame; legacy extension fields removed |
+| Early length | A 16-bit `FRM_LEN` at offset 6 describes the entire frame, including header and trailer |
+| Explicit addressing | An 8-byte descriptor uses `mode` to select memory-address or channel access |
+| Operation without ELF | `CMD_CHANNEL_LIST` discovers names, IDs, types, counts and frequencies |
+| Channel GET/SET | Registered variables are read/written automatically; per-channel handlers provide validation or side effects |
+| Capabilities | GETINFO reports frame size, memory pool, wire count limit, registered channels and concurrent STREAM/BUFFER limit |
+| Application integration | Basic initialization and polling remain `monitor_init()` and `monitor_handle()` |
+
+### Frame and payload layout
+
+Multibyte values use little-endian encoding in the current implementation. Do not reuse V2 offsets or serialize native pointer-containing structures.
+
+| Field | Byte offset | Bytes | Meaning |
+| --- | --- | --- | --- |
+| `START` | 0 | 2 | `0x4850` |
+| `MAGIC` | 2 | 2 | `0x4D44` |
+| `VER` | 4 | 2 | `0x0003` |
+| `FRM_LEN` | 6 | 2 | Complete frame size |
+| `CRC32` | 8 | 4 | Covers offset 12 through END, inclusive |
+| `INDEX` | 12 | 2 | Sequence number |
+| `CMD` | 14 | 2 | Host requests set bit `0x8000` |
+| `RESULT` | 16 | 2 | ACK responses set bit `0x8000` |
+| `TIMING` | 18 | 4 | Report timestamp in microseconds |
+| `PAYLOAD` | 22 | Variable | `FRM_LEN - 24` bytes |
+| `END` | `FRM_LEN - 2` | 2 | `0xA55A` |
+
+CRC uses polynomial `0xBEAF5AA5`, initial value `0xFFFFFFFF`, byte-wise XOR followed by right shifts, and no final XOR. Fill END before calculating CRC; validate received lengths before calculating it.
+
+GET/SET and sampling payloads use a 10-byte header (`pkt_count / flag / dat_count / freq / rsvd`) and 8-byte descriptors (`type / mode / data_len / addr_or_ch`).
+
+- `mode=0` (`DESC_MODE_ADDR`): access a 32-bit address, typically obtained from a matching ELF.
+- `mode=1` (`DESC_MODE_CHANNEL`): access a 16-bit channel ID without ELF; registered variables use their bound addresses internally.
+- `data_len` is the element size in bytes and must match `type`, not the entire sample block size.
+- `flag=0` uses per-item layout: data follows each descriptor for SET requests and GET responses. `flag=1` uses sampling-block layout: descriptors precede the data blocks. See the specification for command-specific formats.
+
+### Registering variables without ELF
+
+Declare the actual C objects before registering them:
+
+```c
+#include <stdbool.h>
+#include <stdint.h>
+#include "monitor_profile.h"
+
+volatile int32_t control_value = 0;
+volatile bool control_enable = false;
+
+MONITOR_DEFINE_GLOBAL_VAR(control_value, 8, int32_t, 1000, 0);
+MONITOR_DEFINE_GLOBAL_VAR(control_enable, 9, bool, 1000, 0);
+```
+
+After connecting, query GETINFO and refresh channels with `CMD_CHANNEL_LIST` (base command `0x0003`, host request `0x8003`). Bind controls by discovered name/ID and confirm writes by reading them back. Do not overwrite control-only variables in the application loop.
+
+The macro registers an existing variable; it does not declare it. Use `count=0` for a scalar. `frequency` is sampling/report metadata and does not start an application sampling task. GET/SET needs no manual reporting calls. For application-driven reports, call `monitor_channel_add_data()` or `monitor_channel_report_array()` at the application sampling cadence.
+
+GET/SET dispatch order is: per-channel handler, registered variable, then global callback when earlier stages do not match. Automatic access validates type but does not validate business ranges or synchronize concurrent access. Use `monitor_channel_register_handler()` when those behaviors are needed. Keep IDs unique and avoid channels used by enabled components.
+
+### Capacity and host migration
+
+- Wire channel IDs range from 0 to 65535. Registry capacity is configured by `MONITOR_CHANNEL_MAXCOUNT`; the example uses 256 entries. This does not mean 256 simultaneous DMA sampling channels.
+- The 28-byte GETINFO payload is `vid / pid / monitor_version / maxsize / memsize / maxcount / threshold / ch_count / rsvd`. `monitor_version` is the build timestamp `YYYYMMDDHHMMSS`, not the frame protocol version. `rsvd` currently reports the concurrent STREAM/BUFFER channel limit.
+- `maxcount=0xFFFF` is the wire-field ceiling. Usable sample counts also depend on memory pool, types, channel count and frame capacity; plan captures from device-reported capabilities.
+- CHANNEL_LIST currently returns one response. Names are limited to 63 transmitted bytes; an oversized list returns `RESULT_PROFILE_OVERFLOW`, with no automatic pagination. Registry capacity alone does not guarantee the list fits the configured frame size.
+- Update offsets, CRC coverage, descriptors, GETINFO decoding and channel discovery together. A mismatch produces `RESULT_VER_ERR`; changing a V2 packet's version field to 3 is insufficient.
+- The current host and firmware use V3 only, without V2/V3 auto-detection, switching or fallback. Upgrade V2 firmware before use and check host/firmware versions on a mismatch.
+- Address mode still requires valid addresses and object lifetimes; reload the matching ELF after firmware updates. Channel mode tolerates address changes, but refresh discovery and bindings if IDs, names or types change.
+
+V3 also defines `CMD_AUTH_CHALLENGE` / `CMD_AUTH_RESPONSE` (base commands `0x0004` / `0x0005`), with the integration entry in `core/monitor_auth.c`. Follow the host/authentication-library contract and keep keys out of application documentation. LOBS, pulse and Bode support are component features with separate application, hardware and host requirements, rather than properties of the base frame format.
+
+### Sampling, transport and variable capacity
+
+Notify reads address variables by CPU polling in the `monitor_handle()` call chain. Applications push channel samples through `monitor_channel_add_data()` or `monitor_channel_report_array()`. Notify does not use GPTMR + DMA to sample variables. The resulting frames still pass through the selected transport.
+
+| Layer | Current implementation |
+| --- | --- |
+| Notify sampling | CPU address reads or application-pushed channel values |
+| Stream/Buffer address sampling | GPTMR-triggered DMA |
+| UART transport | DMA RX/TX when `MONITOR_UART_DMA_ENABLE` is enabled; foreground polling tracks RX progress. Otherwise ordinary UART I/O |
+| USB transport | CDC endpoint reads/writes through `usbd_ep_start_read/write()`; `CONFIG_USB_POLLING_ENABLE` processes USB events in `monitor_handle()`. Controller transfers are separate from variable sampling |
+
+`MONITOR_REPORT_MAXCOUNT` is the firmware descriptor-storage capacity for one active capture configuration, default 16 and configurable by the application. Address Notify and pushed channels share this capacity. It is not a V3 wire limit, a control/widget limit or the total number of GET/SET variables. Registry capacity uses `MONITOR_CHANNEL_MAXCOUNT` instead.
+
+**Current implementation gap**: `monitor_channel_add()` and `monitor_notify_add()` reject excess entries, but `monitor_notify_set()` ignores their return values. Entries beyond capacity may be skipped while capture still starts. Adding more variables in the host UI does not prove that every variable was sampled; inspect returned descriptors, updates and firmware logs. GETINFO does not separately expose this Notify capacity. This documents the gap rather than claiming complete rejection is implemented.
+
+UART baud rate comes from the application's `MONITOR_UART_BAUDRATE` or console configuration and must match the host. It is a link configuration, not a V3 field or negotiated protocol parameter; V3 specifies neither a fixed baud rate nor a per-chip rate.
 
 ## Sampling Mode
 
-hpm_monitor v2.0 offers three sampling modes:
+hpm_monitor V3 retains the following three sampling modes:
 
 ### 1. Notify Mode
 
@@ -145,7 +233,7 @@ monitor_config.h is the configuration header file for the hpm_monitor service. B
 #define __MONITOR_CONFIG_H
 
 
-#define MONITOR_PID                  (0xFFFF)
+#define MONITOR_PID                  (0x6FFF)
 #define MONITOR_VID                  (0x34B7) /* HPMicro VID */
 
 #define MONITOR_PROFILE_MAXSIZE      (4096)
@@ -253,7 +341,7 @@ monitor_config.h is the configuration header file for the hpm_monitor service. B
 /**Sampling Data Limit Configuration*/
 #define MONITOR_REPORT_MAXCOUNT              (16)
 #define MONITOR_STREAM_BUFFER_MAXCOUNT       MONITOR_REPORT_MAXCOUNT
-#define MONITOR_CHANNEL_MAXCOUNT             MONITOR_REPORT_MAXCOUNT
+#define MONITOR_CHANNEL_MAXCOUNT             (256)
 #define MONITOR_TRIGGER_MAXCOUNT             (16)
 #define MONITOR_DATA_LIST_MAXCOUNT           (20)
 
@@ -328,12 +416,23 @@ int main(void)
 
 ### 1. Define global variables and register them to the monitoring channel.
 
-Use the macro MONITOR_DEFINE_GLOBAL_VAR to define global variables:
+Declare the variable first, then register it with `MONITOR_DEFINE_GLOBAL_VAR`:
 
 ``` c
-// Parameter Description: name (variable name), channel (channel number), type (data type), frequency (sampling frequency), count (number of data points; 0 indicates the data point represented by the variable name, >0 indicates multiple data points in an array)
-MONITOR_DEFINE_GLOBAL_VAR(my_variable, 0, float, 1000, 1);
+// Parameter Description: name (actual C variable, declared before the macro,
+//                        also used as host display name), channel (channel number),
+//                        type (data type), frequency (sampling frequency),
+//                        count (number of data points; 0 indicates a single variable,
+//                        >0 indicates multiple data points in an array)
+float my_variable = 0.0f;
+MONITOR_DEFINE_GLOBAL_VAR(my_variable, 0, float, 1000, 0);
 ```
+
+Host GET/SET is handled by the middleware automatically: GET reads the variable
+memory directly; SET validates the type and writes the variable memory directly
+(host read-write). No application callbacks needed. Channels with side effects
+(e.g. monitor_bode / monitor_pulse) self-register handlers via
+`monitor_channel_register_handler()`.
 
 ### 2. Add Single Data Upload
 
@@ -376,6 +475,21 @@ void motor_current_control_loop(void)
 }
 ```
 
+### 5. Bode open-loop L / closed-loop T
+
+Bode sweep uses a two-step call so that the response `y[n]` and error `e[n]` are sampled on the same tick:
+
+```c
+float exc = monitor_bode_step(speed_hz, enabled);   /* excitation u[n] for this tick */
+apply_excitation(exc);                               /* apply u[n] to the reference */
+float error = reference - feedback;                  /* e = Ref - Fbk */
+monitor_bode_accumulate(response, error);            /* accumulate on the same tick */
+```
+
+- `MONITOR_BODE_CH_GAIN_DB` / `MONITOR_BODE_CH_PHASE_DEG` (243/244) report open-loop `L = Y/E`;
+- `MONITOR_BODE_CH_T_GAIN_DB` / `MONITOR_BODE_CH_T_PHASE_DEG` (252/253) report closed-loop `T = Y/U`;
+- The legacy `monitor_bode_update(response, speed_hz, enabled)` has no error input, so it cannot separate L/T; it preserves the old T behaviour (243/244 and 252/253 are equal). New applications should use `step` + `accumulate`.
+
 ## Core Functionality
 
 ### Protocol Analysis
@@ -384,7 +498,7 @@ void motor_current_control_loop(void)
 - Verify frame integrity
 
 ### Memory Access Engine
-- Securely reads and writes memory based on the address and length specified in the command
+- Directly accesses memory using the supplied address, type and length; the application must ensure valid addresses and permissions
 - Supports basic data types: int8/16/32, uint8/16/32, float, double
 
 ### Data Packetization
@@ -399,7 +513,7 @@ void motor_current_control_loop(void)
 
 ### 1. Low CPU Utilization
 
-- DMA utilized for both UART/USB transmission and reception
+- UART uses general-purpose DMA when `MONITOR_UART_DMA_ENABLE` is enabled; USB uses the USB stack and controller endpoints
 - Stream and buffer sampling accomplished via GPTMR + DMA
 - Minimizes CPU utilization
 
@@ -428,6 +542,12 @@ void motor_current_control_loop(void)
     - Added Stream mode and Buffer mode
     - Support for user-defined channel reporting
     - Support for independent memory pools
+
+ - v3.0: Incompatible protocol upgrade:
+    - Added a 22-byte header and early total-frame length, with updated payload descriptors.
+    - Added channel discovery and GET/SET without ELF while retaining address access.
+    - Added device memory and concurrent-sampling capability reporting.
+    - Component features include LOBS, pulse disturbance and Bode sweeps, subject to platform and application integration.
 
 ## Important Notes
 

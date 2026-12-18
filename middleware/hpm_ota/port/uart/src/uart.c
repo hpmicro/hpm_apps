@@ -14,6 +14,7 @@
 #include "hpm_ota.h"
 #include "hpm_flash.h"
 #include "ota_port.h"
+#include "hpm_timer.h"
 
 static int uart_writecb(unsigned char *data, int len)
 {
@@ -31,6 +32,8 @@ int hpm_ota_init(void)
         {
         }
     }
+
+    hpm_timer_init();
 
     return 0;
 }

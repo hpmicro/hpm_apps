@@ -32,10 +32,12 @@
 #define ota_free(...) free(__VA_ARGS__)
 
 #ifdef HPM_PGPR0
-#define HPM_OTA_INFO_RAM_ADDR       (HPM_PGPR0)
+#define HPM_BOOT_FLAG_ADDR          ((uint32_t)(HPM_PGPR0))
 #else
-#define HPM_OTA_INFO_RAM_ADDR       (HPM_PGPR)
+#define HPM_BOOT_FLAG_ADDR          ((uint32_t)(HPM_PGPR))
 #endif
+
+#define HPM_OTA_INFO_RAM_ADDR       (HPM_BOOT_FLAG_ADDR + 4u)
 
 #define HPM_OTA_USER_EXIP_INDEX     (3)
 

@@ -9,6 +9,9 @@
 #define __MONITOR_H
 
 #include "monitor_kconfig.h"
+#include "monitor_profile.h"
+#include "monitor_bode.h"
+#include "monitor_pulse.h"
 
 extern int monitor_init(void);
 

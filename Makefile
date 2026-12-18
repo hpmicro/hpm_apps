@@ -29,11 +29,11 @@ cmake_definition+= -DCMAKE_BUILD_TYPE=debug
 
 build:Makefile
 	cd $(HPM_DEMO) && \
-	cmake -S . -B build -G "MinGW Makefiles" $(cmake_definition) && \
-	cmake --build build -j 16
-	cd $(HPM_DEMO) && cp build/output/demo.elf $(HPM_SDK_BASE)/demo.elf
-	cd $(HPM_DEMO) && cp build/output/demo.bin $(HPM_SDK_BASE)/demo.bin
-	cd $(HPM_DEMO) && cp build/output/demo.map $(HPM_SDK_BASE)/demo.map
+	cmake -S . -B build -G "Unix Makefiles" $(cmake_definition) && \
+	make -C build -j16
+	cd $(HPM_DEMO) && cp build/output/demo.elf $(HPM_APP_BASE)/demo.elf
+	cd $(HPM_DEMO) && cp build/output/demo.bin $(HPM_APP_BASE)/demo.bin
+	cd $(HPM_DEMO) && cp build/output/demo.map $(HPM_APP_BASE)/demo.map
 
 openocd:
 	sudo openocd -f ${HPM_BOARD_SEARCH_PATH}/openocd/probes/$(HPM_PROBE).cfg -f ${HPM_BOARD_SEARCH_PATH}/openocd/soc/$(HPM_SOC).cfg -f ${HPM_BOARD_SEARCH_PATH}/openocd/boards/$(HPM_BOARD).cfg
@@ -49,7 +49,7 @@ clean:
 
 emStudio:
 	cd $(HPM_DEMO) && \
-	cmake -S . -B build -G "MinGW Makefiles" $(cmake_definition) && \
+	cmake -S . -B build -G "Unix Makefiles" $(cmake_definition) && \
 	/opt/SEGGER/segger_embedded_studio_8.10d/bin/emStudio build/segger_embedded_studio/*.emProject
 
 .PHONY:build flash clean emStudio

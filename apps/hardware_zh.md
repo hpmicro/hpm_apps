@@ -5,8 +5,7 @@
    :maxdepth: 3
    :numbered:
 
-   adc/README_zh
-   ddr/README_zh
-   daugherboard/README_zh
+   A_ddr/README_zh
+   A_daugherboard/README_zh
 
 :::

@@ -1,0 +1,4073 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "78b64f01-9528-48a1-8247-4cdf3cbe78f3")
+	(paper "A4")
+	(title_block
+		(title "HPM6E80FourAxisMotorRevB")
+		(date "2026-07-24")
+		(rev "B")
+		(comment 1 "Motor_Driver")
+	)
+	(lib_symbols
+		(symbol "00_HPM_power:VBUS"
+			(power)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0) hide
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "03_HPM_Capacitance:0.1uF,50V,0603"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "0.1uF,50V"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "03_HPM_Capacitance:C_0603_1608Metric"
+				(at 3.81 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "CC0603JRX7R9BB104"
+				(at 2.54 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "YAGEO"
+				(at 1.27 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0.1uF,50V,0603_0_1"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0.1uF,50V,0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "03_HPM_Capacitance:电解电容_1000uF,100V"
+			(pin_numbers hide)
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 4.572 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1000uF,100V"
+				(at 0 9.652 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "电解电容 SMD"
+				(at 0 -6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Model" "100PX1000MEFC18X35.5"
+				(at 0 -13.462 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Company" "Rubycon(红宝石)"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ASSY_OPT" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "电解电容_1000uF,100V_1_1"
+				(polyline
+					(pts
+						(xy -2.54 0.762) (xy -1.524 0.762)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 1.27) (xy -2.032 0.254)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.3208 1.9304) (xy 0.9906 1.5748) (xy 0.762 1.1684) (xy 0.5842 0.7112) (xy 0.508 0.2032) (xy 0.508 -0.2794)
+						(xy 0.6096 -0.762) (xy 0.7874 -1.2446) (xy 1.016 -1.651) (xy 1.1938 -1.8288)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "DRV-LV50A-MP1907-HPM Rev.A-altium-import:BGND"
+			(power)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BGND"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "电源符号创建名为 'BGND' 的全局标签"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BGND_0_0"
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 0) hide
+					(name "BGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(junction
+		(at 88.9 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26072a18-8fc6-49da-9c90-c7fa333976a0")
+	)
+	(junction
+		(at 167.64 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "281df437-7ec1-4ffe-b339-ca343c9b99d2")
+	)
+	(junction
+		(at 107.95 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "37d713db-31fa-4062-93be-636e26d9b7a0")
+	)
+	(junction
+		(at 88.9 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3916935c-de1d-4485-b862-15304cee3987")
+	)
+	(junction
+		(at 148.59 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3fffcfde-2921-48db-996f-8622e6218796")
+	)
+	(junction
+		(at 128.27 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f1c893d-02f6-436c-813d-e761ff701db0")
+	)
+	(junction
+		(at 167.64 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "623d586f-0f07-4ed7-afb4-dae892c0714b")
+	)
+	(junction
+		(at 72.39 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6947cb3d-3292-4ff8-af6c-1c1969f68455")
+	)
+	(junction
+		(at 107.95 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a531a983-9bd1-473f-a7fb-3db337427625")
+	)
+	(junction
+		(at 148.59 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9cd0f6d-239b-4e37-8bcd-eb958aec0754")
+	)
+	(junction
+		(at 72.39 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c730693b-f2cc-418f-9837-d8ad232fd764")
+	)
+	(junction
+		(at 54.61 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c95c7aec-6493-468d-936e-96b5e2fb76b5")
+	)
+	(junction
+		(at 128.27 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce0b0ea1-53e5-4568-9812-d9072d4cbd30")
+	)
+	(junction
+		(at 54.61 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f00d6c2d-b5d8-4373-b8db-00a87492f763")
+	)
+	(wire
+		(pts
+			(xy 54.61 151.13) (xy 54.61 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003b9fc4-023f-4f60-bf22-4439243acb0b")
+	)
+	(wire
+		(pts
+			(xy 185.42 85.09) (xy 196.85 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b7e2f2-e739-4397-b535-80b6eb95b8b0")
+	)
+	(wire
+		(pts
+			(xy 58.42 93.98) (xy 69.85 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e5d966-0ccd-4c25-ab8d-953395776b3e")
+	)
+	(wire
+		(pts
+			(xy 185.42 52.07) (xy 196.85 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07647ecd-e5c2-4670-afe4-99b6c2c4b74d")
+	)
+	(wire
+		(pts
+			(xy 58.42 54.61) (xy 69.85 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07682d6a-06df-41be-bb12-b6ede2dd41bb")
+	)
+	(wire
+		(pts
+			(xy 120.65 58.42) (xy 132.08 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08c28fd2-b4ab-4a72-9cec-8eef0500d320")
+	)
+	(wire
+		(pts
+			(xy 88.9 149.86) (xy 88.9 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fa51caf-8d17-407f-a7dd-ce868e293d47")
+	)
+	(wire
+		(pts
+			(xy 58.42 45.72) (xy 69.85 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10f7f29e-cae1-4f8e-af73-16dbe7b18751")
+	)
+	(wire
+		(pts
+			(xy 120.65 100.33) (xy 132.08 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11ab7ea7-11c2-4fbc-9082-d4460dcc8efd")
+	)
+	(wire
+		(pts
+			(xy 58.42 97.79) (xy 69.85 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12983969-da3e-4fd5-9cdd-38ce6fb08609")
+	)
+	(wire
+		(pts
+			(xy 148.59 149.86) (xy 148.59 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "130ed287-294f-4891-a614-66a8353ce22e")
+	)
+	(wire
+		(pts
+			(xy 185.42 64.77) (xy 196.85 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1accf39f-6e47-45cf-b534-21530e1c24fc")
+	)
+	(wire
+		(pts
+			(xy 107.95 137.16) (xy 128.27 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "214c12aa-d257-4fb6-8628-59d770c13c47")
+	)
+	(wire
+		(pts
+			(xy 120.65 52.07) (xy 132.08 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2166d3f5-c11b-4e41-96cc-b722d8bd0d1f")
+	)
+	(wire
+		(pts
+			(xy 72.39 137.16) (xy 88.9 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2305c15c-e03c-400e-a525-4f25786e89ca")
+	)
+	(wire
+		(pts
+			(xy 58.42 58.42) (xy 69.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27b7aeb4-160f-43f2-b542-339b40538767")
+	)
+	(wire
+		(pts
+			(xy 58.42 85.09) (xy 69.85 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba5004e-2be5-43e3-8bd7-e072a1c577a6")
+	)
+	(wire
+		(pts
+			(xy 120.65 45.72) (xy 132.08 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33037da3-6d3b-44e0-b01f-55f75f5db42c")
+	)
+	(wire
+		(pts
+			(xy 167.64 149.86) (xy 186.69 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35b4d549-3514-4038-bfbf-82b8eb96caa2")
+	)
+	(wire
+		(pts
+			(xy 185.42 87.63) (xy 196.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "396da931-54ed-4f1a-90f9-fe246380f8f7")
+	)
+	(wire
+		(pts
+			(xy 186.69 149.86) (xy 186.69 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c93d37-ba81-4a8d-ae31-727014c66988")
+	)
+	(wire
+		(pts
+			(xy 54.61 149.86) (xy 54.61 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d38abfd-afcc-41e2-8143-51bd57fef9ae")
+	)
+	(wire
+		(pts
+			(xy 241.3 97.79) (xy 252.73 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4185e5bd-2c16-409f-8e3e-7303106637d3")
+	)
+	(wire
+		(pts
+			(xy 120.65 87.63) (xy 132.08 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46b25575-09f3-46e3-895e-7af9072f2217")
+	)
+	(wire
+		(pts
+			(xy 54.61 149.86) (xy 72.39 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cdc0787-0160-495d-8d41-f2130253bb49")
+	)
+	(wire
+		(pts
+			(xy 185.42 76.2) (xy 196.85 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a5b01d-55be-4c76-a6b7-40f052c91afc")
+	)
+	(wire
+		(pts
+			(xy 128.27 149.86) (xy 148.59 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54bc3e61-9503-40d9-8315-b439769a9764")
+	)
+	(wire
+		(pts
+			(xy 107.95 149.86) (xy 128.27 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "563b4a68-e5a3-4181-ad66-55beb9e46cb4")
+	)
+	(wire
+		(pts
+			(xy 185.42 93.98) (xy 196.85 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58932202-2c5e-4cc8-9303-a88fe552f223")
+	)
+	(wire
+		(pts
+			(xy 241.3 93.98) (xy 252.73 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cb833d5-e9b1-4d71-9832-dcfc15b902c4")
+	)
+	(wire
+		(pts
+			(xy 120.65 76.2) (xy 132.08 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dbcbcf2-5950-4101-b408-fe975de63cd3")
+	)
+	(wire
+		(pts
+			(xy 241.3 60.96) (xy 252.73 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "600ced21-7034-4280-9b5b-15949287caf5")
+	)
+	(wire
+		(pts
+			(xy 120.65 85.09) (xy 132.08 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67001d85-ee8a-4e0a-883c-de26bd0b38ea")
+	)
+	(wire
+		(pts
+			(xy 185.42 67.31) (xy 196.85 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "689a50d1-a7a4-4ed4-9168-b8c9f044e37b")
+	)
+	(wire
+		(pts
+			(xy 88.9 137.16) (xy 107.95 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e8a210e-9351-4039-aea1-06ec6618dd43")
+	)
+	(wire
+		(pts
+			(xy 185.42 100.33) (xy 196.85 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70694af1-a852-4521-b040-1a7d90848d69")
+	)
+	(wire
+		(pts
+			(xy 54.61 137.16) (xy 72.39 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "731e7529-e633-49a1-9b0e-ef28b05f08d2")
+	)
+	(wire
+		(pts
+			(xy 241.3 87.63) (xy 252.73 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74a080b3-3ae2-4f0c-acec-a64df220d12c")
+	)
+	(wire
+		(pts
+			(xy 128.27 149.86) (xy 128.27 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78f8ac15-0bad-4265-9bb4-637a27e2ef62")
+	)
+	(wire
+		(pts
+			(xy 120.65 97.79) (xy 132.08 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79afb14c-6b18-4d2e-82db-023b074544d5")
+	)
+	(wire
+		(pts
+			(xy 54.61 134.62) (xy 54.61 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79be94ff-4342-47c8-9f37-30771f2e0e7f")
+	)
+	(wire
+		(pts
+			(xy 58.42 100.33) (xy 69.85 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a5faf30-1737-4928-b120-5e6c66b2d505")
+	)
+	(wire
+		(pts
+			(xy 58.42 64.77) (xy 69.85 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ab57ed7-49dc-4ba6-ba7a-d79038866d65")
+	)
+	(wire
+		(pts
+			(xy 72.39 149.86) (xy 72.39 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c07d6b3-8267-4939-9d75-aa9bce30c4ff")
+	)
+	(wire
+		(pts
+			(xy 185.42 91.44) (xy 196.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f781a0a-596d-4709-b609-0b076e017361")
+	)
+	(wire
+		(pts
+			(xy 185.42 58.42) (xy 196.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b9d0f9-edbe-4a1e-af12-3d00c4c55490")
+	)
+	(wire
+		(pts
+			(xy 58.42 52.07) (xy 69.85 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "820b62cd-59b7-408e-8ca3-f14ae483b058")
+	)
+	(wire
+		(pts
+			(xy 241.3 73.66) (xy 252.73 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "823efcce-8d78-4a69-b6ca-711b5c068bc0")
+	)
+	(wire
+		(pts
+			(xy 58.42 91.44) (xy 69.85 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83131518-6d6a-40fb-ab10-aebeae67bb26")
+	)
+	(wire
+		(pts
+			(xy 241.3 54.61) (xy 252.73 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "832d4413-7729-4c45-8fd2-a9dd3803200d")
+	)
+	(wire
+		(pts
+			(xy 120.65 48.26) (xy 132.08 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8638a199-bdec-463a-b31e-61a0eb49b2ff")
+	)
+	(wire
+		(pts
+			(xy 241.3 52.07) (xy 252.73 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "928c2f8b-bb22-4d29-9827-8464dc84f9c2")
+	)
+	(wire
+		(pts
+			(xy 148.59 137.16) (xy 167.64 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941ced6e-7e45-4be9-9815-54f535d5954a")
+	)
+	(wire
+		(pts
+			(xy 58.42 87.63) (xy 69.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "971c0c0d-1d56-45d3-91ac-cb01eb68974c")
+	)
+	(wire
+		(pts
+			(xy 185.42 45.72) (xy 196.85 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97421f7a-dade-4e5a-9b2e-2b9663f6b3bd")
+	)
+	(wire
+		(pts
+			(xy 148.59 149.86) (xy 167.64 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9868f59c-5428-48b1-bb40-02d4ab333bfd")
+	)
+	(wire
+		(pts
+			(xy 88.9 149.86) (xy 107.95 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d7577f2-999b-4819-8d36-14bec9113f83")
+	)
+	(wire
+		(pts
+			(xy 185.42 48.26) (xy 196.85 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a105ba00-85ba-40a8-bd9d-b0a3181cc84b")
+	)
+	(wire
+		(pts
+			(xy 241.3 48.26) (xy 252.73 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaa61879-2af1-479e-9ad7-1eeac43a6cad")
+	)
+	(wire
+		(pts
+			(xy 241.3 91.44) (xy 252.73 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1d2c65-8bf5-44d5-a386-4399f39dd293")
+	)
+	(wire
+		(pts
+			(xy 241.3 85.09) (xy 252.73 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b08bfb41-91ff-4687-8640-8e7662e697ae")
+	)
+	(wire
+		(pts
+			(xy 128.27 137.16) (xy 148.59 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b12d1530-4ff7-45ae-a674-9488c1e7ec01")
+	)
+	(wire
+		(pts
+			(xy 58.42 76.2) (xy 69.85 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b609eb73-ac07-4732-ab8b-11ec03878a96")
+	)
+	(wire
+		(pts
+			(xy 72.39 149.86) (xy 88.9 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc65d18a-1fc0-498e-b785-e928114c0573")
+	)
+	(wire
+		(pts
+			(xy 241.3 67.31) (xy 252.73 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bef7adb1-b462-4055-a520-3d29f5332754")
+	)
+	(wire
+		(pts
+			(xy 107.95 149.86) (xy 107.95 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7260f09-baca-4a7d-94f3-753b69d7f40d")
+	)
+	(wire
+		(pts
+			(xy 241.3 45.72) (xy 252.73 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9bcfe03-5097-4fc1-9345-ca354ca52d9e")
+	)
+	(wire
+		(pts
+			(xy 58.42 60.96) (xy 69.85 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd653f3f-97c5-4a3e-b431-d1a48925c667")
+	)
+	(wire
+		(pts
+			(xy 58.42 48.26) (xy 69.85 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cec367c3-27eb-4c3d-89a5-9be1aa0c044c")
+	)
+	(wire
+		(pts
+			(xy 185.42 60.96) (xy 196.85 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceebb356-2271-456c-a538-99e373d659ae")
+	)
+	(wire
+		(pts
+			(xy 167.64 137.16) (xy 186.69 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d08076a0-ac0a-412d-be9f-5fde69c14fc1")
+	)
+	(wire
+		(pts
+			(xy 120.65 91.44) (xy 132.08 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4e07928-6b56-4aa4-93f0-cbe7d21aa21a")
+	)
+	(wire
+		(pts
+			(xy 58.42 67.31) (xy 69.85 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4fffac3-ac33-4909-96df-8e9046bb47d9")
+	)
+	(wire
+		(pts
+			(xy 120.65 73.66) (xy 132.08 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d56a73b7-f3bb-44c9-a0d3-e5592fe1f3aa")
+	)
+	(wire
+		(pts
+			(xy 241.3 64.77) (xy 252.73 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da1fc382-a6ea-44b8-a696-55308d899839")
+	)
+	(wire
+		(pts
+			(xy 167.64 149.86) (xy 167.64 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db301465-d9fe-4970-bfcf-bc337bf71c34")
+	)
+	(wire
+		(pts
+			(xy 241.3 100.33) (xy 252.73 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de5575be-db31-465d-a5a5-2f027a7230e8")
+	)
+	(wire
+		(pts
+			(xy 120.65 64.77) (xy 132.08 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de72c3ae-c5b8-499c-b41e-89fa40cbe9ea")
+	)
+	(wire
+		(pts
+			(xy 185.42 54.61) (xy 196.85 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e17aaf29-1e4b-4e01-a834-90ecf7e29710")
+	)
+	(wire
+		(pts
+			(xy 185.42 73.66) (xy 196.85 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec15f1cf-acfd-4810-b3c3-8660135369b1")
+	)
+	(wire
+		(pts
+			(xy 58.42 73.66) (xy 69.85 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed9a4de8-459e-4b47-b5f3-4e55a00caac1")
+	)
+	(wire
+		(pts
+			(xy 120.65 60.96) (xy 132.08 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef6a1497-ef6d-48cd-8f38-796a68b686ed")
+	)
+	(wire
+		(pts
+			(xy 185.42 97.79) (xy 196.85 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5e7a52f-9912-4dc2-b793-141c3a3cb55d")
+	)
+	(wire
+		(pts
+			(xy 120.65 54.61) (xy 132.08 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f624381f-b82d-4ba3-acc9-172b40b778f0")
+	)
+	(wire
+		(pts
+			(xy 241.3 76.2) (xy 252.73 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8ac3b69-a91e-40eb-ae78-b9e21ce4c2fc")
+	)
+	(wire
+		(pts
+			(xy 241.3 58.42) (xy 252.73 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa29905d-d426-4c91-9fe2-57a701dc6220")
+	)
+	(wire
+		(pts
+			(xy 120.65 67.31) (xy 132.08 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac3ea4c-911b-43fa-842a-b8c46a08ec14")
+	)
+	(wire
+		(pts
+			(xy 120.65 93.98) (xy 132.08 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fee59f43-a099-4296-a921-82a0f761ff72")
+	)
+	(hierarchical_label "MT_IU_P1"
+		(shape input)
+		(at 69.85 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00c4e00e-5d0e-4093-af1b-b89e3e3a9bc9")
+	)
+	(hierarchical_label "U2+"
+		(shape input)
+		(at 132.08 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "022c9464-6883-45eb-90c9-44dd6359ae7c")
+	)
+	(hierarchical_label "PWM_VH3"
+		(shape input)
+		(at 196.85 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "04d77801-974d-4553-9dc0-36f8fd41f0f9")
+	)
+	(hierarchical_label "PWM_WL3"
+		(shape input)
+		(at 196.85 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0dadb180-eab4-47b4-8c03-c96656632b47")
+	)
+	(hierarchical_label "PWM_WH1"
+		(shape input)
+		(at 69.85 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0db19561-cb55-4aef-bc85-768a0957873b")
+	)
+	(hierarchical_label "V4+"
+		(shape input)
+		(at 252.73 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11430977-624e-494c-a58e-7126c6761659")
+	)
+	(hierarchical_label "MT_IV_N1"
+		(shape input)
+		(at 69.85 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "12762033-7688-4f8d-8fc7-4fa4ddc7cfe5")
+	)
+	(hierarchical_label "PWM_VL4"
+		(shape input)
+		(at 252.73 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "179c6873-78be-479d-983b-5e74161b3480")
+	)
+	(hierarchical_label "MT_IU_N1"
+		(shape input)
+		(at 69.85 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "18dafe10-df6b-497c-8da8-677401e5e32c")
+	)
+	(hierarchical_label "PWM_VL1"
+		(shape input)
+		(at 69.85 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "219c61b9-9a28-468c-b996-48796cc4642a")
+	)
+	(hierarchical_label "V1-"
+		(shape input)
+		(at 69.85 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "282950a7-d3ee-4707-afc9-b9132aab1b7e")
+	)
+	(hierarchical_label "U4-"
+		(shape input)
+		(at 252.73 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e53f7c2-f60f-4231-bd4f-d8a618257fb8")
+	)
+	(hierarchical_label "MT_IU_N4"
+		(shape input)
+		(at 252.73 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e80dae9-3db4-46c8-bb65-1690749f693b")
+	)
+	(hierarchical_label "PWM_UH4"
+		(shape input)
+		(at 252.73 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "33d74595-ec5a-4633-8f5f-0fa2075890e2")
+	)
+	(hierarchical_label "MT_IV_P2"
+		(shape input)
+		(at 132.08 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "367e8c43-9746-48af-b79a-6e139ccc9f9d")
+	)
+	(hierarchical_label "V4-"
+		(shape input)
+		(at 252.73 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d14ebd7-4ef8-4cd9-b95a-9d3e4a322177")
+	)
+	(hierarchical_label "IVBUS_P2"
+		(shape input)
+		(at 132.08 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3da34aad-3abc-423a-b9ab-53592cc76dcd")
+	)
+	(hierarchical_label "PWM_VL3"
+		(shape input)
+		(at 196.85 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4422729a-091a-43b3-9451-5edb55931da8")
+	)
+	(hierarchical_label "V3-"
+		(shape input)
+		(at 196.85 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "45896548-cb3d-4699-842d-798646da9f93")
+	)
+	(hierarchical_label "PWM_UL3"
+		(shape input)
+		(at 196.85 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "466a0ebf-88d0-4532-9ad9-cb7788766936")
+	)
+	(hierarchical_label "PWM_UH3"
+		(shape input)
+		(at 196.85 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "491f03d1-7a9b-4c43-9908-1a50f35a318d")
+	)
+	(hierarchical_label "PWM_UL4"
+		(shape input)
+		(at 252.73 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "49a447cc-5a4e-4f84-9a60-cf2c31000e02")
+	)
+	(hierarchical_label "IVBUS_N1"
+		(shape input)
+		(at 69.85 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4af00221-861e-4aca-b306-095adccfe189")
+	)
+	(hierarchical_label "U2-"
+		(shape input)
+		(at 132.08 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b79dbfd-75fd-4efa-a616-42616e86e994")
+	)
+	(hierarchical_label "PWM_VH4"
+		(shape input)
+		(at 252.73 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "54599299-058e-4290-a0d8-c30589b8a90d")
+	)
+	(hierarchical_label "PWM_UL1"
+		(shape input)
+		(at 69.85 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "62936c46-8f47-4341-ab65-3c71d6eb2422")
+	)
+	(hierarchical_label "MT_IU_N3"
+		(shape input)
+		(at 196.85 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "63a71e60-821b-498d-980e-38f711c6c2b7")
+	)
+	(hierarchical_label "V2-"
+		(shape input)
+		(at 132.08 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "67b7e1d5-c710-4f7b-a78a-b4a7afaa45e4")
+	)
+	(hierarchical_label "IVBUS_N2"
+		(shape input)
+		(at 132.08 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68430927-74d7-46e5-b945-24ae55d506fa")
+	)
+	(hierarchical_label "MT_IU_P4"
+		(shape input)
+		(at 252.73 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "69ead7e5-1e73-4c5d-a642-c35b3c3f046b")
+	)
+	(hierarchical_label "PWM_VH2"
+		(shape input)
+		(at 132.08 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6aaca696-10dc-4939-963f-8cc05af7e561")
+	)
+	(hierarchical_label "U4+"
+		(shape input)
+		(at 252.73 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7067460e-2931-459b-af29-6725f9baa5de")
+	)
+	(hierarchical_label "MT_IV_P3"
+		(shape input)
+		(at 196.85 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8771b3f7-3c9e-44f0-908e-659919c6c987")
+	)
+	(hierarchical_label "PWM_UH1"
+		(shape input)
+		(at 69.85 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "8ecf9b21-26fd-44e7-8220-b8c705010350")
+	)
+	(hierarchical_label "PWM_VL2"
+		(shape input)
+		(at 132.08 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "908dadbc-a8fe-46ee-9982-6e6f7f7e60e0")
+	)
+	(hierarchical_label "V1+"
+		(shape input)
+		(at 69.85 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9272b3bd-16c7-4c84-ac65-adb0c3e39b80")
+	)
+	(hierarchical_label "PWM_WH2"
+		(shape input)
+		(at 132.08 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "92a9df2a-406b-41c8-aa7e-2d85cd5b81e2")
+	)
+	(hierarchical_label "IVBUS_P3"
+		(shape input)
+		(at 196.85 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "954d5241-b9cc-4a67-9459-1431c2292509")
+	)
+	(hierarchical_label "PWM_WH4"
+		(shape input)
+		(at 252.73 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "959ec16e-d40a-4f20-895c-0af25fa33aa9")
+	)
+	(hierarchical_label "MT_IU_N2"
+		(shape input)
+		(at 132.08 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95a54b61-c4c1-46d9-917b-40a417e377e5")
+	)
+	(hierarchical_label "MT_IV_P1"
+		(shape input)
+		(at 69.85 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d490c3f-3de9-4105-ad91-9db9c362acca")
+	)
+	(hierarchical_label "PWM_VH1"
+		(shape input)
+		(at 69.85 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a15421b7-630f-4369-9518-90d44284ae2f")
+	)
+	(hierarchical_label "U1+"
+		(shape input)
+		(at 69.85 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4e4e340-1625-4c01-8241-0f4accffb26a")
+	)
+	(hierarchical_label "MT_IV_N3"
+		(shape input)
+		(at 196.85 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5512b7a-8f3f-4561-b0fe-74dbf11d5cb0")
+	)
+	(hierarchical_label "PWM_WL2"
+		(shape input)
+		(at 132.08 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a5fe567a-ec00-4ee7-9251-cf4ba822aca5")
+	)
+	(hierarchical_label "IVBUS_N4"
+		(shape input)
+		(at 252.73 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa3c84cb-ec5f-4eae-95b6-fdedc675b143")
+	)
+	(hierarchical_label "V3+"
+		(shape input)
+		(at 196.85 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ab476143-47cd-40db-913f-0594c5e27404")
+	)
+	(hierarchical_label "U3+"
+		(shape input)
+		(at 196.85 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad039266-23dc-4db0-8c92-39a7b45817a4")
+	)
+	(hierarchical_label "IVBUS_N3"
+		(shape input)
+		(at 196.85 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae2c0f9f-ce43-43b0-9967-3ef2b9537729")
+	)
+	(hierarchical_label "PWM_WL4"
+		(shape input)
+		(at 252.73 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ae7a4a06-0d59-4f41-94b6-273b5fb5719c")
+	)
+	(hierarchical_label "U3-"
+		(shape input)
+		(at 196.85 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b080ac87-1f81-4ffe-8bd2-b46b8a21af3c")
+	)
+	(hierarchical_label "MT_IV_N2"
+		(shape input)
+		(at 132.08 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4bd15c5-dfa5-44c1-9f90-6eb348cc6dd9")
+	)
+	(hierarchical_label "PWM_UH2"
+		(shape input)
+		(at 132.08 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "be029585-2269-4b06-a153-f99145f27f26")
+	)
+	(hierarchical_label "PWM_UL2"
+		(shape input)
+		(at 132.08 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c08e33dc-35b3-4cb5-9a8f-dac624a477e7")
+	)
+	(hierarchical_label "MT_IV_N4"
+		(shape input)
+		(at 252.73 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c6ee6d4c-1d5b-4e06-8bd8-3491716b37e3")
+	)
+	(hierarchical_label "MT_IU_P2"
+		(shape input)
+		(at 132.08 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc5b8619-d3e4-4937-a156-d3e60cc41fe4")
+	)
+	(hierarchical_label "MT_IV_P4"
+		(shape input)
+		(at 252.73 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d23a2390-0c61-4f3d-b0ba-80688399454b")
+	)
+	(hierarchical_label "IVBUS_P1"
+		(shape input)
+		(at 69.85 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d83032af-85c3-4c1e-889a-c83d77cade9f")
+	)
+	(hierarchical_label "V2+"
+		(shape input)
+		(at 132.08 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e059f29d-57e6-4e38-8be3-7640bd874bd2")
+	)
+	(hierarchical_label "PWM_WL1"
+		(shape input)
+		(at 69.85 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e802f879-b6de-49e0-8666-fec0db0ef8a1")
+	)
+	(hierarchical_label "IVBUS_P4"
+		(shape input)
+		(at 252.73 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1f07d81-e324-4f42-ade3-2dfecb32815e")
+	)
+	(hierarchical_label "PWM_WH3"
+		(shape input)
+		(at 196.85 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f84bf10b-aebf-4c7c-ab0e-f4e603a749b2")
+	)
+	(hierarchical_label "MT_IU_P3"
+		(shape input)
+		(at 196.85 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f97cfcdf-14f3-4c25-a01d-010c3643b31a")
+	)
+	(hierarchical_label "U1-"
+		(shape input)
+		(at 69.85 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "faa2a3a6-60c6-4b9f-98bf-1781b249beff")
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:电解电容_1000uF,100V")
+		(at 128.27 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "102c0a22-b66f-4f9a-8558-f5af34df665a")
+		(property "Reference" "C359"
+			(at 132.08 139.0903 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF,100V"
+			(at 132.08 141.6303 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+			(at 118.11 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "电解电容 SMD"
+			(at 121.412 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "100PX1000MEFC18X35.5"
+			(at 114.808 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "Rubycon(红宝石)"
+			(at 124.46 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 128.27 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c590b1b8-62f1-4a47-a830-f42cf29cc09b")
+		)
+		(pin "2"
+			(uuid "5f04a9af-66d5-435b-b453-b16843a2962a")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C359")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:电解电容_1000uF,100V")
+		(at 167.64 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10a303f4-6295-40cd-922f-4c3624338080")
+		(property "Reference" "C361"
+			(at 171.45 139.0903 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF,100V"
+			(at 171.45 141.6303 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+			(at 157.48 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "电解电容 SMD"
+			(at 160.782 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "100PX1000MEFC18X35.5"
+			(at 154.178 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "Rubycon(红宝石)"
+			(at 163.83 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 167.64 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c48a3a2-3633-43f6-803c-9d0832bc30cb")
+		)
+		(pin "2"
+			(uuid "2bb090d2-1b0d-4a00-b49c-cdd8c649b868")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C361")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:电解电容_1000uF,100V")
+		(at 88.9 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "169d9579-a402-4e3b-a55e-6813e354b04b")
+		(property "Reference" "C356"
+			(at 92.71 139.0903 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF,100V"
+			(at 92.71 141.6303 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+			(at 78.74 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "电解电容 SMD"
+			(at 82.042 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "100PX1000MEFC18X35.5"
+			(at 75.438 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "Rubycon(红宝石)"
+			(at 85.09 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 88.9 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd729f6a-44bb-4a36-a47b-5586c36f75fc")
+		)
+		(pin "2"
+			(uuid "654e5c31-d683-46fc-b02f-bf3ed97a629d")
+		)
+		(instances
+			(project ""
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C356")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:电解电容_1000uF,100V")
+		(at 148.59 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2283d0cd-f816-447b-971b-a9cb563b6915")
+		(property "Reference" "C360"
+			(at 152.4 139.0903 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF,100V"
+			(at 152.4 141.6303 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+			(at 138.43 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "电解电容 SMD"
+			(at 141.732 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "100PX1000MEFC18X35.5"
+			(at 135.128 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "Rubycon(红宝石)"
+			(at 144.78 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 148.59 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9815e14-fb07-48ec-b410-33d8a740dbcf")
+		)
+		(pin "2"
+			(uuid "0af08876-a652-48c7-acaf-04d009acfc19")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C360")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "00_HPM_power:VBUS")
+		(at 54.61 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2eb3a358-a471-4eba-bc83-235db4318837")
+		(property "Reference" "#PWR0443"
+			(at 54.61 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 54.61 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "29c8df00-c255-41c1-80ee-c83fd145cc1c")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "#PWR0443")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:0.1uF,50V,0603")
+		(at 54.61 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43e2f058-26b1-45b2-8460-54efd9808331")
+		(property "Reference" "C362"
+			(at 58.42 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF,250V"
+			(at 58.42 142.2399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_1206_3216Metric"
+			(at 58.42 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 54.61 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "0402"
+			(at 54.61 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "GRM31CR72E104KW03L"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " muRata(村田)"
+			(at 55.88 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 54.61 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7837e7f7-2391-4f4f-9642-5e7942dd0945")
+		)
+		(pin "2"
+			(uuid "0629d5d7-3b33-45e1-a0d5-7af49952cc66")
+		)
+		(instances
+			(project ""
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C362")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:电解电容_1000uF,100V")
+		(at 186.69 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8819a354-ef3b-4608-8a5f-676d552f5035")
+		(property "Reference" "C363"
+			(at 190.5 139.0903 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF,100V"
+			(at 190.5 141.6303 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+			(at 176.53 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "电解电容 SMD"
+			(at 179.832 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "100PX1000MEFC18X35.5"
+			(at 173.228 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "Rubycon(红宝石)"
+			(at 182.88 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 186.69 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1fea6d6-773c-4684-a22a-c397e11e34fb")
+		)
+		(pin "2"
+			(uuid "0f797bc3-dc3d-4e86-960f-1c9a935cf2d3")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C363")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRV-LV50A-MP1907-HPM Rev.A-altium-import:BGND")
+		(at 54.61 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e62a024-bf67-49ae-a774-173b89294120")
+		(property "Reference" "#PWR0444"
+			(at 54.61 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "BGND"
+			(at 54.61 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin ""
+			(uuid "795bfd7c-f8c6-4f57-999d-06a2b3092c17")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "#PWR0444")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:0.1uF,50V,0603")
+		(at 72.39 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac080b43-0a4e-443c-b924-309b7321cf8f")
+		(property "Reference" "C357"
+			(at 76.2 139.6999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF,250V"
+			(at 76.2 142.2399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:C_1206_3216Metric"
+			(at 76.2 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 72.39 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "0402"
+			(at 72.39 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "GRM31CR72E104KW03L"
+			(at 74.93 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" " muRata(村田)"
+			(at 73.66 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 72.39 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "847987df-a37a-4977-a9ca-1746f456124e")
+		)
+		(pin "2"
+			(uuid "e47b131a-da01-4d34-86a7-2eb48e4388b8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C357")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "03_HPM_Capacitance:电解电容_1000uF,100V")
+		(at 107.95 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce84f8a8-7b82-413b-ad16-388358b3ea71")
+		(property "Reference" "C358"
+			(at 111.76 139.0903 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF,100V"
+			(at 111.76 141.6303 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "03_HPM_Capacitance:CAP-TH_BD18.0-P7.50-D0.8-FD"
+			(at 97.79 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "电解电容 SMD"
+			(at 101.092 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Model" "100PX1000MEFC18X35.5"
+			(at 94.488 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Company" "Rubycon(红宝石)"
+			(at 104.14 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 107.95 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "974e1bab-efa6-435e-9664-ac10b2cca872")
+		)
+		(pin "2"
+			(uuid "a82a3e23-d6b3-4991-9236-723938d6a9a8")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevA"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(reference "C358")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.02 40.64)
+		(size 25.4 64.77)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "218d8559-5737-41a6-9419-e68373f13e4d")
+		(property "Sheetname" "Motor_Driver3"
+			(at 160.02 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor_Driver1.kicad_sch"
+			(at 160.02 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_UL" input
+			(at 185.42 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2c613bd9-96a9-4a4c-b81f-abf6b30b4b3d")
+		)
+		(pin "PWM_WL" input
+			(at 185.42 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4d433183-128b-4433-b3bc-295b0bb69912")
+		)
+		(pin "PWM_WH" input
+			(at 185.42 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4dd986f0-3545-41bb-a45e-eabd7a831549")
+		)
+		(pin "PWM_VL" input
+			(at 185.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "fc377b65-2b34-44e4-997a-8ed162b5fb29")
+		)
+		(pin "PWM_UH" input
+			(at 185.42 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1542b765-bef0-4378-80cd-3f35df8d5340")
+		)
+		(pin "PWM_VH" input
+			(at 185.42 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "353fb0ce-c6c6-4002-8701-15dd93112686")
+		)
+		(pin "U+" input
+			(at 185.42 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9d09f03e-080d-4c1e-be05-7be81bd1bdd4")
+		)
+		(pin "V+" input
+			(at 185.42 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1ae58bb7-9609-4ea1-8ed7-cdadd72a8392")
+		)
+		(pin "MT_IU_P" input
+			(at 185.42 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "054b8e42-6696-4f30-9730-4e245fa7e8bd")
+		)
+		(pin "MT_IU_N" input
+			(at 185.42 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "37922ef2-cf4e-4cad-9fe9-d23cb485aea4")
+		)
+		(pin "MT_IV_P" input
+			(at 185.42 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "460e52a3-6393-4351-9e5f-414ab966cee2")
+		)
+		(pin "MT_IV_N" input
+			(at 185.42 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "72691263-ab4c-4a31-9319-fc80c74f2a89")
+		)
+		(pin "IVBUS_P" input
+			(at 185.42 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a5d1ac50-5955-4bff-a542-829b2f1e1826")
+		)
+		(pin "IVBUS_N" input
+			(at 185.42 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "671fd82a-cdf3-46cd-ac61-0ea7bd5614e3")
+		)
+		(pin "V-" input
+			(at 185.42 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "93012809-acc4-47db-ae9c-0af90cd7dc96")
+		)
+		(pin "U-" input
+			(at 185.42 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b3313f7a-2438-4bc6-847d-830f8f5d1892")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 215.9 40.64)
+		(size 25.4 64.77)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "9d1e60a4-8519-462e-ad49-cdcf9847e3e5")
+		(property "Sheetname" "Motor_Driver4"
+			(at 215.9 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor_Driver1.kicad_sch"
+			(at 215.9 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_UL" input
+			(at 241.3 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c25b3bb1-0765-4e9d-8bea-da95607c0d4c")
+		)
+		(pin "PWM_WL" input
+			(at 241.3 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f69d15f4-b9bd-469c-9cb9-9ab6d77d5457")
+		)
+		(pin "PWM_WH" input
+			(at 241.3 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2a161071-ab15-4028-9776-6cda0a55fc39")
+		)
+		(pin "PWM_VL" input
+			(at 241.3 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8efddc62-c136-4c0c-a782-ab9e04e54464")
+		)
+		(pin "PWM_UH" input
+			(at 241.3 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "02db158a-2142-4f87-80b4-60136a465831")
+		)
+		(pin "PWM_VH" input
+			(at 241.3 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6ef8594a-122d-40a4-9d7f-f79a1e19f31c")
+		)
+		(pin "U+" input
+			(at 241.3 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8170ff68-6446-49bc-817f-4bc49e290d60")
+		)
+		(pin "V+" input
+			(at 241.3 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e2ae1b96-8d65-4b4c-9d8b-7d0c58aa89e4")
+		)
+		(pin "MT_IU_P" input
+			(at 241.3 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "311b3f6d-0da0-4de3-a29d-20c5cdae61f3")
+		)
+		(pin "MT_IU_N" input
+			(at 241.3 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "291e8a76-7c52-4743-83f7-d44058cfde1a")
+		)
+		(pin "MT_IV_P" input
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "634edb15-fe43-4760-b818-0a53264220b9")
+		)
+		(pin "MT_IV_N" input
+			(at 241.3 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "67f0ef7f-bcfc-410e-8255-9b1880697eb9")
+		)
+		(pin "IVBUS_P" input
+			(at 241.3 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9be8ba68-c380-495a-bf49-9e817dc7415b")
+		)
+		(pin "IVBUS_N" input
+			(at 241.3 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8ab3ea75-6a86-46c8-9cbd-f6ded9fa33c0")
+		)
+		(pin "V-" input
+			(at 241.3 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "24f504a3-b80e-4985-a600-a1138c018bd1")
+		)
+		(pin "U-" input
+			(at 241.3 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f0490b9d-cc14-4437-832c-e74715c0bd51")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(page "24")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 95.25 40.64)
+		(size 25.4 64.77)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "bbc41b95-3aca-4711-a1e8-7bbfab9020b4")
+		(property "Sheetname" "Motor_Driver2"
+			(at 95.25 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor_Driver1.kicad_sch"
+			(at 95.25 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_UL" input
+			(at 120.65 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8a61ff29-2e22-4805-9a1b-3f6d313d3ed2")
+		)
+		(pin "PWM_WL" input
+			(at 120.65 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6cdd50b0-897c-421c-9f0f-8358b8e67e7b")
+		)
+		(pin "PWM_WH" input
+			(at 120.65 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "36087f8c-e422-420f-9da0-d1652dbcddfc")
+		)
+		(pin "PWM_VL" input
+			(at 120.65 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8646b5f3-d832-41f2-a583-86ca0f64180b")
+		)
+		(pin "PWM_UH" input
+			(at 120.65 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7e341281-164b-43e5-9617-fed9cf5f5a9f")
+		)
+		(pin "PWM_VH" input
+			(at 120.65 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "39b1cd4f-50a1-4881-ba60-296d5bed3c27")
+		)
+		(pin "U+" input
+			(at 120.65 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "383a01c5-9fa3-4dd4-9a95-8d1432c19d60")
+		)
+		(pin "V+" input
+			(at 120.65 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "05de929b-e5fd-4aa5-8a4b-8ff0160b41fe")
+		)
+		(pin "MT_IU_P" input
+			(at 120.65 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "d64186e4-2278-434e-ab2b-d57f902c6439")
+		)
+		(pin "MT_IU_N" input
+			(at 120.65 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "73b95ebb-e994-486a-a94f-7499b9055cf3")
+		)
+		(pin "MT_IV_P" input
+			(at 120.65 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "39ba224e-1916-45da-8cde-05697cdb2d96")
+		)
+		(pin "MT_IV_N" input
+			(at 120.65 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b20591a9-397f-458c-a88b-293858209af1")
+		)
+		(pin "IVBUS_P" input
+			(at 120.65 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7b6a4e53-1f27-44b8-8970-54ccbd5e62ce")
+		)
+		(pin "IVBUS_N" input
+			(at 120.65 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "58c69d6b-8b2b-4917-b218-d75e067d61ad")
+		)
+		(pin "V-" input
+			(at 120.65 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7e59afc3-86ef-45aa-a96b-69b7b5462425")
+		)
+		(pin "U-" input
+			(at 120.65 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3a5e998c-68be-40d4-ad2f-94db85f24cba")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 33.02 40.64)
+		(size 25.4 64.77)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 103 255 26 1.0000)
+		)
+		(uuid "e38c2c46-2c03-4e8c-9a3d-9fe5dcb77bcb")
+		(property "Sheetname" "Motor_Driver1"
+			(at 33.02 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Motor_Driver1.kicad_sch"
+			(at 33.02 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_UL" input
+			(at 58.42 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "70e33bd6-aa9d-4361-a15b-30808b5552d9")
+		)
+		(pin "PWM_WL" input
+			(at 58.42 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "04a889da-5955-40aa-ab5d-1b0125a5725d")
+		)
+		(pin "PWM_WH" input
+			(at 58.42 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f51d18a7-1b9d-4377-ac56-672f514fa6b8")
+		)
+		(pin "PWM_VL" input
+			(at 58.42 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f3811224-c71f-4df3-843d-84e3f3febde2")
+		)
+		(pin "PWM_UH" input
+			(at 58.42 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b37c32bd-a174-424b-89f5-9602355b4682")
+		)
+		(pin "PWM_VH" input
+			(at 58.42 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "eb3e53e6-620f-4428-bf31-3d07f8875b46")
+		)
+		(pin "U+" input
+			(at 58.42 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "72bdcefb-4725-486f-b85e-711d32623c6e")
+		)
+		(pin "V+" input
+			(at 58.42 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f69d4d13-fb68-47bf-89cd-c9fb705f5e39")
+		)
+		(pin "MT_IU_P" input
+			(at 58.42 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "8fa25398-31c8-4e6c-8636-21aa743614fa")
+		)
+		(pin "MT_IU_N" input
+			(at 58.42 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "07a8eb51-1238-4439-a4b6-738920a00a4a")
+		)
+		(pin "MT_IV_P" input
+			(at 58.42 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4acf25d6-814b-4cd2-abc9-f0b782b7ef05")
+		)
+		(pin "MT_IV_N" input
+			(at 58.42 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "585e9957-10ca-4b5d-bc9b-f3047b32cc05")
+		)
+		(pin "IVBUS_P" input
+			(at 58.42 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "20ede7c9-8372-4862-830c-2e3c804b8cf5")
+		)
+		(pin "IVBUS_N" input
+			(at 58.42 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0089d6e0-4f80-439d-bec0-05cf8b640bcd")
+		)
+		(pin "V-" input
+			(at 58.42 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "cdaa0413-f5cb-471e-9efe-780a2ebd19e5")
+		)
+		(pin "U-" input
+			(at 58.42 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c6390897-61ce-4cfc-99df-ad04a4db1043")
+		)
+		(instances
+			(project "HPM6E80FourAxisMotorRevB"
+				(path "/beb44ed8-7622-45cf-bbfb-b2d5b9d8c208/f1049d94-3709-48ef-97b5-91120e738f00/acbbddcc-44c0-41a1-b1a0-fdfffc8cee30"
+					(page "21")
+				)
+			)
+		)
+	)
+)

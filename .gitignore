@@ -62,3 +62,13 @@ segger_embedded_studio
 sec_core_img.c
 *.o
 
+# Node.js / build artifacts
+node_modules/
+dist/
+target/
+
+# Tauri generated
+src-tauri/gen/
+
+# usb6in1-host build
+apps/usb6in1-host/

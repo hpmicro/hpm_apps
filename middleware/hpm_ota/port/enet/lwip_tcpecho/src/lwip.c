@@ -17,6 +17,7 @@
 #include "hpm_ota.h"
 #include "hpm_flash.h"
 #include "ota_port.h"
+#include "hpm_timer.h"
 
 ATTR_PLACE_AT_NONCACHEABLE_WITH_ALIGNMENT(ENET_SOC_DESC_ADDR_ALIGNMENT)
 __RW enet_rx_desc_t dma_rx_desc_tab[ENET_RX_BUFF_COUNT] ; /* Ethernet Rx DMA Descriptor */
@@ -165,6 +166,8 @@ int hpm_ota_init(void)
         {
         }
     }
+
+    hpm_timer_init();
 
     /* Initialize GPIOs */
     board_init_enet_pins(ENET);

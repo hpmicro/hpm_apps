@@ -1,0 +1,21 @@
+# 仅提交随方案提供的 EXE，忽略其他发布产物
+/out/*
+!/out/usb6in1_host.exe
+
+# Frontend
+node_modules/
+dist/
+
+# Rust
+src-tauri/target/
+src-tauri/gen/
+
+# Tauri build
+*.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
